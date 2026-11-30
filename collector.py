@@ -23,13 +23,13 @@ MOSCOW = ZoneInfo("Europe/Moscow")
 PROMO_HINTS = (
     "акци", "кешбэк", "кэшбэк", "бонус", "розыгрыш", "подар",
     "скидк", "промокод", "выигра", "спецпредлож", "предложение",
-    "cashback", "promo", "сертификат", "поощрени", "приз",
+    "cashback", "promo", "сертификат", "поощрени", "приз", "разыгра", "разыгрыв", "бесплатно", "без комиссии",
 )
 
 BANKING_HINTS = (
     "карт", "дебет", "плат", "покуп", "перевод", "попол", "сняти",
     "кошелек", "кошелёк", "pay", "кешбэк", "кэшбэк", "бонус",
-    "зарплат", "банковск", "страхован",
+    "зарплат", "банковск", "страхован", "оплата улыбкой", "перенос номера", "втб онлайн",
 )
 
 DATE_PATTERNS = (
@@ -488,6 +488,14 @@ def fetch_web_source(bank: str, source: dict, start: datetime, end: datetime) ->
         "link_label": source.get("role", "source_root"),
     }]
 
+    # The official landing itself may be the offer; retain it if it contains
+    # both a promo and bank context, without asserting a verified date.
+    root_low = root_text.lower()
+    if any(x in root_low for x in PROMO_HINTS) and any(x in root_low for x in BANKING_HINTS):
+        items.append(RawItem(bank=bank, source_id=source["id"], source_type="web",
+            published_at=_extract_published_at_html(root_soup, final_root) if root_soup is not None else None,
+            text=root_text, url=final_root, external_links=[],
+            raw_html=str(root_soup)[:60000] if root_soup is not None else ""))
     if root_soup is not None:
         for a in root_soup.select("a[href]"):
             href = a.get("href") or ""

@@ -31,7 +31,7 @@ MONTHS_LOCATIVE = {
 PROMO_SIGNALS = (
     "акци", "кешбэк", "кэшбэк", "бонус", "розыгрыш", "подар",
     "скидк", "промокод", "выигра", "приз", "вернем", "вернём",
-    "сертификат", "подарочн", "поощрен",
+    "сертификат", "подарочн", "поощрен", "разыгра", "разыгрыв", "бесплатно", "без комиссии",
 )
 ACTION_SIGNALS = (
     # Только явные клиентские действия по продукту/транзакции.
@@ -48,12 +48,15 @@ ACTION_PATTERNS = (
     r"\bзарегистриру\w*\s+(?:в|на)\s+(?:акци\w*|программ\w*)",
     r"\bвыберите\s+(?:категори\w*|предложени\w*|кешбэк\w*|кэшбэк\w*)",
     r"\bиспользуйте\s+промокод",
+    r"\bза\s+кажд\w*\s+\d[\d\s]*\s*(?:₽|руб\w*)[^.!?]{0,150}(?:билет|шанс|бонус|приз)",
+    r"\bзакупайтесь\s+от\s+\d",
+    r"\b(?:получите|получать|получайте)\s+зарплат\w*\s+на\s+карт",
 )
 BANKING_CONTEXT = (
     "карт", "дебетов", "счет", "счёт", "платеж", "оплат", "покуп",
     "перевод", "попол", "сняти", "банкомат", "кешбэк", "кэшбэк",
     "балл", "кошелек", "кошелёк", "вклад", "страхован", "осаго",
-    "каско", "pay", "пэй", "зарплат", "перенос номера",
+    "каско", "pay", "пэй", "зарплат", "перенос номера", "оплата улыбкой", "втб онлайн", "приложении банка",
 )
 EXCLUDE_KEYWORDS = (
     "детская карта", "детской карт", "детских карт", "для детей",
@@ -677,6 +680,8 @@ def extract_conditions(post_text: str, evidence_text: str, bank: str) -> str:
         return result + "."
 
     for pattern in (
+        r"(За каждые\s+\d[^.!?;]*[.!?;]?)",
+        r"(\d{1,2}\s+[а-яё]+\s+закупайтесь[^.!?]*[.!?]?\s*(?:А оплачивайте[^.!?]*[.!?]?)?)",
         r"(Чтобы участвовать[^.!?]*[.!?]?)",
         r"(Оплатите[^.!?]*[.!?]?)",
         r"(Оплатить[^.!?]*[.!?]?)",
@@ -714,7 +719,7 @@ def classify_goal(post_text: str) -> str:
 
 def classify_mechanic(post_text: str) -> str:
     low = tidy(post_text).lower()
-    if "розыгрыш" in low or "разыгрыв" in low:
+    if any(x in low for x in ("розыгрыш", "разыгрыв", "разыгра")):
         return "розыгрыш"
     if "сертификат" in low or "подарочная карта" in low:
         return "сертификат"
@@ -822,7 +827,8 @@ def evaluate(item: RawItem) -> Evaluation:
             date_evidence="Conflicting declared campaign periods",
             evidence_url=item.url,
         )
-    if not period and item.published_at is not None:
+    # A date of a concert, draw or action deadline is not a campaign period.
+    if not period and item.published_at is not None and extract_date_hint(item.text)[0] != "deadline_only":
         period = extract_single_day_event(item.text, reference_date)
 
     # Do not infer a period from the post date or a deadline alone.

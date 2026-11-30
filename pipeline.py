@@ -69,6 +69,7 @@ def _duplicate_key(item, result):
         return None
     return (
         item.bank,
+        _normalize(result.title),
         result.promo_start,
         result.promo_end,
         result.mechanic,
@@ -255,9 +256,9 @@ def write_audit(start, end, evaluated, source_checks):
             "source_url", "source_id", "review_status",
         ])
         for item, result in evaluated:
-            if not result.included or not result.promo_start:
+            if not result.promo_start or not result.promo_end or (not result.included and result.reason != "outside_launch_week"):
                 continue
-            if not (start.date() <= result.promo_start <= end.date()):
+            if result.promo_start > end.date():
                 continue
             writer.writerow([
                 promo_id(item, result),
@@ -268,7 +269,7 @@ def write_audit(start, end, evaluated, source_checks):
                 item.published_at.date().isoformat() if item.published_at else "",
                 result.reward, result.conditions, result.mechanic,
                 getattr(result, "goal", ""), result.evidence_url or item.url,
-                item.source_id, "eligible_not_delivery_confirmed",
+                item.source_id, ("discovered_late" if result.promo_start < start.date() else "eligible_not_delivery_confirmed"),
             ])
 
     review_reasons = {
