@@ -491,7 +491,7 @@ def fetch_web_source(bank: str, source: dict, start: datetime, end: datetime) ->
     # The official landing itself may be the offer; retain it if it contains
     # both a promo and bank context, without asserting a verified date.
     root_low = root_text.lower()
-    if any(x in root_low for x in PROMO_HINTS) and any(x in root_low for x in BANKING_HINTS):
+    if source.get("role") == "campaign_landing" and any(x in root_low for x in PROMO_HINTS) and any(x in root_low for x in BANKING_HINTS):
         items.append(RawItem(bank=bank, source_id=source["id"], source_type="web",
             published_at=_extract_published_at_html(root_soup, final_root) if root_soup is not None else None,
             text=root_text, url=final_root, external_links=[],
