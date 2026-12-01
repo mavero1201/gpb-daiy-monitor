@@ -106,7 +106,7 @@ SOURCE_REGISTRY = [
         "sources": [
             {"id": "mts_tg", "type": "telegram", "value": "mts_bank_official", "url": "https://t.me/mts_bank_official", "role": "official_channel", "required": True, "automatic": True},
             {"id": "mts_max", "type": "max", "value": "mts_bank_official", "url": "https://max.ru/mts_bank_official", "role": "official_channel", "required": False, "automatic": False},
-            {"id": "mts_web_tariffs", "type": "web", "value": "https://www.mtsbank.ru/chastnim-licam/tarif/", "url": "https://www.mtsbank.ru/chastnim-licam/tarif/", "role": "tariffs_and_promotion_rules", "required": True, "automatic": True},
+            {"id": "mts_web_tariffs", "link_limit": 150, "type": "web", "value": "https://www.mtsbank.ru/chastnim-licam/tarif/", "url": "https://www.mtsbank.ru/chastnim-licam/tarif/", "role": "tariffs_and_promotion_rules", "required": True, "automatic": True},
             {"id": "mts_web_debit", "type": "web", "value": "https://www.mtsbank.ru/chastnim-licam/karti/all/debet/", "url": "https://www.mtsbank.ru/chastnim-licam/karti/all/debet/", "role": "debit_cards", "required": False, "automatic": True},
         ],
     },
@@ -142,6 +142,7 @@ def _automatic_sources(entry: dict) -> list[dict]:
             {
                 "id": source["id"],
                 "role": source.get("role", ""),
+                "link_limit": source.get("link_limit", 35),
                 "type": source["type"],
                 "value": source["value"],
                 "required": source.get("required", False),

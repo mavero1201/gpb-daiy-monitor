@@ -12,7 +12,7 @@ from bs4 import BeautifulSoup
 
 urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 
-from collector import RawItem, clean_text, _fetch_document
+from collector import RawItem, clean_text, _fetch_document, content_text, decode_web_response, reject_access_page
 from sources import official_link_priority
 from official_rules_search import discover_official_rule_urls
 
@@ -176,10 +176,9 @@ def fetch_page_text(url: str) -> str:
         response.raise_for_status()
         if "text/html" not in response.headers.get("content-type", "").lower():
             return ""
-        soup = BeautifulSoup(response.text, "html.parser")
-        for tag in soup(["script", "style", "noscript"]):
-            tag.decompose()
-        return clean_text(soup.get_text(" ", strip=True))[:40000]
+        soup = BeautifulSoup(decode_web_response(response), "html.parser")
+        reject_access_page(clean_text(soup.get_text(" ", strip=True)))
+        return content_text(soup)[:40000]
     except Exception:
         try:
             response = requests.get(
@@ -191,7 +190,9 @@ def fetch_page_text(url: str) -> str:
                 },
             )
             response.raise_for_status()
-            return clean_text(response.text)[:40000]
+            text = clean_text(decode_web_response(response))
+            reject_access_page(text)
+            return text[:40000]
         except Exception:
             return ""
 
@@ -759,10 +760,16 @@ def official_alfa_rule_campaign_period(text: str) -> tuple[date, date] | None:
     return None
 
 
+def excluded_audience(text: str) -> bool:
+    # Category "товары для детей" does not define the eligible audience.
+    text = re.sub(r"\b(?:товар\w*|одежд\w*|обув\w*|подар\w*|игруш\w*)\s+для детей\b", "", text)
+    return any(x in text for x in EXCLUDE_KEYWORDS)
+
+
 def evaluate(item: RawItem) -> Evaluation:
     post_low = item.text.lower()
 
-    if any(x in post_low for x in EXCLUDE_KEYWORDS):
+    if excluded_audience(post_low):
         return Evaluation(False, "excluded_segment")
     if item.bank == "Ozon Банк" and "зелён" in post_low and "цен" in post_low and not any(x in post_low for x in ("ozon карт", "озон карт", "картой ozon банка", "картой озон банка")):
         return Evaluation(False, "marketplace_discount_without_bank_product")

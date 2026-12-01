@@ -3,6 +3,8 @@ name: Validate monitor changes
 on:
   pull_request:
     paths:
+      - 'collector.py'
+      - 'sources.py'
       - 'evaluator.py'
       - 'pipeline.py'
       - 'preview.py'
@@ -28,7 +30,7 @@ jobs:
   audit-preview:
     needs: regression
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 100
     steps:
       - name: Checkout working branch
         uses: actions/checkout@v4
