@@ -763,7 +763,7 @@ def official_alfa_rule_campaign_period(text: str) -> tuple[date, date] | None:
 def excluded_audience(text: str) -> bool:
     # Category "товары для детей" does not define the eligible audience.
     text = re.sub(r"\b(?:товар\w*|одежд\w*|обув\w*|подар\w*|игруш\w*)\s+для детей\b", "", text)
-    return any(x in text for x in EXCLUDE_KEYWORDS)
+    return bool(re.search(r"\bдетск\w*\s+карт\w*\b", text)) or any(x in text for x in EXCLUDE_KEYWORDS)
 
 
 def evaluate(item: RawItem) -> Evaluation:
