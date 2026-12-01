@@ -16,6 +16,7 @@ from sources import reference_urls
 EXTRA_OFFICIAL_HOSTS = {
     "Сбер": ("sberbank.ru",),
     "ПСБ": ("psbank.ru",),
+    "Альфа-Банк": ("alfabank.servicecdn.ru",),
 }
 
 

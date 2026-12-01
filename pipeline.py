@@ -280,7 +280,8 @@ def write_audit(start, end, evaluated, source_checks):
         "quality_missing_required_field", "quality_invalid_source",
         "no_reward", "no_conditions",
         "deadline_only_needs_start", "activity_month_only_needs_terms",
-        "multiple_offers_require_split",
+        "multiple_offers_require_split", "conflicting_campaign_periods",
+        "no_customer_action", "no_banking_context",
     }
     review_path = ARTIFACT_DIR / f"review_queue_{period_key}.csv"
     with review_path.open("w", encoding="utf-8-sig", newline="") as f:
