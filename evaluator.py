@@ -12,7 +12,7 @@ from bs4 import BeautifulSoup
 
 urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 
-from collector import RawItem, clean_text, _fetch_document
+from collector import RawItem, clean_text, _fetch_document, content_text, decode_web_response, reject_access_page
 from sources import official_link_priority
 from official_rules_search import discover_official_rule_urls
 
@@ -31,15 +31,16 @@ MONTHS_LOCATIVE = {
 PROMO_SIGNALS = (
     "акци", "кешбэк", "кэшбэк", "бонус", "розыгрыш", "подар",
     "скидк", "промокод", "выигра", "приз", "вернем", "вернём",
+    "сертификат", "подарочн", "поощрен", "разыгра", "разыгрыв", "бесплатно", "без комиссии", "реферал", "приведи друга", "пригласите друга", "деньги за рекомендац",
 )
 ACTION_SIGNALS = (
     # Только явные клиентские действия по продукту/транзакции.
     # Нельзя использовать существительные вроде "покупки"/"перевод" или
     # общее "участвовать": иначе в Daily Banking попадают конкурсы и
     # нефинансовые промо, где эти слова встречаются лишь в описании приза.
-    "оформ", "закаж", "соверш", "оплат", "оплачива", "потрать", "покупайт", "купит",
+    "оформ", "закаж", "соверш", "оплат", "оплачива", "потрать", "покупайт", "купит", "осуществить", "выбирайте", "забронируйте", "рекомендуйте", "воспользуетесь", "пригласите", "приглашайте", "порекомендуйте", "приведите", "отправьте ссылку",
     "попол", "снимайт", "снять", "перевед", "подключ", "активир",
-    "откро",
+    "откро", "перенес", "перенос", "зачисл", "выпуст",
 )
 
 ACTION_PATTERNS = (
@@ -47,12 +48,15 @@ ACTION_PATTERNS = (
     r"\bзарегистриру\w*\s+(?:в|на)\s+(?:акци\w*|программ\w*)",
     r"\bвыберите\s+(?:категори\w*|предложени\w*|кешбэк\w*|кэшбэк\w*)",
     r"\bиспользуйте\s+промокод",
+    r"\bза\s+кажд\w*\s+\d[\d\s]*\s*(?:₽|руб\w*)[^.!?]{0,150}(?:билет|шанс|бонус|приз)",
+    r"\bзакупайтесь\s+от\s+\d",
+    r"\b(?:получите|получать|получайте)\s+зарплат\w*\s+на\s+карт",
 )
 BANKING_CONTEXT = (
     "карт", "дебетов", "счет", "счёт", "платеж", "оплат", "покуп",
     "перевод", "попол", "сняти", "банкомат", "кешбэк", "кэшбэк",
     "балл", "кошелек", "кошелёк", "вклад", "страхован", "осаго",
-    "каско", "pay", "пэй",
+    "каско", "pay", "пэй", "зарплат", "перенос номера", "оплата улыбкой", "втб онлайн", "приложении банка",
 )
 EXCLUDE_KEYWORDS = (
     "детская карта", "детской карт", "детских карт", "для детей",
@@ -172,10 +176,9 @@ def fetch_page_text(url: str) -> str:
         response.raise_for_status()
         if "text/html" not in response.headers.get("content-type", "").lower():
             return ""
-        soup = BeautifulSoup(response.text, "html.parser")
-        for tag in soup(["script", "style", "noscript"]):
-            tag.decompose()
-        return clean_text(soup.get_text(" ", strip=True))[:40000]
+        soup = BeautifulSoup(decode_web_response(response), "html.parser")
+        reject_access_page(clean_text(soup.get_text(" ", strip=True)))
+        return content_text(soup)[:40000]
     except Exception:
         try:
             response = requests.get(
@@ -187,7 +190,9 @@ def fetch_page_text(url: str) -> str:
                 },
             )
             response.raise_for_status()
-            return clean_text(response.text)[:40000]
+            text = clean_text(decode_web_response(response))
+            reject_access_page(text)
+            return text[:40000]
         except Exception:
             return ""
 
@@ -307,6 +312,13 @@ def parse_numeric_date(day: str, month: str, year: str) -> date | None:
 
 
 def extract_period(text: str, publication_date: date) -> tuple[date, date] | None:
+    # Normalize legal-document time stamps and date suffixes, not the dates.
+    text = re.sub(r"\b\d{1,2}:\d{2}(?::\d{2})?\b", "", text)
+    text = re.sub(r"\b\d{1,2}\s*(?:час(?:ов|а)?|ч\.)\s*\d{1,2}\s*(?:минут(?:а|ы)?|мин\.)(?:\s*\d{1,2}\s*(?:секунд(?:а|ы)?|сек\.))?", "", text, flags=re.I)
+    text = re.sub(r"[«»“”]", "", text)
+    text = re.sub(r"(?<=\d{4})\s+(?:года|г\.)", "", text, flags=re.I)
+    text = re.sub(r"\s+", " ", text)
+    text = re.sub(r"\bдо\b", "по", text, flags=re.I)
     # Two explicit adjacent calendar dates, including cross-month weekends:
     # "на 31 октября и 1 ноября" is a two-day offer, not a single day.
     month_names = "|".join(MONTHS.keys())
@@ -398,6 +410,56 @@ def extract_period(text: str, publication_date: date) -> tuple[date, date] | Non
         return date(year, month, 1), date(year, month, monthrange(year, month)[1])
 
     return None
+
+
+def declared_campaign_period(text: str, reference_date: date) -> tuple[tuple[date, date] | None, str]:
+    """Read a named CAMPAIGN period, not a draw, payout or purchase deadline.
+
+    Only a full year-anchored period is accepted from documents. Absence of a
+    year or a conflicting/malformed period is sent to manual review. This is
+    stronger evidence than the first numeric pair on a long rules page.
+    """
+    # Customer participation outranks the administrative payout/draw window.
+    participation = re.compile(r"(?:период|срок)\s+(?:активного\s+|принятия\s+)?участия\s+в\s+акции", re.I)
+    active = []
+    for marker in participation.finditer(text):
+        chunk = text[marker.end():marker.end()+230]
+        chunk = re.split(r"\b\d+\.\d+\.\s", chunk, maxsplit=1)[0]
+        if re.search(r"\b20\d{2}\b", chunk):
+            try:
+                pair = extract_period(chunk, reference_date)
+            except ValueError:
+                pair = None
+            if pair:
+                active.append((pair, tidy(marker.group(0) + chunk[:170])))
+    if len({pair for pair, _ in active}) > 1:
+        return None, "conflicting_campaign_periods"
+    if active:
+        return active[0]
+    markers = re.compile(
+        r"(?:общий\s+)?(?:период|срок)\s+проведения\s+"
+        r"(?:настоящей\s+)?акции"
+        r"|акци[яи]\s+(?:действу\w*|провод\w*|проход\w*)",
+        re.IGNORECASE,
+    )
+    found = []
+    for m in markers.finditer(text):
+        chunk = text[m.end():m.end() + 230]
+        chunk = re.split(r"(?:(?:Период|Срок)\s+(?:выплаты|начисления|совершения|участия|приема|приёма))", chunk, maxsplit=1, flags=re.IGNORECASE)[0]
+        if not re.search(r"\b20\d{2}\b", chunk):
+            continue
+        try:
+            period = extract_period(chunk, reference_date)
+        except ValueError:
+            period = None
+        if period:
+            found.append((period, tidy(text[m.start():m.end()] + chunk[:170])))
+    if not found:
+        return None, ""
+    distinct = {pair for pair, _ in found}
+    if len(distinct) > 1:
+        return None, "conflicting_campaign_periods"
+    return found[0]
 
 
 def extract_single_day_event(text: str, publication_date: date) -> tuple[date, date] | None:
@@ -496,7 +558,16 @@ def period_from_matching_rules(
                 if item.published_at is None and not re.search(r"\b20\d{2}\b", excerpt):
                     continue
                 reference_date = item.published_at.date() if item.published_at else date.today()
-                period = extract_period(excerpt, reference_date)
+                declared, declaration_text = declared_campaign_period(
+                    excerpt, reference_date,
+                )
+                if declaration_text == "conflicting_campaign_periods":
+                    continue
+                # Only rules clearly describing the same reward may supply
+                # dates; the named campaign period outranks a random example.
+                period = declared
+                if period is None and "период проведения акции" not in excerpt.lower():
+                    period = extract_period(excerpt, reference_date)
                 if period:
                     return period
             start = pos + len(needle)
@@ -524,6 +595,9 @@ def make_title(post_text: str, bank: str) -> str:
         pct = re.search(r"\b\d{1,3}\s*%", text)
         return f"Скидка {tidy(pct.group(0))} на пополнение Apple ID" if pct else "Скидка на пополнение Apple ID"
 
+    named = re.search(r"(?:правила|условия)\s+(?:проведения\s+)?(?:маркетинговой\s+)?акции\s+[«\"]([^»\"]{3,110})[»\"]", text, re.I)
+    if named:
+        return tidy(named.group(1))
     for sentence in sentences(text):
         if any(x in sentence.lower() for x in PROMO_SIGNALS):
             sentence = re.sub(r"^(дарим|получайте|получите)\s+", "", sentence, flags=re.IGNORECASE)
@@ -535,6 +609,10 @@ def make_title(post_text: str, bank: str) -> str:
 def extract_reward(post_text: str, evidence_text: str, bank: str) -> str:
     post = tidy(post_text)
     low = post.lower()
+    # Legal prize definitions often spell out the amount in parentheses.
+    prize = re.search(r"(?:поощрение\s*/\s*приз|приз)\s*[-–—]\s*денежное вознаграждение[^.]{0,100}?в размере\s+(\d[\d ]*)\s*(?:\([^)]{1,80}\)\s*)?(руб\w*|₽)", post, re.I)
+    if prize:
+        return "Розыгрыш: приз " + tidy(prize.group(1) + " " + prize.group(2))
 
     if "золот" in low and "яблок" in low:
         pct = re.search(r"\b\d{1,3}\s*%", post)
@@ -585,10 +663,21 @@ def extract_reward(post_text: str, evidence_text: str, bank: str) -> str:
     if cash_return:
         return f"Возврат {tidy(cash_return.group(1))}"
 
+    # A certificate is the reward, not the customer's payment amount.
+    cert = re.search(
+        r"сертификат(?:\s+[«\"„][^»\"“]{1,55}[»\"“])?"
+        r"\s+(?:номиналом|на\s+сумму|в\s+размере)\s*"
+        r"(\d[\d\s]{0,10}\s*(?:₽|руб\w*))"
+        r"|сертификат\s+(\d[\d\s]{0,10}\s*(?:₽|руб\w*))",
+        post, re.IGNORECASE,
+    )
+    if cert:
+        return f"Сертификат {tidy(cert.group(1) or cert.group(2))}"
+
     for source in (post, evidence_text):
         for sentence in sentences(source):
             low_sentence = sentence.lower()
-            if any(x in low_sentence for x in ("кешбэк", "кэшбэк", "бонус", "розыгрыш", "подар", "приз", "скидк")):
+            if any(x in low_sentence for x in ("кешбэк", "кэшбэк", "бонус", "розыгрыш", "подар", "приз", "скидк", "сертификат")):
                 without_dates = re.sub(r"\b\d{1,2}[./]\d{1,2}(?:[./]\d{2,4})?\b", "", sentence)
                 if re.search(r"\d[\d\s]*(?:%|₽|руб)|\b\d+\s*балл", without_dates, re.IGNORECASE):
                     return tidy(sentence)
@@ -626,6 +715,8 @@ def extract_conditions(post_text: str, evidence_text: str, bank: str) -> str:
         return result + "."
 
     for pattern in (
+        r"(За каждые\s+\d[^.!?;]*[.!?;]?)",
+        r"(\d{1,2}\s+[а-яё]+\s+закупайтесь[^.!?]*[.!?]?\s*(?:А оплачивайте[^.!?]*[.!?]?)?)",
         r"(Чтобы участвовать[^.!?]*[.!?]?)",
         r"(Оплатите[^.!?]*[.!?]?)",
         r"(Оплатить[^.!?]*[.!?]?)",
@@ -635,6 +726,8 @@ def extract_conditions(post_text: str, evidence_text: str, bank: str) -> str:
         r"(Снимите[^.!?]*[.!?]?)",
         r"(Активируйте[^.!?]*[.!?]?)",
         r"(Зарегистрируйтесь[^.!?]*[.!?]?)",
+        r"(Переведите\s+зарплату[^.!?]*[.!?]?)",
+        r"(Перенесите\s+номер[^.!?]*[.!?]?)",
         r"(Зайдите[^.!?]*[.!?]?)",
         r"(Заходите[^.!?]*[.!?]?)",
         r"(Выберите[^.!?]*[.!?]?)",
@@ -661,14 +754,16 @@ def classify_goal(post_text: str) -> str:
 
 def classify_mechanic(post_text: str) -> str:
     low = tidy(post_text).lower()
-    if "розыгрыш" in low or "разыгрыв" in low:
+    if any(x in low for x in ("розыгрыш", "разыгрыв", "разыгра")):
         return "розыгрыш"
+    if any(x in low for x in ("реферал", "пригласите друга", "приглашайте друзей", "приведи друга", "деньги за рекомендац", "рекомендацию карты")):
+        return "реферальная программа"
+    if "сертификат" in low or "подарочная карта" in low:
+        return "сертификат"
     if "кешбэк" in low or "кэшбэк" in low:
         return "кешбэк"
     if "скидк" in low or "промокод" in low:
         return "скидка / промокод"
-    if "реферал" in low or "пригласите друга" in low or "рекомендац" in low:
-        return "реферальная программа"
     if "бонус" in low or "балл" in low:
         return "бонусы"
     if re.search(r"\b(?:вернем|вернём|возвращаем)\s+\d", low):
@@ -699,10 +794,23 @@ def official_alfa_rule_campaign_period(text: str) -> tuple[date, date] | None:
     return None
 
 
+def excluded_audience(text: str, source_type: str = "telegram") -> bool:
+    # Category "товары для детей" does not define the eligible audience.
+    text = re.sub(r"\b(?:товар\w*|одежд\w*|обув\w*|подар\w*|игруш\w*)\s+для детей\b", "", text)
+    if source_type == "web":
+        # Explicit eligibility or campaign title, not a site-wide menu.
+        title = re.split(r"\b(?:url source\s*:|markdown content\s*:|1\.\s*общие положения\b)", text, maxsplit=1)[0][:220]
+        target = r"(?:детск\w*\s+карт\w*|для детей|private banking|premium|премиальн\w*\s+(?:клиент\w*|карт\w*|обслуживан\w*)|военн\w*\s+пенси\w*)"
+        if re.search(target, title):
+            return True
+        return bool(re.search(r"(?:акция\s+(?:только\s+)?для|участник\w*\s+(?:явля\w*|долж\w*|мож\w*)|предложение\s+для|оформите)\s+[^.!?]{0,80}" + target, text))
+    return bool(re.search(r"\bдетск\w*\s+карт\w*\b", text)) or any(x in text for x in EXCLUDE_KEYWORDS)
+
+
 def evaluate(item: RawItem) -> Evaluation:
     post_low = item.text.lower()
 
-    if any(x in post_low for x in EXCLUDE_KEYWORDS):
+    if excluded_audience(post_low, item.source_type):
         return Evaluation(False, "excluded_segment")
     if item.bank == "Ozon Банк" and "зелён" in post_low and "цен" in post_low and not any(x in post_low for x in ("ozon карт", "озон карт", "картой ozon банка", "картой озон банка")):
         return Evaluation(False, "marketplace_discount_without_bank_product")
@@ -744,21 +852,46 @@ def evaluate(item: RawItem) -> Evaluation:
         and item.source_type == "web"
         and tidy(item.text).lower().startswith(("правила проведения акции", "правила акции"))
     )
+    # Explicitly labelled campaign periods outrank dates of draws, payouts,
+    # activity windows, publications and deadlines on long official pages.
+    declared_period, declared_quote = declared_campaign_period(
+        item.text, reference_date,
+    )
     period = (
-        official_alfa_rule_campaign_period(item.text)
+        declared_period
+        if declared_period is not None
+        else official_alfa_rule_campaign_period(item.text)
         if is_official_alfa_rules
         else extract_period(item.text, reference_date)
         if item.published_at is not None or explicit_year
         else None
     )
-    if not period and item.published_at is not None:
-        period = extract_single_day_event(item.text, reference_date)
+    if declared_quote == "conflicting_campaign_periods":
+        # A conflict is a hard REVIEW result. A later one-day phrase or a
+        # second web lookup must never silently override it.
+        return Evaluation(
+            False, "conflicting_campaign_periods",
+            date_status="conflicting_campaign_periods",
+            date_evidence="Conflicting declared campaign periods",
+            evidence_url=item.url,
+        )
+    # A date of a concert, draw or action deadline is not a campaign period.
+    # Linked official rules outrank a date of a one-day benefit inside a longer campaign.
+    one_day = None
+    if not period and item.published_at is not None and extract_date_hint(item.text)[0] != "deadline_only":
+        one_day = extract_single_day_event(item.text, reference_date)
+    # An unlinked search result with the same percentage is insufficient
+    # to replace an explicit one-day offer. Keep it in the review queue.
+    if not period and not is_official_alfa_rules and (not one_day or any(is_external_link(link) for link in item.external_links)):
+        found, checked_evidence, checked_url = recheck_exact_period(item, evidence, evidence_url)
+        if found:
+            period, evidence, evidence_url = found, checked_evidence, checked_url
+    if not period and one_day:
+        period = one_day
+        evidence_url = item.url
 
     # Do not infer a period from the post date or a deadline alone.
-    if not period and not is_official_alfa_rules:
-        period, evidence, evidence_url = recheck_exact_period(
-            item, evidence, evidence_url,
-        )
+    # Rules recheck was already performed above.
 
     # Keep fields from the original offer together for audit and review.
     # The linked rules can establish dates only when the reward matches.
@@ -774,10 +907,14 @@ def evaluate(item: RawItem) -> Evaluation:
 
     if not period:
         date_status, date_evidence = extract_date_hint(item.text)
+        if declared_quote == "conflicting_campaign_periods":
+            date_status, date_evidence = "conflicting_campaign_periods", "More than one declared campaign period"
         reason = {
             "deadline_only": "deadline_only_needs_start",
             "activity_month_only": "activity_month_only_needs_terms",
         }.get(date_status, "no_exact_period_after_recheck")
+        if date_status == "conflicting_campaign_periods":
+            reason = "conflicting_campaign_periods"
         return Evaluation(
             False, reason, **base,
             date_status=date_status, date_evidence=date_evidence,
@@ -802,7 +939,7 @@ def evaluate(item: RawItem) -> Evaluation:
         True, "included", **base,
         promo_start=start, promo_end=end,
         date_status="single_day" if start == end else "exact_period",
-        date_evidence=(
+        date_evidence=declared_quote or (
             f"{start:%d.%m.%Y}" if start == end
             else f"{start:%d.%m.%Y} - {end:%d.%m.%Y}"
         ),

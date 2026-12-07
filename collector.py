@@ -23,12 +23,13 @@ MOSCOW = ZoneInfo("Europe/Moscow")
 PROMO_HINTS = (
     "акци", "кешбэк", "кэшбэк", "бонус", "розыгрыш", "подар",
     "скидк", "промокод", "выигра", "спецпредлож", "предложение",
-    "cashback", "promo",
+    "cashback", "promo", "сертификат", "поощрени", "приз", "разыгра", "разыгрыв", "бесплатно", "без комиссии", "реферал", "приведи друга", "пригласите друга", "деньги за рекомендац",
 )
 
 BANKING_HINTS = (
     "карт", "дебет", "плат", "покуп", "перевод", "попол", "сняти",
     "кошелек", "кошелёк", "pay", "кешбэк", "кэшбэк", "бонус",
+    "зарплат", "банковск", "страхован", "оплата улыбкой", "перенос номера", "втб онлайн",
 )
 
 DATE_PATTERNS = (
@@ -52,6 +53,7 @@ class RawItem:
     text: str
     url: str
     external_links: list[str]
+    raw_html: str = ""
 
 
 @dataclass
@@ -65,6 +67,7 @@ class SourceCheck:
     item_count: int = 0
     error: str = ""
     catalog_launch_hints: list[dict] = field(default_factory=list)
+    catalog_index: list[dict] = field(default_factory=list)
 
 
 def previous_calendar_week(now: datetime | None = None) -> tuple[datetime, datetime]:
@@ -176,6 +179,7 @@ def fetch_telegram_source(bank: str, source: dict, start: datetime, end: datetim
                     text=text,
                     url=post_url,
                     external_links=links,
+                    raw_html=str(text_tag)[:60000],
                 )
             )
 
@@ -401,6 +405,37 @@ def _http_get(url: str):
         return requests.get(url, verify=False, **kwargs)
 
 
+
+def decode_web_response(response) -> str:
+    """Prefer valid UTF-8 bytes over an incorrectly guessed HTTP charset."""
+    try:
+        return response.content.decode("utf-8-sig")
+    except (UnicodeDecodeError, AttributeError):
+        return response.text
+
+
+def reject_access_page(text: str) -> None:
+    low = text[:6000].lower()
+    markers = (
+        "возникла проблема при открытии сайта",
+        "не установлены сертификаты национального",
+        "target url returned error",
+        "access denied", "401 unauthorized", "403 forbidden",
+        "verify you are human", "checking your browser",
+    )
+    if any(marker in low for marker in markers):
+        raise RuntimeError("Source access blocked or returned an error page")
+
+
+def content_text(soup) -> str:
+    """Clean a copy so link discovery and publication metadata remain intact."""
+    copy = BeautifulSoup(str(soup), "html.parser")
+    for tag in copy.select("script, style, noscript, svg, nav, footer, [role=navigation], [role=banner], [role=contentinfo]"):
+        tag.decompose()
+    main = copy.select_one("main, [role=main], article")
+    return clean_text((main or copy).get_text(" ", strip=True))
+
+
 def _reader_fetch(url: str) -> tuple[str, BeautifulSoup | None, str]:
     reader_url = "https://r.jina.ai/" + url
     response = requests.get(
@@ -412,7 +447,8 @@ def _reader_fetch(url: str) -> tuple[str, BeautifulSoup | None, str]:
         },
     )
     response.raise_for_status()
-    text = clean_text(response.text)
+    text = clean_text(decode_web_response(response))
+    reject_access_page(text)
     if len(text) < 100:
         raise RuntimeError("Reader returned too little readable content")
     return text[:60000], None, url
@@ -431,10 +467,9 @@ def _fetch_document(url: str) -> tuple[str, BeautifulSoup | None, str]:
                 return text, None, final_url
             return _reader_fetch(url)
 
-        soup = BeautifulSoup(response.text, "html.parser")
-        for tag in soup(["script", "style", "noscript", "svg"]):
-            tag.decompose()
-        text = clean_text(soup.get_text(" ", strip=True))
+        soup = BeautifulSoup(decode_web_response(response), "html.parser")
+        reject_access_page(clean_text(soup.get_text(" ", strip=True)))
+        text = content_text(soup)
         if len(text) >= 100:
             return text[:60000], soup, final_url
     except Exception:
@@ -477,7 +512,21 @@ def fetch_web_source(bank: str, source: dict, start: datetime, end: datetime) ->
 
     candidate_urls: list[str] = []
     candidate_hints: dict[str, str] = {}
+    # Every indexed link is audited before evaluating or skipping documents.
+    catalog_index: list[dict] = [{
+        "url": root_url, "stage": "catalog_root",
+        "source_text_excerpt": root_text[:3000],
+        "link_label": source.get("role", "source_root"),
+    }]
 
+    # The official landing itself may be the offer; retain it if it contains
+    # both a promo and bank context, without asserting a verified date.
+    root_low = root_text.lower()
+    if source.get("role") == "campaign_landing" and any(x in root_low for x in PROMO_HINTS) and any(x in root_low for x in BANKING_HINTS):
+        items.append(RawItem(bank=bank, source_id=source["id"], source_type="web",
+            published_at=_extract_published_at_html(root_soup, final_root) if root_soup is not None else None,
+            text=root_text, url=final_root, external_links=[],
+            raw_html=str(root_soup)[:60000] if root_soup is not None else ""))
     if root_soup is not None:
         for a in root_soup.select("a[href]"):
             href = a.get("href") or ""
@@ -506,7 +555,7 @@ def fetch_web_source(bank: str, source: dict, start: datetime, end: datetime) ->
     # Каталоги просматриваются независимо от даты публикации. На карточке
     # акции дата может отсутствовать; её период проверяется позднее по правилам.
     # Срез в 35 ссылок не может служить доказательством полного охвата.
-    link_limit = 35
+    link_limit = int(source.get('link_limit', 35))
     # Date-labelled entries of the reporting week come first, not the
     # first 35 historical PDFs on a large rules page.
     reporting_monday = end.date() - timedelta(days=6)
@@ -514,7 +563,7 @@ def fetch_web_source(bank: str, source: dict, start: datetime, end: datetime) ->
         key=lambda url: 0 if (
             (date_hint := _catalog_launch_date_hint(candidate_hints.get(url, "")))
             and reporting_monday <= date_hint <= end.date()
-        ) else 1
+        ) else (2 if date_hint and date_hint < start.date() else 1)
     )
     exhausted_limit = len(candidate_urls) > link_limit
 
@@ -535,8 +584,23 @@ def fetch_web_source(bank: str, source: dict, start: datetime, end: datetime) ->
             "url": link,
             "catalog_text": hint[:450],
             "start_hint": launch.isoformat(),
-            "document_fetched": link in chosen_links,
+            "document_fetched": False,
         })
+
+    # Preserve *all* discovered links including the ones beyond the crawl cap.
+    index_by_url = {}
+    for url in candidate_urls:
+        entry = {
+            "url": url,
+            "stage": "queued_for_fetch" if url in chosen_links else "not_fetched_link_cap",
+            "link_label": candidate_hints.get(url, "")[:700],
+            "date_hint_unverified": (
+                _catalog_launch_date_hint(candidate_hints.get(url, "")).isoformat()
+                if _catalog_launch_date_hint(candidate_hints.get(url, "")) else ""
+            ),
+        }
+        catalog_index.append(entry)
+        index_by_url[url] = entry
 
     fetch_errors = 0
     for url in candidate_urls[:link_limit]:
@@ -546,19 +610,30 @@ def fetch_web_source(bank: str, source: dict, start: datetime, end: datetime) ->
 
         try:
             text, soup, final_url = _fetch_document(url)
-        except Exception:
+        except Exception as exc:
             fetch_errors += 1
+            index_by_url[url]["stage"] = "fetch_error"
+            index_by_url[url]["error"] = str(exc)[:250]
             continue
 
+        for lead in dated_catalog_leads:
+            if lead["url"] == url:
+                lead["document_fetched"] = True
+        index_by_url[url]["final_url"] = final_url
+        index_by_url[url]["source_text_excerpt"] = text[:4000]
         if len(text) < 100:
             fetch_errors += 1
+            index_by_url[url]["stage"] = "unreadable_document"
             continue
 
         low = text.lower()
         if not any(x in low for x in PROMO_HINTS):
+            index_by_url[url]["stage"] = "prefilter_no_promo_signal"
             continue
         if not any(x in low for x in BANKING_HINTS):
+            index_by_url[url]["stage"] = "prefilter_no_bank_context"
             continue
+        index_by_url[url]["stage"] = "raw_item_created"
 
         if soup is not None:
             published = _extract_published_at_html(soup, final_url)
@@ -592,6 +667,7 @@ def fetch_web_source(bank: str, source: dict, start: datetime, end: datetime) ->
                 text=text,
                 url=final_url,
                 external_links=links,
+                raw_html=str(soup)[:60000] if soup is not None else "",
             )
         )
 
@@ -616,6 +692,7 @@ def fetch_web_source(bank: str, source: dict, start: datetime, end: datetime) ->
         item_count=len(items),
         error=error,
         catalog_launch_hints=dated_catalog_leads,
+        catalog_index=catalog_index,
     )
 
 

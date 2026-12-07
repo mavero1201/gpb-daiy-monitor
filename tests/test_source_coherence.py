@@ -92,8 +92,10 @@ class SourceCoherenceTests(unittest.TestCase):
             extract_single_day_event(post, date(2026, 10, 22)),
             (date(2026, 10, 23), date(2026, 10, 23)),
         )
-        with patch("evaluator.build_evidence", return_value=(post, "https://t.me/AlfaBank/4874")):
+        with patch("evaluator.build_evidence", return_value=(post, "https://t.me/AlfaBank/4874")), \
+             patch("evaluator.recheck_exact_period") as lookup:
             result = evaluate(item(post, bank="Альфа-Банк"))
+            lookup.assert_not_called()
         self.assertTrue(result.included)
         self.assertEqual(validate_card(item(post, bank="Альфа-Банк"), result), "quality_single_day_requires_review")
 
