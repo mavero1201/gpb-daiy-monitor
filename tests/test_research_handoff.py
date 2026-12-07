@@ -14,8 +14,22 @@ class ResearchHandoffTests(unittest.TestCase):
     def test_require_complete_matrix(self):
         doc=fixture(); doc["coverage"].pop()
         with self.assertRaises(ValueError): validate(doc)
-    def test_block_incomplete_release(self):
+    def test_allow_partial_release_with_disclosure(self):
         doc=fixture(); doc["release"]=True; doc["coverage"][0]["status"]="limited"
+        doc["unresolved"]=[{"title":"Unverified lead"}]
+        validate(doc)
+        self.assertIn("Охват неполный",render(doc)[0])
+        self.assertNotIn("Unverified lead",render(doc)[0])
+    def test_block_empty_release(self):
+        doc=fixture(); doc["release"]=True; doc["campaigns"]=[]
+        with self.assertRaises(ValueError): validate(doc)
+    def test_block_unverified_start_even_with_limited_coverage(self):
+        doc=fixture(); doc["release"]=True; doc["coverage"][0]["status"]="limited"
+        doc["campaigns"][0]["start_evidence"]=""
+        with self.assertRaises(ValueError): validate(doc)
+    def test_block_unofficial_source_even_with_limited_coverage(self):
+        doc=fixture(); doc["release"]=True; doc["coverage"][0]["status"]="limited"
+        doc["campaigns"][0]["source_url"]="https://example.com/promo"
         with self.assertRaises(ValueError): validate(doc)
     def test_reject_duplicate(self):
         doc=fixture(); doc["campaigns"].append(dict(doc["campaigns"][0]))
