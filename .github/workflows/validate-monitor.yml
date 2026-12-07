@@ -40,7 +40,7 @@ jobs:
           python-version: '3.12'
       - name: Install dependencies
         run: pip install -r requirements.txt
-      - name: Collect and audit 23-29 November weekly audit (never publish)
+      - name: Collect and audit 30 November - 6 December weekly audit (never publish)
         env:
           PUBLISH_TO_TELEGRAM: '0'
           REPUBLISH_WEEK: '0'
@@ -55,8 +55,8 @@ jobs:
           import pipeline
           from sources import strict_coverage_failures
           zone = ZoneInfo("Europe/Moscow")
-          start = datetime.combine(date(2026, 11, 23), time.min, tzinfo=zone)
-          end = datetime.combine(date(2026, 11, 29), time.max, tzinfo=zone)
+          start = datetime.combine(date(2026, 11, 30), time.min, tzinfo=zone)
+          end = datetime.combine(date(2026, 12, 6), time.max, tzinfo=zone)
           empty_state = {"last_successful_period_start": None, "last_successful_period_end": None, "sent_promos": {}}
           def historical_collect(recovery_days=7):
               return collector.collect_period(start, end, recovery_days=recovery_days)
@@ -67,14 +67,14 @@ jobs:
           from preview import card
           from html import escape
           failures = strict_coverage_failures(checks)
-          blocks = ["<b>Мониторинг банковских акций Daily Banking</b>", "23-29 ноября 2026", "<i>Предпросмотр, не опубликовано. Охват источников требует проверки.</i>"]
+          blocks = ["<b>Мониторинг банковских акций Daily Banking</b>", "30 ноября - 6 декабря 2026", "<i>Предпросмотр, не опубликовано. Охват источников требует проверки.</i>"]
           for item, result, pid, recovered_flag in included + recovered:
               blocks.append("<b>" + escape(item.bank) + "</b>\n" + card(item, result, recovered_flag))
           if not included and not recovered:
               blocks.append("Нет предложений, допущенных алгоритмом. Это не означает отсутствие акций.")
           if failures:
               blocks.append("<i>Неполный охват: " + escape(", ".join(failures)) + "</i>")
-          Path("artifacts/preview_2026-11-23_2026-11-29.html").write_text("\n\n".join(blocks), encoding="utf-8")
+          Path("artifacts/preview_2026-11-30_2026-12-06.html").write_text("\n\n".join(blocks), encoding="utf-8")
           print("WEEKLY AUDIT:", start.date(), end.date())
           print("RAW ITEMS:", len(evaluated), "ELIGIBLE:", len(included), "RECOVERED:", len(recovered))
           print("REQUIRED SOURCE COVERAGE FAILURES:", strict_coverage_failures(checks))
@@ -84,7 +84,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: monitor-weekly-2026-11-23_2026-11-29
+          name: monitor-weekly-2026-11-30_2026-12-06
           path: artifacts/
           if-no-files-found: ignore
           retention-days: 90

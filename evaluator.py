@@ -799,7 +799,7 @@ def excluded_audience(text: str, source_type: str = "telegram") -> bool:
     text = re.sub(r"\b(?:товар\w*|одежд\w*|обув\w*|подар\w*|игруш\w*)\s+для детей\b", "", text)
     if source_type == "web":
         # Explicit eligibility or campaign title, not a site-wide menu.
-        title = re.split(r"\b(?:url source:|markdown content:|1\.\s*общие положения)\b", text, maxsplit=1)[0][:220]
+        title = re.split(r"\b(?:url source\s*:|markdown content\s*:|1\.\s*общие положения\b)", text, maxsplit=1)[0][:220]
         target = r"(?:детск\w*\s+карт\w*|для детей|private banking|premium|премиальн\w*\s+(?:клиент\w*|карт\w*|обслуживан\w*)|военн\w*\s+пенси\w*)"
         if re.search(target, title):
             return True
@@ -877,10 +877,18 @@ def evaluate(item: RawItem) -> Evaluation:
         )
     # A date of a concert, draw or action deadline is not a campaign period.
     # Linked official rules outrank a date of a one-day benefit inside a longer campaign.
-    if not period and not is_official_alfa_rules:
-        period, evidence, evidence_url = recheck_exact_period(item, evidence, evidence_url)
+    one_day = None
     if not period and item.published_at is not None and extract_date_hint(item.text)[0] != "deadline_only":
-        period = extract_single_day_event(item.text, reference_date)
+        one_day = extract_single_day_event(item.text, reference_date)
+    # An unlinked search result with the same percentage is insufficient
+    # to replace an explicit one-day offer. Keep it in the review queue.
+    if not period and not is_official_alfa_rules and (not one_day or any(is_external_link(link) for link in item.external_links)):
+        found, checked_evidence, checked_url = recheck_exact_period(item, evidence, evidence_url)
+        if found:
+            period, evidence, evidence_url = found, checked_evidence, checked_url
+    if not period and one_day:
+        period = one_day
+        evidence_url = item.url
 
     # Do not infer a period from the post date or a deadline alone.
     # Rules recheck was already performed above.
