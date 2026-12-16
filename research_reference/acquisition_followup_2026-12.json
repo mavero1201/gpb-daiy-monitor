@@ -1,0 +1,69 @@
+{
+  "note": "Historical leads from 16 December follow-up discussion, not independently reverified by this configuration change. Do not treat as publication-ready.",
+  "items": [
+    {
+      "bank": "Альфа-Банк",
+      "title": "Промокод Золотое Яблоко за рекомендацию продукта",
+      "source_url": "https://alfabank.servicecdn.ru/site-upload/f4/b8/6326/faq-golden-apple-promocode.pdf",
+      "reported_start": "2026-12-11",
+      "status": "verify eligibility and participation dates"
+    },
+    {
+      "bank": "МТС Банк",
+      "title": "Сертификат 3500 ₽ за кредитную карту",
+      "source_url": "https://storage.yandexcloud.net/gbplus/pdf/mtsd_kk_podarok_flash_rules.pdf",
+      "reported_start": "2026-12-07",
+      "status": "verify organizer authority, scope and official bank source"
+    },
+    {
+      "bank": "ОТП Банк",
+      "title": "Розыгрыш 100000 ₽ за рекомендацию кредитной карты",
+      "source_url": "https://t.me/otpbanknews/1958",
+      "status": "verify explicit launch wording and date"
+    },
+    {
+      "bank": "ОТП Банк",
+      "title": "До 4000 ₽ за рекомендацию кредитной карты",
+      "source_url": "https://t.me/otpbanknews/1957",
+      "status": "verify start of changed terms"
+    },
+    {
+      "bank": "ОТП Банк",
+      "title": "Новогодье: промокод за оформление карты",
+      "source_url": "https://t.me/otpbanknews/1959",
+      "status": "verify launch date"
+    },
+    {
+      "bank": "ПСБ",
+      "title": "5000 баллов за оформление карты в МЕГА",
+      "source_url": "https://t.me/psbbank/3808",
+      "status": "verify launch date"
+    },
+    {
+      "bank": "Т-Банк",
+      "title": "Розыгрыш за подключение социального счёта",
+      "source_url": "https://t.me/tbank/11351",
+      "status": "verify launch and scope"
+    },
+    {
+      "bank": "Т-Банк",
+      "title": "5000 ₽ за рекомендацию кредитной карты",
+      "source_url": "https://t.me/tbank/11373",
+      "status": "verify start of changed terms"
+    },
+    {
+      "bank": "ВТБ",
+      "title": "По 2000 ₽ за рекомендацию карты или стикера",
+      "source_url": "https://t.me/bankvtb/3976",
+      "status": "verify start of changed terms"
+    },
+    {
+      "bank": "Ozon Банк",
+      "title": "Розыгрыш 5 млн рублей в Приведи друга",
+      "source_url": "https://finance.ozon.ru/products",
+      "reported_start": "2026-12-14",
+      "reported_end": "2027-01-17",
+      "status": "priority for 14–20 December: retrieve concrete rules and confirm dates, scope and action"
+    }
+  ]
+}
