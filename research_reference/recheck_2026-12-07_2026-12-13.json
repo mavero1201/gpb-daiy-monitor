@@ -1,0 +1,141 @@
+{
+  "period_start": "2026-12-07",
+  "period_end": "2026-12-13",
+  "review_date": "2026-12-16",
+  "type": "acquisition_recheck",
+  "release": false,
+  "original_issue": "research_inbox/2026-12-07_2026-12-13.json",
+  "archive": {
+    "artifact_id": 16793624777,
+    "raw_items": 509,
+    "source_checks": 43
+  },
+  "method": "Opened the actual raw archive; focused review of acquisition/referral/activation terms and date-bearing documents, targeted external search across 12 banks, official-source checks. Not a completed 96-cell audit. Original Telegram delivery unchanged.",
+  "items": [
+    {
+      "bank": "Альфа-Банк",
+      "title": "Промокод Золотое Яблоко 1500 ₽ за рекомендацию продукта",
+      "start": "2026-12-11",
+      "end": "2026-12-31",
+      "source_url": "https://alfabank.servicecdn.ru/site-upload/f4/b8/6326/faq-golden-apple-promocode.pdf",
+      "goal": "MGM/NTB",
+      "evidence": "FAQ, вопросы 1–2: активация задания, переход друга по уникальной ссылке, новый клиент и выполнение условий до 31 декабря; скидка 1500 ₽ при покупке от 5000 ₽.",
+      "status": "date_and_mechanics_verified_scope_pending",
+      "note": "Не подтверждено, кому именно доступно задание в приложении."
+    },
+    {
+      "bank": "МТС Банк",
+      "title": "Сертификат 3500 ₽ за кредитную карту",
+      "start": "2026-12-07",
+      "end": "2026-12-09",
+      "source_url": "https://storage.yandexcloud.net/gbplus/pdf/mtsd_kk_podarok_flash_rules.pdf",
+      "goal": "CPA/оформление/NTA",
+      "evidence": "Правила ООО ГЕТБЛОГГЕР, п. 2.3, 3.1–3.2: заявки 7–9 декабря, сертификат за карту и покупки от 500 ₽ за счёт кредитного лимита; отсутствие карты/заявки 180 дней.",
+      "status": "organizer_rules_verified_bank_confirmation_pending",
+      "note": "Только партнёрский источник; сроки покупок в п.2.3 и 3.2 неоднозначны, не объединять."
+    },
+    {
+      "bank": "ОТП Банк",
+      "title": "Розыгрыш 100000 ₽ за рекомендацию кредитной карты",
+      "announced": "2026-12-08",
+      "source_url": "https://t.me/otpbanknews/1958",
+      "goal": "MGM/оформление/NTA",
+      "evidence": "Архив: банк сообщает «запускаем розыгрыш», друг оформляет карту и тратит от 10000 ₽ за 60 дней; 3000/4000 ₽ рекомендателю; розыгрыш до 28 февраля.",
+      "status": "official_launch_announcement_exact_start_pending"
+    },
+    {
+      "bank": "ОТП Банк",
+      "title": "До 4000 ₽ за рекомендацию кредитной карты",
+      "announced": "2026-12-08",
+      "source_url": "https://t.me/otpbanknews/1957",
+      "goal": "MGM",
+      "status": "new_terms_date_pending",
+      "note": "Вторичные публикации сообщают об изменении базовой программы с 1 декабря; новые бонусы 3000/4000 не имеют отдельного подтверждения старта."
+    },
+    {
+      "bank": "ОТП Банк",
+      "title": "Новогодье: 500 ₽ за оформление и активацию карты",
+      "announced": "2026-12-09",
+      "reported_start": "2026-12-07",
+      "reported_end": "2027-01-10",
+      "source_url": "https://t.me/otpbanknews/1959",
+      "secondary_url": "https://privatbankrf.ru/aktsii/akcziya-promokod-za-aktivacziyu-debetovoj-otp-karty-ot-ao-otp-bank.html",
+      "goal": "оформление/NTA",
+      "status": "official_mechanic_secondary_dates_only",
+      "note": "Лендинг https://www.otpbank.ru/landing/advent2027/ не открылся; точные даты только во вторичном источнике."
+    },
+    {
+      "bank": "ПСБ",
+      "title": "МЕГАкешбэк 5000 баллов за оформление карты",
+      "announced": "2026-12-07",
+      "source_url": "https://t.me/psbbank/3808",
+      "goal": "оформление/NTA",
+      "status": "exact_start_pending",
+      "note": "Официальный пост: оформление в МЕГА до 31.12, покупки 30000 ₽ за 14 дней."
+    },
+    {
+      "bank": "Т-Банк",
+      "title": "20 призов по 5000 ₽ за подключение социального счёта",
+      "announced": "2026-12-07",
+      "source_url": "https://t.me/tbank/11351",
+      "goal": "социальные зачисления/розыгрыш",
+      "status": "exact_start_pending",
+      "note": "Пост и MAX подтверждают участие до 23.12, но не старт."
+    },
+    {
+      "bank": "Т-Банк",
+      "title": "5000 ₽ за рекомендацию кредитной карты",
+      "announced": "2026-12-09",
+      "source_url": "https://t.me/tbank/11373",
+      "goal": "MGM",
+      "status": "new_terms_date_pending"
+    },
+    {
+      "bank": "ВТБ",
+      "title": "По 2000 ₽ за рекомендацию карты или стикера",
+      "announced": "2026-12-10",
+      "source_url": "https://t.me/bankvtb/3976",
+      "goal": "MGM/оформление",
+      "status": "new_terms_date_pending"
+    },
+    {
+      "bank": "Wildberries Банк",
+      "title": "По 1500 баллов обоим за оформление карты по рекомендации",
+      "source_url": "https://www.banki.ru/services/responses/bank/response/13656204/",
+      "goal": "MGM",
+      "status": "likely_prior_week_secondary_evidence",
+      "note": "Отзыв 4.12 описывает бонус уже 3–4 декабря; первичные правила недоступны. Не включать в 7–13 декабря по дате публикации вторичного обзора."
+    },
+    {
+      "bank": "Ozon Банк",
+      "title": "Сертификат 500 ₽ за оформление дебетовой карты",
+      "source_url": "https://max.ru/BankiTG/AaJQw-kqXrk",
+      "goal": "CPA/оформление",
+      "status": "secondary_lead_only"
+    },
+    {
+      "bank": "Альфа-Банк",
+      "title": "Сертификат 4000 ₽ за кредитную карту 12 декабря",
+      "source_url": "https://telemoon.app/channel/bankitg/posts",
+      "goal": "CPA/оформление",
+      "status": "secondary_lead_only"
+    },
+    {
+      "bank": "Альфа-Банк",
+      "title": "Розыгрыш за обновление приложения",
+      "announced": "2026-12-10",
+      "source_url": "https://t.me/alfa_vygodno/1957",
+      "goal": "активация сервиса",
+      "status": "exact_start_and_rules_pending"
+    },
+    {
+      "bank": "Ozon Банк",
+      "title": "Рефинансирование с кредитной картой",
+      "source_url": "https://finance.ozon.ru/products",
+      "goal": "использование продукта",
+      "status": "catalog_rule_date_only",
+      "note": "Каталог показывает правила от 13.12; полный документ и период участия не получены."
+    }
+  ],
+  "conclusion": "Two dated campaigns documented but missing one mandatory inclusion criterion each. No additional cards approved for automatic Telegram publication. Do not overwrite or resend delivered issue. Targeted review not proof of exhaustive recall."
+}
