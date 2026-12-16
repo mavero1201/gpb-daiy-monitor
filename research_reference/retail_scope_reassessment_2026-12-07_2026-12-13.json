@@ -1,0 +1,27 @@
+{
+  "period_start": "2026-12-07",
+  "period_end": "2026-12-13",
+  "review_date": "2026-12-16",
+  "type": "retail_scope_reassessment",
+  "original_review": "research_reference/recheck_2026-12-07_2026-12-13.json",
+  "note": "Reclassification based on stored evidence, not new independent verification. Original delivery unchanged.",
+  "items": [
+    {
+      "bank": "Альфа-Банк",
+      "title": "Промокод Золотое Яблоко 1500 ₽ за рекомендацию продукта",
+      "source_url": "https://alfabank.servicecdn.ru/site-upload/f4/b8/6326/faq-golden-apple-promocode.pdf",
+      "reported_start": "2026-12-11",
+      "reported_end": "2026-12-31",
+      "status": "mass_scope_objection_removed; eligible on prior recorded date and retail evidence, pending source recheck before supplementary delivery",
+      "note": "Неизвестная доступность задания больше не причина исключения. Повторное открытие PDF в текущем сеансе недоступно."
+    },
+    {
+      "bank": "МТС Банк",
+      "title": "Сертификат 3500 ₽ за кредитную карту",
+      "source_url": "https://storage.yandexcloud.net/gbplus/pdf/mtsd_kk_podarok_flash_rules.pdf",
+      "status": "retail_scope_eligible_but_bank_source_pending",
+      "note": "Ограничение CPA-канала не блокирует; подтверждение банка по действующей политике источников остаётся необходимым."
+    }
+  ],
+  "release": false
+}

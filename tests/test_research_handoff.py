@@ -38,3 +38,15 @@ class ResearchHandoffTests(unittest.TestCase):
         self.assertTrue(official_url("Т-Банк","https://max.ru/tbank/AaI8Q19NUtU"))
         self.assertFalse(official_url("Т-Банк","https://max.ru/random/AaI8Q19NUtU"))
         self.assertFalse(official_url("ВТБ","https://vtb.ru.evil.example/promo"))
+
+    def test_retail_targeted_offer_without_mass_evidence(self):
+        doc=fixture(); doc["campaigns"][0]["scope"]="daily_banking_retail"
+        doc["campaigns"][0]["scope_evidence"]="Персональное задание держателю розничной дебетовой карты"
+        validate(doc)
+    def test_reject_business_scope(self):
+        doc=fixture(); doc["campaigns"][0]["scope"]="business"
+        with self.assertRaises(ValueError): validate(doc)
+    def test_retail_scope_still_requires_product_evidence(self):
+        doc=fixture(); doc["campaigns"][0]["scope"]="daily_banking_retail"
+        doc["campaigns"][0]["scope_evidence"]=""
+        with self.assertRaises(ValueError): validate(doc)

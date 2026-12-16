@@ -74,8 +74,8 @@ def validate(doc):
         if not re.fullmatch(r"[a-z0-9][a-z0-9_-]{2,100}",row["key"]) or row["key"] in identities:
             raise ValueError("Duplicate or invalid campaign key")
         identities.add(row["key"])
-        if row.get("scope")!="daily_banking_mass":
-            raise ValueError("Campaign must be verified mass-market Daily Banking")
+        if row.get("scope") not in ("daily_banking_retail", "daily_banking_mass"):
+            raise ValueError("Campaign must be verified retail Daily Banking; business products excluded")
         launch=date.fromisoformat(row["start"])
         if not start<=launch<=end:
             raise ValueError("Campaign start outside issue")
