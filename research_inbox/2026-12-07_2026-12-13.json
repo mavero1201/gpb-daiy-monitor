@@ -1,0 +1,1090 @@
+{
+  "period_start": "2026-12-07",
+  "period_end": "2026-12-13",
+  "release": true,
+  "campaigns": [
+    {
+      "bank": "ВТБ",
+      "key": "vtb-shopping-50-20261211",
+      "title": "До 50% кешбэка в ВТБ Шопинге",
+      "scope": "daily_banking_mass",
+      "mechanics": [
+        "кешбэк",
+        "транзакционная активность"
+      ],
+      "start": "2026-12-11",
+      "end": "2026-12-13",
+      "reward": "До 50% рублями без ограничения по сумме",
+      "conditions": "Выбрать товары с повышенным кешбэком в ВТБ Шопинге и оплатить картой ВТБ. Бесплатная доставка при заказе от 5 000 ₽.",
+      "source_url": "https://t.me/vtbvygoda/2273",
+      "start_source_url": "https://t.me/vtbvygoda/2273",
+      "start_evidence": "Официальный пост: с 11 по 13 декабря повышенный кешбэк до 50%.",
+      "scope_evidence": "Оплата картой ВТБ."
+    },
+    {
+      "bank": "Альфа-Банк",
+      "key": "alfa-dixy-wheel-20261207",
+      "title": "До 100% кешбэка в «Дикси Доставка»",
+      "scope": "daily_banking_mass",
+      "mechanics": [
+        "кешбэк",
+        "транзакционная активность"
+      ],
+      "start": "2026-12-07",
+      "end": "2027-01-07",
+      "reward": "До 100%; индивидуальная ставка и лимит в приложении",
+      "conditions": "Активировать колесо суперкешбэка и оплатить заказ от 2 500 ₽ с 7 по 13 декабря. После 13 декабря по правилам — 1%, максимум 1 балл за первую покупку.",
+      "source_url": "https://alfabank.servicecdn.ru/site-upload/4b/01/1007/baraban_dixy_dostavka_1226.pdf",
+      "start_source_url": "https://alfabank.servicecdn.ru/site-upload/4b/01/1007/baraban_dixy_dostavka_1226.pdf",
+      "start_evidence": "Правила: период с 7 декабря 2026 по 7 января 2027; дата подключения и повышенные начисления 7–13 декабря.",
+      "scope_evidence": "Правила для клиентов банка — физических лиц, операции по картам."
+    },
+    {
+      "bank": "Альфа-Банк",
+      "key": "alfa-rigla-zdravcity-20261207",
+      "title": "До 100% кешбэка в «Здравсити» и «Ригле»",
+      "scope": "daily_banking_mass",
+      "mechanics": [
+        "кешбэк",
+        "транзакционная активность"
+      ],
+      "start": "2026-12-07",
+      "end": "2027-01-06",
+      "reward": "До 100%; ставка и лимит в приложении",
+      "conditions": "Активировать колесо 7–11 декабря, оплатить покупку от 2 000 ₽ Альфа-Картой 11 декабря. В остальные дни по правилам — 1%, максимум 1 балл за первую подходящую покупку.",
+      "source_url": "https://t.me/alfa_vygodno/1955",
+      "start_source_url": "https://alfabank.servicecdn.ru/site-upload/69/0e/20418/rigla_friday_1112.pdf",
+      "start_evidence": "Правила: период с 7 декабря 2026 по 6 января 2027; подключение 7–11 декабря, повышенная ставка за покупки 11 декабря.",
+      "scope_evidence": "Физические лица, клиенты банка; карта."
+    },
+    {
+      "bank": "Альфа-Банк",
+      "key": "alfa-scotch-terrier-20261209",
+      "title": "30% кешбэка за товары Scotch Terrier",
+      "scope": "daily_banking_mass",
+      "mechanics": [
+        "кешбэк",
+        "транзакционная активность"
+      ],
+      "start": "2026-12-09",
+      "end": "2027-01-08",
+      "reward": "30%, максимум 3 000 Альфа-Баллов или миль",
+      "conditions": "Оплатить товары бренда картой и зарегистрировать чек через карточку акции в приложении.",
+      "source_url": "https://alfabank.servicecdn.ru/site-upload/f6/97/1007/cashoff_ScotchTerrier_1226.pdf",
+      "start_source_url": "https://alfabank.servicecdn.ru/site-upload/f6/97/1007/cashoff_ScotchTerrier_1226.pdf",
+      "start_evidence": "Правила: с 09.12.2026 по 08.01.2027, п. 3.2.",
+      "scope_evidence": "Клиенты банка от 18 лет; карта, покупка и регистрация чека."
+    },
+    {
+      "bank": "Альфа-Банк",
+      "key": "alfa-skating-20261210",
+      "title": "До 20% кешбэка на катках",
+      "scope": "daily_banking_mass",
+      "mechanics": [
+        "кешбэк",
+        "транзакционная активность"
+      ],
+      "start": "2026-12-10",
+      "end": "2027-03-01",
+      "reward": "20%, максимум 500 баллов или миль за отчётный период",
+      "conditions": "Оплатить покупку картой в участвующих ТСП из приложения к правилам. Доступно в том числе по обычным картам, не только детским.",
+      "source_url": "https://alfabank.servicecdn.ru/site-upload/f4/30/1007/katki_27.pdf",
+      "start_source_url": "https://alfabank.servicecdn.ru/site-upload/f4/30/1007/katki_27.pdf",
+      "start_evidence": "Период проведения акции с 10.12.2026 по 01.03.2027.",
+      "scope_evidence": "Пункт 5.1 предусматривает обычную карту и AlfaTravel наряду с детской."
+    },
+    {
+      "bank": "Альфа-Банк",
+      "key": "alfa-love-republic-20261211",
+      "title": "До 50% кешбэка в Love Republic",
+      "scope": "daily_banking_mass",
+      "mechanics": [
+        "кешбэк",
+        "транзакционная активность"
+      ],
+      "start": "2026-12-11",
+      "end": "2027-01-11",
+      "reward": "50%, максимум 10 000 баллов или миль 11 декабря",
+      "conditions": "Оплатить покупку от 7 000 ₽ Альфа-Картой 11 декабря. С 12 декабря по правилам — 1%, максимум 1 балл за первую покупку; подарочные сертификаты исключены.",
+      "source_url": "https://t.me/alfa_vygodno/1962",
+      "start_source_url": "https://alfabank.servicecdn.ru/site-upload/9b/2a/1007/friday_LoveRepublic_1112.pdf",
+      "start_evidence": "Период 11.12.2026–11.01.2027; повышенная ставка 11 декабря, п. 3.2.1.",
+      "scope_evidence": "Физические лица — клиенты банка, расходная операция от 7 000 ₽."
+    },
+    {
+      "bank": "МТС Банк",
+      "key": "mts-beauty-week-20261207",
+      "title": "До 10% кешбэка на косметику и парфюмерию",
+      "scope": "daily_banking_mass",
+      "mechanics": [
+        "кешбэк",
+        "транзакционная активность"
+      ],
+      "start": "2026-12-07",
+      "end": "2026-12-13",
+      "reward": "До 10%",
+      "conditions": "Оплачивать покупки дебетовой картой МТС Деньги; дополнительная категория подключается автоматически. Отдельный недельный этап декабрьского предложения.",
+      "source_url": "https://t.me/mts_bank_official/3277",
+      "start_source_url": "https://t.me/mts_bank_official/3277",
+      "start_evidence": "Официальный пост 8 декабря: 7–13 декабря до 10% на косметику и парфюмерию.",
+      "scope_evidence": "Дебетовая карта МТС Деньги; категория автоматически подключается."
+    }
+  ],
+  "coverage": [
+    {
+      "bank": "Газпромбанк",
+      "mechanic": "кешбэк",
+      "status": "limited",
+      "note": "21 пост, 24 веб-материала; часть документов общих продуктов, не подтверждены новые акции в периметре. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": []
+    },
+    {
+      "bank": "Газпромбанк",
+      "mechanic": "розыгрыш",
+      "status": "limited",
+      "note": "21 пост, 24 веб-материала; часть документов общих продуктов, не подтверждены новые акции в периметре. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": []
+    },
+    {
+      "bank": "Газпромбанк",
+      "mechanic": "реферальная программа",
+      "status": "limited",
+      "note": "21 пост, 24 веб-материала; часть документов общих продуктов, не подтверждены новые акции в периметре. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": []
+    },
+    {
+      "bank": "Газпромбанк",
+      "mechanic": "привлечение",
+      "status": "limited",
+      "note": "21 пост, 24 веб-материала; часть документов общих продуктов, не подтверждены новые акции в периметре. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": []
+    },
+    {
+      "bank": "Газпромбанк",
+      "mechanic": "транзакционная активность",
+      "status": "limited",
+      "note": "21 пост, 24 веб-материала; часть документов общих продуктов, не подтверждены новые акции в периметре. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": []
+    },
+    {
+      "bank": "Газпромбанк",
+      "mechanic": "скидка / промокод",
+      "status": "limited",
+      "note": "21 пост, 24 веб-материала; часть документов общих продуктов, не подтверждены новые акции в периметре. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": []
+    },
+    {
+      "bank": "Газпромбанк",
+      "mechanic": "другие механики",
+      "status": "limited",
+      "note": "21 пост, 24 веб-материала; часть документов общих продуктов, не подтверждены новые акции в периметре. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": []
+    },
+    {
+      "bank": "ВТБ",
+      "mechanic": "кешбэк",
+      "status": "limited",
+      "note": "26 постов, 14 веб-материалов, часть страниц ограничена; подтверждён ВТБ Шопинг; рефералка без даты начала. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": [
+        "https://t.me/vtbvygoda/2273",
+        "https://t.me/bankvtb/3976",
+        "https://t.me/vtbvygoda/2271",
+        "https://t.me/vtbvygoda/2272"
+      ]
+    },
+    {
+      "bank": "ВТБ",
+      "mechanic": "розыгрыш",
+      "status": "limited",
+      "note": "26 постов, 14 веб-материалов, часть страниц ограничена; подтверждён ВТБ Шопинг; рефералка без даты начала. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": [
+        "https://t.me/vtbvygoda/2273",
+        "https://t.me/bankvtb/3976",
+        "https://t.me/vtbvygoda/2271",
+        "https://t.me/vtbvygoda/2272"
+      ]
+    },
+    {
+      "bank": "ВТБ",
+      "mechanic": "реферальная программа",
+      "status": "limited",
+      "note": "26 постов, 14 веб-материалов, часть страниц ограничена; подтверждён ВТБ Шопинг; рефералка без даты начала. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": [
+        "https://t.me/vtbvygoda/2273",
+        "https://t.me/bankvtb/3976",
+        "https://t.me/vtbvygoda/2271",
+        "https://t.me/vtbvygoda/2272"
+      ]
+    },
+    {
+      "bank": "ВТБ",
+      "mechanic": "привлечение",
+      "status": "limited",
+      "note": "26 постов, 14 веб-материалов, часть страниц ограничена; подтверждён ВТБ Шопинг; рефералка без даты начала. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": [
+        "https://t.me/vtbvygoda/2273",
+        "https://t.me/bankvtb/3976",
+        "https://t.me/vtbvygoda/2271",
+        "https://t.me/vtbvygoda/2272"
+      ]
+    },
+    {
+      "bank": "ВТБ",
+      "mechanic": "транзакционная активность",
+      "status": "limited",
+      "note": "26 постов, 14 веб-материалов, часть страниц ограничена; подтверждён ВТБ Шопинг; рефералка без даты начала. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": [
+        "https://t.me/vtbvygoda/2273",
+        "https://t.me/bankvtb/3976",
+        "https://t.me/vtbvygoda/2271",
+        "https://t.me/vtbvygoda/2272"
+      ]
+    },
+    {
+      "bank": "ВТБ",
+      "mechanic": "скидка / промокод",
+      "status": "limited",
+      "note": "26 постов, 14 веб-материалов, часть страниц ограничена; подтверждён ВТБ Шопинг; рефералка без даты начала. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": [
+        "https://t.me/vtbvygoda/2273",
+        "https://t.me/bankvtb/3976",
+        "https://t.me/vtbvygoda/2271",
+        "https://t.me/vtbvygoda/2272"
+      ]
+    },
+    {
+      "bank": "ВТБ",
+      "mechanic": "другие механики",
+      "status": "limited",
+      "note": "26 постов, 14 веб-материалов, часть страниц ограничена; подтверждён ВТБ Шопинг; рефералка без даты начала. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": [
+        "https://t.me/vtbvygoda/2273",
+        "https://t.me/bankvtb/3976",
+        "https://t.me/vtbvygoda/2271",
+        "https://t.me/vtbvygoda/2272"
+      ]
+    },
+    {
+      "bank": "Альфа-Банк",
+      "mechanic": "кешбэк",
+      "status": "limited",
+      "note": "45 постов, 34 веб-материала; проверены доступные правила с датами; каталог ограничен. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": [
+        "https://alfabank.servicecdn.ru/site-upload/4b/01/1007/baraban_dixy_dostavka_1226.pdf",
+        "https://alfabank.servicecdn.ru/site-upload/69/0e/20418/rigla_friday_1112.pdf",
+        "https://alfabank.servicecdn.ru/site-upload/f6/97/1007/cashoff_ScotchTerrier_1226.pdf",
+        "https://alfabank.servicecdn.ru/site-upload/f4/30/1007/katki_27.pdf",
+        "https://alfabank.servicecdn.ru/site-upload/9b/2a/1007/friday_LoveRepublic_1112.pdf",
+        "https://t.me/alfa_vygodno/1947",
+        "https://t.me/alfa_vygodno/1945"
+      ]
+    },
+    {
+      "bank": "Альфа-Банк",
+      "mechanic": "розыгрыш",
+      "status": "limited",
+      "note": "45 постов, 34 веб-материала; проверены доступные правила с датами; каталог ограничен. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": [
+        "https://alfabank.servicecdn.ru/site-upload/4b/01/1007/baraban_dixy_dostavka_1226.pdf",
+        "https://alfabank.servicecdn.ru/site-upload/69/0e/20418/rigla_friday_1112.pdf",
+        "https://alfabank.servicecdn.ru/site-upload/f6/97/1007/cashoff_ScotchTerrier_1226.pdf",
+        "https://alfabank.servicecdn.ru/site-upload/f4/30/1007/katki_27.pdf",
+        "https://alfabank.servicecdn.ru/site-upload/9b/2a/1007/friday_LoveRepublic_1112.pdf",
+        "https://t.me/alfa_vygodno/1947",
+        "https://t.me/alfa_vygodno/1945"
+      ]
+    },
+    {
+      "bank": "Альфа-Банк",
+      "mechanic": "реферальная программа",
+      "status": "limited",
+      "note": "45 постов, 34 веб-материала; проверены доступные правила с датами; каталог ограничен. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": [
+        "https://alfabank.servicecdn.ru/site-upload/4b/01/1007/baraban_dixy_dostavka_1226.pdf",
+        "https://alfabank.servicecdn.ru/site-upload/69/0e/20418/rigla_friday_1112.pdf",
+        "https://alfabank.servicecdn.ru/site-upload/f6/97/1007/cashoff_ScotchTerrier_1226.pdf",
+        "https://alfabank.servicecdn.ru/site-upload/f4/30/1007/katki_27.pdf",
+        "https://alfabank.servicecdn.ru/site-upload/9b/2a/1007/friday_LoveRepublic_1112.pdf",
+        "https://t.me/alfa_vygodno/1947",
+        "https://t.me/alfa_vygodno/1945"
+      ]
+    },
+    {
+      "bank": "Альфа-Банк",
+      "mechanic": "привлечение",
+      "status": "limited",
+      "note": "45 постов, 34 веб-материала; проверены доступные правила с датами; каталог ограничен. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": [
+        "https://alfabank.servicecdn.ru/site-upload/4b/01/1007/baraban_dixy_dostavka_1226.pdf",
+        "https://alfabank.servicecdn.ru/site-upload/69/0e/20418/rigla_friday_1112.pdf",
+        "https://alfabank.servicecdn.ru/site-upload/f6/97/1007/cashoff_ScotchTerrier_1226.pdf",
+        "https://alfabank.servicecdn.ru/site-upload/f4/30/1007/katki_27.pdf",
+        "https://alfabank.servicecdn.ru/site-upload/9b/2a/1007/friday_LoveRepublic_1112.pdf",
+        "https://t.me/alfa_vygodno/1947",
+        "https://t.me/alfa_vygodno/1945"
+      ]
+    },
+    {
+      "bank": "Альфа-Банк",
+      "mechanic": "транзакционная активность",
+      "status": "limited",
+      "note": "45 постов, 34 веб-материала; проверены доступные правила с датами; каталог ограничен. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": [
+        "https://alfabank.servicecdn.ru/site-upload/4b/01/1007/baraban_dixy_dostavka_1226.pdf",
+        "https://alfabank.servicecdn.ru/site-upload/69/0e/20418/rigla_friday_1112.pdf",
+        "https://alfabank.servicecdn.ru/site-upload/f6/97/1007/cashoff_ScotchTerrier_1226.pdf",
+        "https://alfabank.servicecdn.ru/site-upload/f4/30/1007/katki_27.pdf",
+        "https://alfabank.servicecdn.ru/site-upload/9b/2a/1007/friday_LoveRepublic_1112.pdf",
+        "https://t.me/alfa_vygodno/1947",
+        "https://t.me/alfa_vygodno/1945"
+      ]
+    },
+    {
+      "bank": "Альфа-Банк",
+      "mechanic": "скидка / промокод",
+      "status": "limited",
+      "note": "45 постов, 34 веб-материала; проверены доступные правила с датами; каталог ограничен. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": [
+        "https://alfabank.servicecdn.ru/site-upload/4b/01/1007/baraban_dixy_dostavka_1226.pdf",
+        "https://alfabank.servicecdn.ru/site-upload/69/0e/20418/rigla_friday_1112.pdf",
+        "https://alfabank.servicecdn.ru/site-upload/f6/97/1007/cashoff_ScotchTerrier_1226.pdf",
+        "https://alfabank.servicecdn.ru/site-upload/f4/30/1007/katki_27.pdf",
+        "https://alfabank.servicecdn.ru/site-upload/9b/2a/1007/friday_LoveRepublic_1112.pdf",
+        "https://t.me/alfa_vygodno/1947",
+        "https://t.me/alfa_vygodno/1945"
+      ]
+    },
+    {
+      "bank": "Альфа-Банк",
+      "mechanic": "другие механики",
+      "status": "limited",
+      "note": "45 постов, 34 веб-материала; проверены доступные правила с датами; каталог ограничен. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": [
+        "https://alfabank.servicecdn.ru/site-upload/4b/01/1007/baraban_dixy_dostavka_1226.pdf",
+        "https://alfabank.servicecdn.ru/site-upload/69/0e/20418/rigla_friday_1112.pdf",
+        "https://alfabank.servicecdn.ru/site-upload/f6/97/1007/cashoff_ScotchTerrier_1226.pdf",
+        "https://alfabank.servicecdn.ru/site-upload/f4/30/1007/katki_27.pdf",
+        "https://alfabank.servicecdn.ru/site-upload/9b/2a/1007/friday_LoveRepublic_1112.pdf",
+        "https://t.me/alfa_vygodno/1947",
+        "https://t.me/alfa_vygodno/1945"
+      ]
+    },
+    {
+      "bank": "Сбер",
+      "mechanic": "кешбэк",
+      "status": "limited",
+      "note": "44 поста; карточные сайты и Спасибo недоступны, охват неполный. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": []
+    },
+    {
+      "bank": "Сбер",
+      "mechanic": "розыгрыш",
+      "status": "limited",
+      "note": "44 поста; карточные сайты и Спасибo недоступны, охват неполный. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": []
+    },
+    {
+      "bank": "Сбер",
+      "mechanic": "реферальная программа",
+      "status": "limited",
+      "note": "44 поста; карточные сайты и Спасибo недоступны, охват неполный. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": []
+    },
+    {
+      "bank": "Сбер",
+      "mechanic": "привлечение",
+      "status": "limited",
+      "note": "44 поста; карточные сайты и Спасибo недоступны, охват неполный. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": []
+    },
+    {
+      "bank": "Сбер",
+      "mechanic": "транзакционная активность",
+      "status": "limited",
+      "note": "44 поста; карточные сайты и Спасибo недоступны, охват неполный. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": []
+    },
+    {
+      "bank": "Сбер",
+      "mechanic": "скидка / промокод",
+      "status": "limited",
+      "note": "44 поста; карточные сайты и Спасибo недоступны, охват неполный. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": []
+    },
+    {
+      "bank": "Сбер",
+      "mechanic": "другие механики",
+      "status": "limited",
+      "note": "44 поста; карточные сайты и Спасибo недоступны, охват неполный. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": []
+    },
+    {
+      "bank": "Т-Банк",
+      "mechanic": "кешбэк",
+      "status": "limited",
+      "note": "27 постов, 20 веб-материалов; проверены розыгрыши и рефералка; часть стартов не установлена. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": [
+        "https://t.me/tbank/11384",
+        "https://t.me/tbank/11351",
+        "https://t.me/tbank/11373",
+        "https://t.me/tbank/11365",
+        "https://www.tbank.ru/finance/blog/card-battle/"
+      ]
+    },
+    {
+      "bank": "Т-Банк",
+      "mechanic": "розыгрыш",
+      "status": "limited",
+      "note": "27 постов, 20 веб-материалов; проверены розыгрыши и рефералка; часть стартов не установлена. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": [
+        "https://t.me/tbank/11384",
+        "https://t.me/tbank/11351",
+        "https://t.me/tbank/11373",
+        "https://t.me/tbank/11365",
+        "https://www.tbank.ru/finance/blog/card-battle/"
+      ]
+    },
+    {
+      "bank": "Т-Банк",
+      "mechanic": "реферальная программа",
+      "status": "limited",
+      "note": "27 постов, 20 веб-материалов; проверены розыгрыши и рефералка; часть стартов не установлена. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": [
+        "https://t.me/tbank/11384",
+        "https://t.me/tbank/11351",
+        "https://t.me/tbank/11373",
+        "https://t.me/tbank/11365",
+        "https://www.tbank.ru/finance/blog/card-battle/"
+      ]
+    },
+    {
+      "bank": "Т-Банк",
+      "mechanic": "привлечение",
+      "status": "limited",
+      "note": "27 постов, 20 веб-материалов; проверены розыгрыши и рефералка; часть стартов не установлена. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": [
+        "https://t.me/tbank/11384",
+        "https://t.me/tbank/11351",
+        "https://t.me/tbank/11373",
+        "https://t.me/tbank/11365",
+        "https://www.tbank.ru/finance/blog/card-battle/"
+      ]
+    },
+    {
+      "bank": "Т-Банк",
+      "mechanic": "транзакционная активность",
+      "status": "limited",
+      "note": "27 постов, 20 веб-материалов; проверены розыгрыши и рефералка; часть стартов не установлена. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": [
+        "https://t.me/tbank/11384",
+        "https://t.me/tbank/11351",
+        "https://t.me/tbank/11373",
+        "https://t.me/tbank/11365",
+        "https://www.tbank.ru/finance/blog/card-battle/"
+      ]
+    },
+    {
+      "bank": "Т-Банк",
+      "mechanic": "скидка / промокод",
+      "status": "limited",
+      "note": "27 постов, 20 веб-материалов; проверены розыгрыши и рефералка; часть стартов не установлена. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": [
+        "https://t.me/tbank/11384",
+        "https://t.me/tbank/11351",
+        "https://t.me/tbank/11373",
+        "https://t.me/tbank/11365",
+        "https://www.tbank.ru/finance/blog/card-battle/"
+      ]
+    },
+    {
+      "bank": "Т-Банк",
+      "mechanic": "другие механики",
+      "status": "limited",
+      "note": "27 постов, 20 веб-материалов; проверены розыгрыши и рефералка; часть стартов не установлена. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": [
+        "https://t.me/tbank/11384",
+        "https://t.me/tbank/11351",
+        "https://t.me/tbank/11373",
+        "https://t.me/tbank/11365",
+        "https://www.tbank.ru/finance/blog/card-battle/"
+      ]
+    },
+    {
+      "bank": "Ozon Банк",
+      "mechanic": "кешбэк",
+      "status": "limited",
+      "note": "7 постов, 46 веб-материалов; документы ограничены; соцсетевой конкурс исключён. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": [
+        "https://finance.ozon.ru/products"
+      ]
+    },
+    {
+      "bank": "Ozon Банк",
+      "mechanic": "розыгрыш",
+      "status": "limited",
+      "note": "7 постов, 46 веб-материалов; документы ограничены; соцсетевой конкурс исключён. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": [
+        "https://finance.ozon.ru/products"
+      ]
+    },
+    {
+      "bank": "Ozon Банк",
+      "mechanic": "реферальная программа",
+      "status": "limited",
+      "note": "7 постов, 46 веб-материалов; документы ограничены; соцсетевой конкурс исключён. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": [
+        "https://finance.ozon.ru/products"
+      ]
+    },
+    {
+      "bank": "Ozon Банк",
+      "mechanic": "привлечение",
+      "status": "limited",
+      "note": "7 постов, 46 веб-материалов; документы ограничены; соцсетевой конкурс исключён. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": [
+        "https://finance.ozon.ru/products"
+      ]
+    },
+    {
+      "bank": "Ozon Банк",
+      "mechanic": "транзакционная активность",
+      "status": "limited",
+      "note": "7 постов, 46 веб-материалов; документы ограничены; соцсетевой конкурс исключён. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": [
+        "https://finance.ozon.ru/products"
+      ]
+    },
+    {
+      "bank": "Ozon Банк",
+      "mechanic": "скидка / промокод",
+      "status": "limited",
+      "note": "7 постов, 46 веб-материалов; документы ограничены; соцсетевой конкурс исключён. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": [
+        "https://finance.ozon.ru/products"
+      ]
+    },
+    {
+      "bank": "Ozon Банк",
+      "mechanic": "другие механики",
+      "status": "limited",
+      "note": "7 постов, 46 веб-материалов; документы ограничены; соцсетевой конкурс исключён. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": [
+        "https://finance.ozon.ru/products"
+      ]
+    },
+    {
+      "bank": "Яндекс Банк",
+      "mechanic": "кешбэк",
+      "status": "limited",
+      "note": "5 постов, 4 веб-материала; адвент без подтверждённой даты старта. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": [
+        "https://t.me/yandexfintech/442"
+      ]
+    },
+    {
+      "bank": "Яндекс Банк",
+      "mechanic": "розыгрыш",
+      "status": "limited",
+      "note": "5 постов, 4 веб-материала; адвент без подтверждённой даты старта. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": [
+        "https://t.me/yandexfintech/442"
+      ]
+    },
+    {
+      "bank": "Яндекс Банк",
+      "mechanic": "реферальная программа",
+      "status": "limited",
+      "note": "5 постов, 4 веб-материала; адвент без подтверждённой даты старта. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": [
+        "https://t.me/yandexfintech/442"
+      ]
+    },
+    {
+      "bank": "Яндекс Банк",
+      "mechanic": "привлечение",
+      "status": "limited",
+      "note": "5 постов, 4 веб-материала; адвент без подтверждённой даты старта. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": [
+        "https://t.me/yandexfintech/442"
+      ]
+    },
+    {
+      "bank": "Яндекс Банк",
+      "mechanic": "транзакционная активность",
+      "status": "limited",
+      "note": "5 постов, 4 веб-материала; адвент без подтверждённой даты старта. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": [
+        "https://t.me/yandexfintech/442"
+      ]
+    },
+    {
+      "bank": "Яндекс Банк",
+      "mechanic": "скидка / промокод",
+      "status": "limited",
+      "note": "5 постов, 4 веб-материала; адвент без подтверждённой даты старта. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": [
+        "https://t.me/yandexfintech/442"
+      ]
+    },
+    {
+      "bank": "Яндекс Банк",
+      "mechanic": "другие механики",
+      "status": "limited",
+      "note": "5 постов, 4 веб-материала; адвент без подтверждённой даты старта. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": [
+        "https://t.me/yandexfintech/442"
+      ]
+    },
+    {
+      "bank": "ПСБ",
+      "mechanic": "кешбэк",
+      "status": "limited",
+      "note": "21 пост, 23 веб-материала; МЕГАкешбэк требует даты старта. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": [
+        "https://t.me/psbbank/3808"
+      ]
+    },
+    {
+      "bank": "ПСБ",
+      "mechanic": "розыгрыш",
+      "status": "limited",
+      "note": "21 пост, 23 веб-материала; МЕГАкешбэк требует даты старта. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": [
+        "https://t.me/psbbank/3808"
+      ]
+    },
+    {
+      "bank": "ПСБ",
+      "mechanic": "реферальная программа",
+      "status": "limited",
+      "note": "21 пост, 23 веб-материала; МЕГАкешбэк требует даты старта. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": [
+        "https://t.me/psbbank/3808"
+      ]
+    },
+    {
+      "bank": "ПСБ",
+      "mechanic": "привлечение",
+      "status": "limited",
+      "note": "21 пост, 23 веб-материала; МЕГАкешбэк требует даты старта. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": [
+        "https://t.me/psbbank/3808"
+      ]
+    },
+    {
+      "bank": "ПСБ",
+      "mechanic": "транзакционная активность",
+      "status": "limited",
+      "note": "21 пост, 23 веб-материала; МЕГАкешбэк требует даты старта. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": [
+        "https://t.me/psbbank/3808"
+      ]
+    },
+    {
+      "bank": "ПСБ",
+      "mechanic": "скидка / промокод",
+      "status": "limited",
+      "note": "21 пост, 23 веб-материала; МЕГАкешбэк требует даты старта. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": [
+        "https://t.me/psbbank/3808"
+      ]
+    },
+    {
+      "bank": "ПСБ",
+      "mechanic": "другие механики",
+      "status": "limited",
+      "note": "21 пост, 23 веб-материала; МЕГАкешбэк требует даты старта. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": [
+        "https://t.me/psbbank/3808"
+      ]
+    },
+    {
+      "bank": "Совкомбанк",
+      "mechanic": "кешбэк",
+      "status": "limited",
+      "note": "25 постов; каталоги акций недоступны, найдены кандидаты по розыгрышам. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": [
+        "https://media.halvacard.ru/polza-s-khalvoi/elkino-ot-sovkombanka",
+        "https://t.me/halvacard_official/3555"
+      ]
+    },
+    {
+      "bank": "Совкомбанк",
+      "mechanic": "розыгрыш",
+      "status": "limited",
+      "note": "25 постов; каталоги акций недоступны, найдены кандидаты по розыгрышам. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": [
+        "https://media.halvacard.ru/polza-s-khalvoi/elkino-ot-sovkombanka",
+        "https://t.me/halvacard_official/3555"
+      ]
+    },
+    {
+      "bank": "Совкомбанк",
+      "mechanic": "реферальная программа",
+      "status": "limited",
+      "note": "25 постов; каталоги акций недоступны, найдены кандидаты по розыгрышам. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": [
+        "https://media.halvacard.ru/polza-s-khalvoi/elkino-ot-sovkombanka",
+        "https://t.me/halvacard_official/3555"
+      ]
+    },
+    {
+      "bank": "Совкомбанк",
+      "mechanic": "привлечение",
+      "status": "limited",
+      "note": "25 постов; каталоги акций недоступны, найдены кандидаты по розыгрышам. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": [
+        "https://media.halvacard.ru/polza-s-khalvoi/elkino-ot-sovkombanka",
+        "https://t.me/halvacard_official/3555"
+      ]
+    },
+    {
+      "bank": "Совкомбанк",
+      "mechanic": "транзакционная активность",
+      "status": "limited",
+      "note": "25 постов; каталоги акций недоступны, найдены кандидаты по розыгрышам. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": [
+        "https://media.halvacard.ru/polza-s-khalvoi/elkino-ot-sovkombanka",
+        "https://t.me/halvacard_official/3555"
+      ]
+    },
+    {
+      "bank": "Совкомбанк",
+      "mechanic": "скидка / промокод",
+      "status": "limited",
+      "note": "25 постов; каталоги акций недоступны, найдены кандидаты по розыгрышам. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": [
+        "https://media.halvacard.ru/polza-s-khalvoi/elkino-ot-sovkombanka",
+        "https://t.me/halvacard_official/3555"
+      ]
+    },
+    {
+      "bank": "Совкомбанк",
+      "mechanic": "другие механики",
+      "status": "limited",
+      "note": "25 постов; каталоги акций недоступны, найдены кандидаты по розыгрышам. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": [
+        "https://media.halvacard.ru/polza-s-khalvoi/elkino-ot-sovkombanka",
+        "https://t.me/halvacard_official/3555"
+      ]
+    },
+    {
+      "bank": "МТС Банк",
+      "mechanic": "кешбэк",
+      "status": "limited",
+      "note": "7 постов, 93 веб-материала; тарифный каталог ограничен; подтверждён недельный этап кешбэка. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": [
+        "https://t.me/mts_bank_official/3277",
+        "https://www.mtsbank.ru/"
+      ]
+    },
+    {
+      "bank": "МТС Банк",
+      "mechanic": "розыгрыш",
+      "status": "limited",
+      "note": "7 постов, 93 веб-материала; тарифный каталог ограничен; подтверждён недельный этап кешбэка. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": [
+        "https://t.me/mts_bank_official/3277",
+        "https://www.mtsbank.ru/"
+      ]
+    },
+    {
+      "bank": "МТС Банк",
+      "mechanic": "реферальная программа",
+      "status": "limited",
+      "note": "7 постов, 93 веб-материала; тарифный каталог ограничен; подтверждён недельный этап кешбэка. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": [
+        "https://t.me/mts_bank_official/3277",
+        "https://www.mtsbank.ru/"
+      ]
+    },
+    {
+      "bank": "МТС Банк",
+      "mechanic": "привлечение",
+      "status": "limited",
+      "note": "7 постов, 93 веб-материала; тарифный каталог ограничен; подтверждён недельный этап кешбэка. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": [
+        "https://t.me/mts_bank_official/3277",
+        "https://www.mtsbank.ru/"
+      ]
+    },
+    {
+      "bank": "МТС Банк",
+      "mechanic": "транзакционная активность",
+      "status": "limited",
+      "note": "7 постов, 93 веб-материала; тарифный каталог ограничен; подтверждён недельный этап кешбэка. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": [
+        "https://t.me/mts_bank_official/3277",
+        "https://www.mtsbank.ru/"
+      ]
+    },
+    {
+      "bank": "МТС Банк",
+      "mechanic": "скидка / промокод",
+      "status": "limited",
+      "note": "7 постов, 93 веб-материала; тарифный каталог ограничен; подтверждён недельный этап кешбэка. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": [
+        "https://t.me/mts_bank_official/3277",
+        "https://www.mtsbank.ru/"
+      ]
+    },
+    {
+      "bank": "МТС Банк",
+      "mechanic": "другие механики",
+      "status": "limited",
+      "note": "7 постов, 93 веб-материала; тарифный каталог ограничен; подтверждён недельный этап кешбэка. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": [
+        "https://t.me/mts_bank_official/3277",
+        "https://www.mtsbank.ru/"
+      ]
+    },
+    {
+      "bank": "ОТП Банк",
+      "mechanic": "кешбэк",
+      "status": "limited",
+      "note": "12 постов, 11 веб-материалов; реферальный розыгрыш и Новогодье требуют точной даты. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": [
+        "https://t.me/otpbanknews/1958",
+        "https://t.me/otpbanknews/1957",
+        "https://t.me/otpbanknews/1959"
+      ]
+    },
+    {
+      "bank": "ОТП Банк",
+      "mechanic": "розыгрыш",
+      "status": "limited",
+      "note": "12 постов, 11 веб-материалов; реферальный розыгрыш и Новогодье требуют точной даты. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": [
+        "https://t.me/otpbanknews/1958",
+        "https://t.me/otpbanknews/1957",
+        "https://t.me/otpbanknews/1959"
+      ]
+    },
+    {
+      "bank": "ОТП Банк",
+      "mechanic": "реферальная программа",
+      "status": "limited",
+      "note": "12 постов, 11 веб-материалов; реферальный розыгрыш и Новогодье требуют точной даты. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": [
+        "https://t.me/otpbanknews/1958",
+        "https://t.me/otpbanknews/1957",
+        "https://t.me/otpbanknews/1959"
+      ]
+    },
+    {
+      "bank": "ОТП Банк",
+      "mechanic": "привлечение",
+      "status": "limited",
+      "note": "12 постов, 11 веб-материалов; реферальный розыгрыш и Новогодье требуют точной даты. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": [
+        "https://t.me/otpbanknews/1958",
+        "https://t.me/otpbanknews/1957",
+        "https://t.me/otpbanknews/1959"
+      ]
+    },
+    {
+      "bank": "ОТП Банк",
+      "mechanic": "транзакционная активность",
+      "status": "limited",
+      "note": "12 постов, 11 веб-материалов; реферальный розыгрыш и Новогодье требуют точной даты. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": [
+        "https://t.me/otpbanknews/1958",
+        "https://t.me/otpbanknews/1957",
+        "https://t.me/otpbanknews/1959"
+      ]
+    },
+    {
+      "bank": "ОТП Банк",
+      "mechanic": "скидка / промокод",
+      "status": "limited",
+      "note": "12 постов, 11 веб-материалов; реферальный розыгрыш и Новогодье требуют точной даты. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": [
+        "https://t.me/otpbanknews/1958",
+        "https://t.me/otpbanknews/1957",
+        "https://t.me/otpbanknews/1959"
+      ]
+    },
+    {
+      "bank": "ОТП Банк",
+      "mechanic": "другие механики",
+      "status": "limited",
+      "note": "12 постов, 11 веб-материалов; реферальный розыгрыш и Новогодье требуют точной даты. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": [
+        "https://t.me/otpbanknews/1958",
+        "https://t.me/otpbanknews/1957",
+        "https://t.me/otpbanknews/1959"
+      ]
+    },
+    {
+      "bank": "Wildberries Банк",
+      "mechanic": "кешбэк",
+      "status": "not_checked",
+      "note": "0 материалов, каталог ограничен; отсутствие акций не установлено. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": []
+    },
+    {
+      "bank": "Wildberries Банк",
+      "mechanic": "розыгрыш",
+      "status": "not_checked",
+      "note": "0 материалов, каталог ограничен; отсутствие акций не установлено. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": []
+    },
+    {
+      "bank": "Wildberries Банк",
+      "mechanic": "реферальная программа",
+      "status": "not_checked",
+      "note": "0 материалов, каталог ограничен; отсутствие акций не установлено. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": []
+    },
+    {
+      "bank": "Wildberries Банк",
+      "mechanic": "привлечение",
+      "status": "not_checked",
+      "note": "0 материалов, каталог ограничен; отсутствие акций не установлено. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": []
+    },
+    {
+      "bank": "Wildberries Банк",
+      "mechanic": "транзакционная активность",
+      "status": "not_checked",
+      "note": "0 материалов, каталог ограничен; отсутствие акций не установлено. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": []
+    },
+    {
+      "bank": "Wildberries Банк",
+      "mechanic": "скидка / промокод",
+      "status": "not_checked",
+      "note": "0 материалов, каталог ограничен; отсутствие акций не установлено. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": []
+    },
+    {
+      "bank": "Wildberries Банк",
+      "mechanic": "другие механики",
+      "status": "not_checked",
+      "note": "0 материалов, каталог ограничен; отсутствие акций не установлено. Отдельная исчерпывающая проверка данной механики не подтверждена.",
+      "sources": []
+    }
+  ],
+  "unresolved": [
+    {
+      "bank": "ВТБ",
+      "title": "Двойной бонус за рекомендацию карты или стикера",
+      "source_url": "https://t.me/bankvtb/3976",
+      "note": "По 2000 ₽ каждому до 31.12; старт не установлен."
+    },
+    {
+      "bank": "ВТБ",
+      "title": "10% за Авито Путешествия",
+      "source_url": "https://t.me/vtbvygoda/2271",
+      "note": "До 31.12, точный старт не указан."
+    },
+    {
+      "bank": "ВТБ",
+      "title": "Кешбэк выходного дня для всех",
+      "source_url": "https://t.me/vtbvygoda/2272",
+      "note": "Расширение доступности с объявления 11 декабря; точный старт отдельно не указан, изменение программы."
+    },
+    {
+      "bank": "Альфа-Банк",
+      "title": "Задания и награды",
+      "source_url": "https://t.me/alfa_vygodno/1947",
+      "note": "Декабрьские задания, нет точного первого дня участия."
+    },
+    {
+      "bank": "Альфа-Банк",
+      "title": "Колесо суперкешбэка kari",
+      "source_url": "https://t.me/alfa_vygodno/1945",
+      "note": "До 13 декабря, старт конкретной акции не установлен."
+    },
+    {
+      "bank": "Т-Банк",
+      "title": "Розыгрыш кешбэка до 200 000 ₽ в Супермаркетах",
+      "source_url": "https://t.me/tbank/11384",
+      "note": "Покупки до 27 декабря, дата начала не подтверждена."
+    },
+    {
+      "bank": "Т-Банк",
+      "title": "Розыгрыш 20 призов по 5000 ₽ за подключение социального счёта",
+      "source_url": "https://t.me/tbank/11351",
+      "note": "До 23 декабря, старт не указан."
+    },
+    {
+      "bank": "Т-Банк",
+      "title": "5000 ₽ за рекомендацию кредитной карты",
+      "source_url": "https://t.me/tbank/11373",
+      "note": "Дата нового старта не подтверждена."
+    },
+    {
+      "bank": "Т-Банк",
+      "title": "Призоград: призы на 13 млн ₽",
+      "source_url": "https://t.me/tbank/11365",
+      "note": "Ближайший розыгрыш 14 декабря; начало участия не установлено."
+    },
+    {
+      "bank": "Т-Банк",
+      "title": "Арена карт, призовой фонд 4 млн ₽",
+      "source_url": "https://www.tbank.ru/finance/blog/card-battle/",
+      "note": "Исключено из недели: официальный старт 1 декабря, несмотря на пост 9 декабря."
+    },
+    {
+      "bank": "Яндекс Банк",
+      "title": "Новогодний адвент до 20% кешбэка",
+      "source_url": "https://t.me/yandexfintech/442",
+      "note": "Новая механика объявлена 8 декабря, точная дата начала участия не подтверждена."
+    },
+    {
+      "bank": "ПСБ",
+      "title": "5000 баллов за карту Твой кешбэк в МЕГА",
+      "source_url": "https://t.me/psbbank/3808",
+      "note": "Оформить карту до конца декабря и покупки от 30000 ₽ за 14 дней; начало не подтверждено."
+    },
+    {
+      "bank": "Совкомбанк",
+      "title": "Ёлкино: розыгрыш iPhone и других призов",
+      "source_url": "https://media.halvacard.ru/polza-s-khalvoi/elkino-ot-sovkombanka",
+      "note": "Официальное описание 10 декабря и пост 11 декабря подтверждают запуск, но точный первый день участия не указан; игра до 15 января."
+    },
+    {
+      "bank": "Совкомбанк",
+      "title": "20% кешбэка Haier",
+      "source_url": "https://t.me/halvacard_official/3555",
+      "note": "Дата начала не установлена."
+    },
+    {
+      "bank": "ОТП Банк",
+      "title": "Розыгрыш 100 000 ₽ за рекомендацию кредитной карты",
+      "source_url": "https://t.me/otpbanknews/1958",
+      "note": "Официальное объявление 8 декабря, точный первый день участия не указан; до 28 февраля."
+    },
+    {
+      "bank": "ОТП Банк",
+      "title": "До 4000 ₽ за рекомендацию кредитной карты",
+      "source_url": "https://t.me/otpbanknews/1957",
+      "note": "Дата изменения условий не установлена."
+    },
+    {
+      "bank": "ОТП Банк",
+      "title": "Новогодье: промокод на 500 ₽ за оформление и активацию карты",
+      "source_url": "https://t.me/otpbanknews/1959",
+      "note": "Вторичный источник указывает старт 7 декабря; официальный документ с датой не получен."
+    },
+    {
+      "bank": "Ozon Банк",
+      "title": "Розыгрыш Ozon Банка и VK Знакомства",
+      "source_url": "https://finance.ozon.ru/products",
+      "note": "Правила 9–21 декабря; исключено: подписка на соцсети без банковского действия."
+    },
+    {
+      "bank": "МТС Банк",
+      "title": "Сертификат 3500 ₽ за кредитную карту",
+      "source_url": "https://www.mtsbank.ru/",
+      "note": "Кандидат из предыдущего поискового запуска, официальные условия не найдены."
+    }
+  ],
+  "archive": {
+    "run_id": 49358713095,
+    "artifact_id": 16793624777,
+    "raw_items": 509,
+    "source_checks": 43
+  }
+}
