@@ -1,38 +1,133 @@
-name: Daily Banking raw source collection
+name: Daily Banking autonomous research and delivery
 on:
   schedule:
-    - cron: '0 3 * * 1'
+    - cron: '7 3 * * 1'
+    - cron: '7 6 * * 2,3'
   workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Research and preview only; no Telegram'
+        type: boolean
+        default: true
+  push:
+    branches: [main]
+    paths:
+      - 'research_api.py'
+      - 'tests/test_research_api.py'
+      - '.github/workflows/weekly-auto-publish.yml'
 permissions:
-  contents: read
+  contents: write
+  actions: read
+concurrency:
+  group: weekly-auto-daily-banking
+  cancel-in-progress: false
 jobs:
-  collect:
+  weekly:
     runs-on: ubuntu-latest
-    timeout-minutes: 100
+    timeout-minutes: 300
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: main
+      - uses: actions/checkout@v4
+        with:
           ref: ff2f0e3f153dea96f5e69358248f6bdd6c990df7
+          path: engine
           persist-credentials: false
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: pip install -r requirements.txt
-      - name: Save raw material before evaluation
+      - run: pip install -r engine/requirements.txt
+      - name: Validate delivery and research code without API spend
+        run: |
+          python -m unittest discover -s tests -p 'test_research_handoff.py' -v
+          python -m unittest discover -s tests -p 'test_research_api.py' -v
+      - name: Check API configuration without revealing credentials
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: |
+          if [ -n "$OPENAI_API_KEY" ]; then
+            echo "API_SECRET_PRESENT=true"
+          else
+            echo "::warning::OPENAI_API_KEY is not configured; API research cannot run."
+          fi
+      - name: Check if previous week already delivered
+        id: gate
+        if: github.event_name != 'push'
+        run: |
+          python - <<'PY'
+          import os
+          from research_api import previous_week, delivered
+          s,e=previous_week()
+          with open(os.environ["GITHUB_OUTPUT"],"a") as f:
+              f.write(f"skip={'true' if delivered(s,e) else 'false'}\n")
+          PY
+      - name: Reuse matching raw archive when available
+        id: reuse
+        if: github.event_name != 'push' && steps.gate.outputs.skip != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p artifacts
+          python - <<'PY'
+          import io,json,os,subprocess,zipfile
+          from pathlib import Path
+          from research_api import previous_week,period
+          s,e=previous_week()
+          try:
+              repo=os.environ["GITHUB_REPOSITORY"]
+              data=json.loads(subprocess.check_output(["gh","api",f"repos/{repo}/actions/artifacts?name=research-raw-materials&per_page=20"]))
+              for a in data.get("artifacts",[]):
+                  if a.get("expired"): continue
+                  try:
+                      blob=subprocess.check_output(["gh","api",f"repos/{repo}/actions/artifacts/{a['id']}/zip"])
+                      with zipfile.ZipFile(io.BytesIO(blob)) as z:
+                          raw=z.read("raw_materials.json")
+                      if period(json.loads(raw))==(s,e):
+                          Path("artifacts/raw_materials.json").write_bytes(raw)
+                          print("REUSED ARTIFACT",a["id"]); break
+                  except Exception: continue
+          except Exception as exc: print("Archive reuse unavailable:",type(exc).__name__)
+          with open(os.environ["GITHUB_OUTPUT"],"a") as f:
+              f.write("found="+str(Path("artifacts/raw_materials.json").exists()).lower()+"\n")
+          PY
+      - name: Collect raw materials before any AI analysis
+        if: github.event_name != 'push' && steps.gate.outputs.skip != 'true' && steps.reuse.outputs.found != 'true'
+        working-directory: engine
         run: |
           python - <<'PY'
           from collector import collect_previous_week
           from dataclasses import asdict
           from pathlib import Path
           import json
-          start,end,items,checks=collect_previous_week(recovery_days=7)
-          out=Path("artifacts"); out.mkdir(exist_ok=True)
-          (out/"raw_materials.json").write_text(json.dumps({"period_start":str(start.date()),"period_end":str(end.date()),"items":[asdict(i) for i in items],"source_checks":[asdict(c) for c in checks]},ensure_ascii=False,default=str),encoding="utf-8")
+          s,e,items,checks=collect_previous_week(recovery_days=7)
+          out=Path("../artifacts"); out.mkdir(exist_ok=True)
+          (out/"raw_materials.json").write_text(json.dumps({"period_start":str(s.date()),"period_end":str(e.date()),"items":[asdict(i) for i in items],"source_checks":[asdict(c) for c in checks]},ensure_ascii=False,default=str),encoding="utf-8")
           print("RAW ITEMS:",len(items))
           PY
+      - name: Run independent API research and publish in the same job
+        if: github.event_name != 'push' && steps.gate.outputs.skip != 'true'
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: "-1004291568481"
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
+        run: |
+          git config user.name "gpb-daily-monitor"
+          git config user.email "actions@users.noreply.github.com"
+          if [ "$DRY_RUN" = "true" ]; then python research_api.py --dry-run; else python research_api.py; fi
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: research-raw-materials
+          path: artifacts/raw_materials.json
+          retention-days: 90
+          if-no-files-found: ignore
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: research-api-audit
           path: artifacts/
           retention-days: 90
+          if-no-files-found: ignore
