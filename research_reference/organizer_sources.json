@@ -1,0 +1,11 @@
+{
+  "policy": "Reviewed direct organizer rules; exact document entries only. Verify identity, bank, retail product, action and period from the actual rules before adding a new entry.",
+  "items": [
+    {
+      "bank": "МТС Банк",
+      "url": "https://storage.yandexcloud.net/gbplus/pdf/mtsd_kk_podarok_flash_rules.pdf",
+      "organizer": "ООО «ГЕТБЛОГГЕР»",
+      "evidence": "Правила п.1.1–1.5, 2.3, 3.1–3.2: организатор ООО ГЕТБЛОГГЕР, ИНН 7709975183, кредитная карта МТС Деньги, физические лица, заявки 7–9.12.2026."
+    }
+  ]
+}

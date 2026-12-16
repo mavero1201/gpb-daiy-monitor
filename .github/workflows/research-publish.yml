@@ -4,6 +4,7 @@ on:
     branches: [main]
     paths:
       - 'research_inbox/*.json'
+      - 'research_supplements/*.json'
       - 'research_handoff.py'
       - 'tests/test_research_handoff.py'
       - '.github/workflows/research-publish.yml'
@@ -35,7 +36,7 @@ jobs:
         run: |
           git config user.name "gpb-daily-monitor"
           git config user.email "actions@users.noreply.github.com"
-          git diff --name-only --diff-filter=AM "$BEFORE" "$AFTER" -- 'research_inbox/*.json' | while IFS= read -r path; do
+          git diff --name-only --diff-filter=AM "$BEFORE" "$AFTER" -- 'research_inbox/*.json' 'research_supplements/*.json' | while IFS= read -r path; do
             [ -n "$path" ] || continue
             git show "$AFTER:$path" | cmp - "$path" || exit 1
             python research_handoff.py "$path" || exit 1

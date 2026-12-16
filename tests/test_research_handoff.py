@@ -50,3 +50,22 @@ class ResearchHandoffTests(unittest.TestCase):
         doc=fixture(); doc["campaigns"][0]["scope"]="daily_banking_retail"
         doc["campaigns"][0]["scope_evidence"]=""
         with self.assertRaises(ValueError): validate(doc)
+
+    def test_announcement_does_not_invent_start(self):
+        doc=fixture(); row=doc["campaigns"][0]; row.pop("start"); row.update(date_basis="launch_announcement",announcement_date="2026-12-01")
+        self.assertIn("Анонс запуска:",render(doc)[0]); self.assertNotIn("Начало акции:",render(doc)[0])
+    def test_announcement_with_fake_start_rejected(self):
+        doc=fixture(); doc["campaigns"][0].update(date_basis="launch_announcement",announcement_date="2026-12-01")
+        with self.assertRaises(ValueError): validate(doc)
+    def test_announcement_outside_week(self):
+        doc=fixture(); row=doc["campaigns"][0]; row.pop("start"); row.update(date_basis="launch_announcement",announcement_date="2026-11-29")
+        with self.assertRaises(ValueError): validate(doc)
+    def test_organizer_rules_requires_exact_registered_document(self):
+        doc=fixture(); row=doc["campaigns"][0]; url="https://storage.yandexcloud.net/gbplus/pdf/mtsd_kk_podarok_flash_rules.pdf"
+        row.update(bank="МТС Банк",source_type="organizer_rules",organizer="ООО «ГЕТБЛОГГЕР»",organizer_evidence="Правила акции для физических лиц",source_url=url,start_source_url=url)
+        validate(doc)
+        row.update(source_url=url+"-other",start_source_url=url+"-other")
+        with self.assertRaises(ValueError): validate(doc)
+    def test_supplement_header(self):
+        doc=fixture(); doc["supplement"]=True
+        self.assertIn("Дополнение к выпуску",render(doc)[0])

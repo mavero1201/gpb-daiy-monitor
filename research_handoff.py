@@ -49,6 +49,34 @@ def period(doc):
         raise ValueError("Period must be Monday-Sunday")
     return start,end
 
+def issue_date(row):
+    basis=row.get("date_basis","confirmed_start")
+    if basis=="confirmed_start":
+        return date.fromisoformat(row["start"])
+    if basis=="launch_announcement":
+        if row.get("start"):
+            raise ValueError("Announcement must not be presented as confirmed start")
+        return date.fromisoformat(row["announcement_date"])
+    raise ValueError("Unsupported date basis")
+
+def evidence_urls(row):
+    bank=row["bank"]
+    if row.get("source_type","bank")=="bank":
+        return official_url(bank,row["source_url"]) and official_url(bank,row["start_source_url"])
+    if row.get("source_type")!="organizer_rules" or row.get("date_basis","confirmed_start")!="confirmed_start":
+        return False
+    if not all(nonempty(row.get(k)) for k in ("organizer","organizer_evidence")):
+        return False
+    url=row["source_url"]
+    if url!=row["start_source_url"]:
+        return False
+    p=urlparse(url)
+    if p.scheme!="https" or not p.hostname or p.username or p.password or not p.path.strip("/"):
+        return False
+    # Explicit, per-document organizer provenance, not blanket domain trust.
+    registry=json.loads(Path(__file__).with_name("research_reference").joinpath("organizer_sources.json").read_text(encoding="utf-8"))
+    return any(x["bank"]==bank and x["url"]==url and x["organizer"]==row["organizer"] and nonempty(x.get("evidence")) for x in registry["items"])
+
 def validate(doc):
     start,end=period(doc)
     if type(doc.get("release")) is not bool:
@@ -76,12 +104,12 @@ def validate(doc):
         identities.add(row["key"])
         if row.get("scope") not in ("daily_banking_retail", "daily_banking_mass"):
             raise ValueError("Campaign must be verified retail Daily Banking; business products excluded")
-        launch=date.fromisoformat(row["start"])
+        launch=issue_date(row)
         if not start<=launch<=end:
-            raise ValueError("Campaign start outside issue")
+            raise ValueError("Campaign start or launch announcement outside issue")
         if row.get("end") and date.fromisoformat(row["end"])<launch:
             raise ValueError("End before start")
-        if not official_url(bank,row["source_url"]) or not official_url(bank,row["start_source_url"]):
+        if not evidence_urls(row):
             raise ValueError("Unregistered official evidence URL")
         if not row.get("mechanics") or not set(row["mechanics"])<=set(MECHANICS):
             raise ValueError("Invalid mechanics")
@@ -98,24 +126,33 @@ def validate(doc):
 def render(doc):
     start,end=validate(doc)
     header=f"📌 <b>Мониторинг банковских акций Daily Banking</b>\n<b>{start:%d.%m.%Y} - {end:%d.%m.%Y}</b>"
+    if doc.get("supplement") is True:
+        header=header.replace("Мониторинг банковских акций Daily Banking","Дополнение к выпуску Daily Banking")
     if any(r["status"]!="reviewed" for r in doc["coverage"]) or doc["unresolved"]:
         header += "\n<i>Подтверждённые предложения из доступных источников. Охват неполный; возможны пропуски. Неподтверждённые акции не включены.</i>"
     blocks=[]
-    for row in sorted(doc["campaigns"],key=lambda r:(BANKS.index(r["bank"]),r["start"],r["title"])):
+    for row in sorted(doc["campaigns"],key=lambda r:(BANKS.index(r["bank"]),issue_date(r),r["title"])):
         lines=[f'<b>{escape(row["bank"])} - {escape(row["title"])}</b>']
         for field,label in (("reward","Вознаграждение"),("conditions","Условия"),("goal","Цель")):
             if row.get(field):
                 lines.append(f"<b>{label}:</b> {escape(row[field])}")
         lines.append("<b>Механика:</b> "+escape(", ".join(row["mechanics"])))
-        launch=date.fromisoformat(row["start"])
-        if row.get("end"):
+        launch=issue_date(row)
+        if row.get("date_basis")=="launch_announcement":
+            lines.append(f"<b>Анонс запуска:</b> {launch:%d.%m.%Y}; точное начало не подтверждено")
+            if row.get("end"):
+                finish=date.fromisoformat(row["end"])
+                lines.append(f"<b>Окончание:</b> {finish:%d.%m.%Y}")
+        elif row.get("end"):
             finish=date.fromisoformat(row["end"])
             lines.append(f"<b>Срок акции:</b> {launch:%d.%m.%Y} - {finish:%d.%m.%Y}")
         else:
             lines.append(f"<b>Начало акции:</b> {launch:%d.%m.%Y}; окончание не подтверждено")
+        if row.get("source_type")=="organizer_rules":
+            lines.append("<b>Организатор:</b> "+escape(row["organizer"]))
         lines.append(f'<a href="{escape(row["source_url"],quote=True)}">Описание акции</a>')
         if row["source_url"]!=row["start_source_url"]:
-            lines.append(f'<a href="{escape(row["start_source_url"],quote=True)}">Подтверждение даты старта</a>')
+            lines.append(f'<a href="{escape(row["start_source_url"],quote=True)}">Подтверждение даты</a>')
         blocks.append("\n".join(lines))
     pages=[]; current=header
     for block in blocks:
@@ -149,6 +186,16 @@ def publish(doc,pages):
             if m and date.fromisoformat(m[1])<=end and date.fromisoformat(m[2])>=start:
                 raise ValueError("Existing legacy delivery record; reconcile before sending")
     marker=Path("data/research_deliveries")/(base+".json")
+    if doc.get("supplement") is True:
+        original=json.loads(Path("research_inbox").joinpath(base+".json").read_text(encoding="utf-8"))
+        prior=json.loads(marker.read_text(encoding="utf-8"))
+        if prior.get("pending") is not None or not prior.get("hashes") or prior.get("sent")!=len(prior["hashes"]):
+            raise ValueError("Original issue is not fully delivered")
+        old_keys={r["key"] for r in original["campaigns"]}
+        old_sources={r["source_url"] for r in original["campaigns"]}
+        if any(r["key"] in old_keys or r["source_url"] in old_sources for r in doc["campaigns"]):
+            raise ValueError("Supplement overlaps original publication")
+        marker=Path("data/research_supplement_deliveries")/(base+".json")
     hashes=[hashlib.sha256(p.encode()).hexdigest() for p in pages]
     progress=json.loads(marker.read_text()) if marker.exists() else {"hashes":hashes,"sent":0,"pending":None}
     if progress["hashes"]!=hashes: raise ValueError("Issue changed after delivery began")
@@ -172,12 +219,15 @@ def main():
     start,end=validate(doc)
     if path.name!=f"{start}_{end}.json":
         raise ValueError("Manifest filename does not match issue period")
+    if (path.parent.name=="research_supplements") != (doc.get("supplement") is True):
+        raise ValueError("Supplement must be in separate directory")
     pages=render(doc)
+    suffix="_supplement" if doc.get("supplement") is True else ""
     out=Path("artifacts"); out.mkdir(exist_ok=True)
     for i,body in enumerate(pages,1):
-        (out/f"research_preview_{start}_{end}_part{i}.html").write_text(body,encoding="utf-8")
-    fields=["bank","key","title","start","end","mechanics","reward","conditions","goal","source_url","start_source_url","start_evidence","scope_evidence"]
-    with (out/f"research_registry_{start}_{end}.csv").open("w",encoding="utf-8-sig",newline="") as f:
+        (out/f"research_preview_{start}_{end}{suffix}_part{i}.html").write_text(body,encoding="utf-8")
+    fields=["bank","key","title","start","end","date_basis","announcement_date","source_type","organizer","mechanics","reward","conditions","goal","source_url","start_source_url","start_evidence","scope_evidence"]
+    with (out/f"research_registry_{start}_{end}{suffix}.csv").open("w",encoding="utf-8-sig",newline="") as f:
         writer=csv.DictWriter(f,fieldnames=fields,delimiter=";",extrasaction="ignore")
         writer.writeheader()
         for row in doc["campaigns"]:
