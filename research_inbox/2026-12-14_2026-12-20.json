@@ -1,0 +1,3322 @@
+{
+ "period_start": "2026-12-14",
+ "period_end": "2026-12-20",
+ "release": true,
+ "archive": {
+  "period_start": "2026-12-14",
+  "period_end": "2026-12-20",
+  "run_id": 50783634459,
+  "artifact_id": 17431922106,
+  "raw_items": 510,
+  "source_checks": 43,
+  "sha256": "73a0d9d1f5b663bdbc82111b73e73466a51b43c20fa973096cd248d1e884b71d"
+ },
+ "campaigns": [
+  {
+   "bank": "ВТБ",
+   "key": "202612_vtb_food",
+   "title": "Яндекс Еда, Ultima и Деливери",
+   "mechanics": [
+    "скидка / промокод",
+    "транзакционная активность"
+   ],
+   "reward": "Новым клиентам ВТБ — 500 ₽ на первый заказ и 100 ₽ на последующие. Действующим — от 100 до 300 ₽.",
+   "conditions": "Персональные скидки при оплате картой ВТБ в приложениях сервисов.",
+   "goal": "Стимулирование первого и повторных заказов",
+   "scope": "daily_banking_retail",
+   "scope_evidence": "Персональные скидки при оплате картой ВТБ в приложениях сервисов.",
+   "source_url": "https://t.me/bankvtb/4003",
+   "start_source_url": "https://t.me/bankvtb/4003",
+   "start_evidence": "18 декабря ВТБ сообщил о новой возможности экономить на заказах у Яндекса и разделил скидки по статусу клиента.",
+   "date_basis": "launch_announcement",
+   "announcement_date": "2026-12-18",
+   "end": ""
+  },
+  {
+   "bank": "ВТБ",
+   "key": "202612_vtb_lavka",
+   "title": "Яндекс Лавка",
+   "mechanics": [
+    "скидка / промокод",
+    "транзакционная активность"
+   ],
+   "reward": "Скидка 10% на отдельные товары.",
+   "conditions": "Персональное предложение для клиентов ВТБ при оплате картой банка в Лавке.",
+   "goal": "Стимулирование покупок по карте",
+   "scope": "daily_banking_retail",
+   "scope_evidence": "Персональное предложение для клиентов ВТБ при оплате картой банка в Лавке.",
+   "source_url": "https://t.me/bankvtb/4003",
+   "start_source_url": "https://t.me/bankvtb/4003",
+   "start_evidence": "18 декабря ВТБ объявил о доступности скидок в сервисах Яндекса, отдельно указал Лавку.",
+   "date_basis": "launch_announcement",
+   "announcement_date": "2026-12-18",
+   "end": ""
+  },
+  {
+   "bank": "Альфа-Банк",
+   "key": "202612_alfa_flowwow",
+   "title": "Скидки на Флаувау",
+   "mechanics": [
+    "скидка / промокод",
+    "транзакционная активность"
+   ],
+   "reward": "Скидки на цветы и подарки.",
+   "conditions": "Получить предложение в еженедельном барабане и оплатить Альфа-Картой.",
+   "goal": "Стимулирование покупок по карте",
+   "scope": "daily_banking_retail",
+   "scope_evidence": "Получить предложение в еженедельном барабане и оплатить Альфа-Картой.",
+   "source_url": "https://t.me/alfa_vygodno/1963",
+   "start_source_url": "https://t.me/alfa_vygodno/1963",
+   "start_evidence": "В понедельник 14 декабря банк объявил снижение цен на текущую неделю и новый набор предложений до 20 декабря.",
+   "date_basis": "launch_announcement",
+   "announcement_date": "2026-12-14",
+   "end": "2026-12-20"
+  },
+  {
+   "bank": "Альфа-Банк",
+   "key": "202612_alfa_flowers",
+   "title": "Кешбэк за букеты",
+   "mechanics": [
+    "кешбэк",
+    "транзакционная активность"
+   ],
+   "reward": "До 100% по результату вращения барабана.",
+   "conditions": "Раскрутить барабан суперкешбэка и оплатить цветы Альфа-Картой.",
+   "goal": "Стимулирование покупок по карте",
+   "scope": "daily_banking_retail",
+   "scope_evidence": "Раскрутить барабан суперкешбэка и оплатить цветы Альфа-Картой.",
+   "source_url": "https://t.me/alfa_vygodno/1963",
+   "start_source_url": "https://t.me/alfa_vygodno/1963",
+   "start_evidence": "Пост от 14 декабря сообщает о специальном предложении текущей недели на букеты, отдельно от скидок Флаувау.",
+   "date_basis": "launch_announcement",
+   "announcement_date": "2026-12-14",
+   "end": "2026-12-20"
+  },
+  {
+   "bank": "Альфа-Банк",
+   "key": "202612_alfa_theatre",
+   "title": "Предпродажа на «Мещанскую свадьбу. Версия»",
+   "mechanics": [
+    "кешбэк",
+    "транзакционная активность"
+   ],
+   "reward": "Кешбэк 15%.",
+   "conditions": "Купить билет на спектакль 31 января через Альфа-Афишу.",
+   "goal": "Стимулирование покупок через Альфа-Афишу",
+   "scope": "daily_banking_retail",
+   "scope_evidence": "Купить билет на спектакль 31 января через Альфа-Афишу.",
+   "source_url": "https://t.me/alfa_vygodno/1988",
+   "start_source_url": "https://t.me/alfa_vygodno/1988",
+   "start_evidence": "Банк 18 декабря прямо объявляет об открытии предпродажи с кешбэком.",
+   "date_basis": "launch_announcement",
+   "announcement_date": "2026-12-18",
+   "end": "2026-12-20"
+  },
+  {
+   "bank": "Сбер",
+   "key": "202612_sber_metro",
+   "title": "Календарь СберСпасибо в Купере — METRO",
+   "mechanics": [
+    "кешбэк",
+    "транзакционная активность"
+   ],
+   "reward": "20% бонусами, с подходящей подпиской или тарифом СберПрайм — 40%. До 1000 бонусов.",
+   "conditions": "От 14 лет, карта или платёжный счёт Сбера, регистрация в СберСпасибо и вход через Сбер ID. Первая подходящая покупка у партнёра в Купере за день, пока доступен фонд.",
+   "goal": "Стимулирование заказов через Купер",
+   "scope": "daily_banking_retail",
+   "scope_evidence": "От 14 лет, карта или платёжный счёт Сбера, регистрация в СберСпасибо и вход через Сбер ID. Первая подходящая покупка у партнёра в Купере за день, пока доступен фонд.",
+   "source_url": "https://www.sberbank.ru/common/img/spasibo/docs/rules/pa_advent_ny_all.pdf",
+   "start_source_url": "https://www.sberbank.ru/common/img/spasibo/docs/rules/pa_advent_ny_all.pdf",
+   "start_evidence": "Приложение 1, таблица 2. Для «METRO» установлен отдельный день покупки 16.12.2026. Срок начисления указан отдельно.",
+   "date_basis": "confirmed_start",
+   "start": "2026-12-16",
+   "end": "2026-12-16"
+  },
+  {
+   "bank": "Сбер",
+   "key": "202612_sber_lenta",
+   "title": "Календарь СберСпасибо в Купере — Лента",
+   "mechanics": [
+    "кешбэк",
+    "транзакционная активность"
+   ],
+   "reward": "20% бонусами, с подходящей подпиской или тарифом СберПрайм — 40%. До 1000 бонусов.",
+   "conditions": "От 14 лет, карта или платёжный счёт Сбера, регистрация в СберСпасибо и вход через Сбер ID. Первая подходящая покупка у партнёра в Купере за день, пока доступен фонд.",
+   "goal": "Стимулирование заказов через Купер",
+   "scope": "daily_banking_retail",
+   "scope_evidence": "От 14 лет, карта или платёжный счёт Сбера, регистрация в СберСпасибо и вход через Сбер ID. Первая подходящая покупка у партнёра в Купере за день, пока доступен фонд.",
+   "source_url": "https://www.sberbank.ru/common/img/spasibo/docs/rules/pa_advent_ny_all.pdf",
+   "start_source_url": "https://www.sberbank.ru/common/img/spasibo/docs/rules/pa_advent_ny_all.pdf",
+   "start_evidence": "Приложение 1, таблица 2. Для «Лента» установлен отдельный день покупки 18.12.2026. Срок начисления указан отдельно.",
+   "date_basis": "confirmed_start",
+   "start": "2026-12-18",
+   "end": "2026-12-18"
+  },
+  {
+   "bank": "Сбер",
+   "key": "202612_sber_vkusno",
+   "title": "Календарь СберСпасибо в Купере — Вкусно — и точка",
+   "mechanics": [
+    "кешбэк",
+    "транзакционная активность"
+   ],
+   "reward": "20% бонусами, с подходящей подпиской или тарифом СберПрайм — 40%. До 800 бонусов.",
+   "conditions": "От 14 лет, карта или платёжный счёт Сбера, регистрация в СберСпасибо и вход через Сбер ID. Первая подходящая покупка у партнёра в Купере за день, пока доступен фонд.",
+   "goal": "Стимулирование заказов через Купер",
+   "scope": "daily_banking_retail",
+   "scope_evidence": "От 14 лет, карта или платёжный счёт Сбера, регистрация в СберСпасибо и вход через Сбер ID. Первая подходящая покупка у партнёра в Купере за день, пока доступен фонд.",
+   "source_url": "https://www.sberbank.ru/common/img/spasibo/docs/rules/pa_advent_ny_all.pdf",
+   "start_source_url": "https://www.sberbank.ru/common/img/spasibo/docs/rules/pa_advent_ny_all.pdf",
+   "start_evidence": "Приложение 1, таблица 2. Для «Вкусно — и точка» установлен отдельный день покупки 19.12.2026. Срок начисления указан отдельно.",
+   "date_basis": "confirmed_start",
+   "start": "2026-12-19",
+   "end": "2026-12-19"
+  },
+  {
+   "bank": "Сбер",
+   "key": "202612_sber_samokat",
+   "title": "Календарь СберСпасибо в Купере — Самокат",
+   "mechanics": [
+    "кешбэк",
+    "транзакционная активность"
+   ],
+   "reward": "20% бонусами, с подходящей подпиской или тарифом СберПрайм — 40%. До 800 бонусов.",
+   "conditions": "От 14 лет, карта или платёжный счёт Сбера, регистрация в СберСпасибо и вход через Сбер ID. Первая подходящая покупка у партнёра в Купере за день, пока доступен фонд.",
+   "goal": "Стимулирование заказов через Купер",
+   "scope": "daily_banking_retail",
+   "scope_evidence": "От 14 лет, карта или платёжный счёт Сбера, регистрация в СберСпасибо и вход через Сбер ID. Первая подходящая покупка у партнёра в Купере за день, пока доступен фонд.",
+   "source_url": "https://www.sberbank.ru/common/img/spasibo/docs/rules/pa_advent_ny_all.pdf",
+   "start_source_url": "https://www.sberbank.ru/common/img/spasibo/docs/rules/pa_advent_ny_all.pdf",
+   "start_evidence": "Приложение 1, таблица 2. Для «Самокат» установлен отдельный день покупки 20.12.2026. Срок начисления указан отдельно.",
+   "date_basis": "confirmed_start",
+   "start": "2026-12-20",
+   "end": "2026-12-20"
+  },
+  {
+   "bank": "Сбер",
+   "key": "202612_sber_magnit",
+   "title": "Новая опция «Магнит Плюс Премиум» для СберПрайм",
+   "mechanics": [
+    "кешбэк",
+    "другие механики"
+   ],
+   "reward": "От 5% до 50% кешбэка в зависимости от покупки и магазина сети.",
+   "conditions": "Подключить опцию в личном кабинете СберПрайм в СберБанк Онлайн.",
+   "goal": "Стимулирование подключения опции и покупок в сети",
+   "scope": "daily_banking_retail",
+   "scope_evidence": "Подключить опцию в личном кабинете СберПрайм в СберБанк Онлайн.",
+   "source_url": "https://t.me/sberbank/6793",
+   "start_source_url": "https://t.me/sberbank/6793",
+   "start_evidence": "18 декабря Сбер объявил об объединении преимуществ подписок и вводе новой опции.",
+   "date_basis": "launch_announcement",
+   "announcement_date": "2026-12-18",
+   "end": ""
+  },
+  {
+   "bank": "Ozon Банк",
+   "key": "202612_ozon_mgm_5m",
+   "title": "«Приведи друга» — призовой фонд 5 млн ₽",
+   "mechanics": [
+    "реферальная программа",
+    "розыгрыш",
+    "привлечение"
+   ],
+   "reward": "Случайный розыгрыш — три приза по 1 млн ₽. Топ-3 по числу привлечений — 1 млн, 600 тыс. и 400 тыс. ₽.",
+   "conditions": "Действующему клиенту нужно подтвердить участие в онлайн-банке и затем привлечь хотя бы одного клиента на дебетовую Ozon Карту. Друг выполняет целевое действие до 24 января 2027 г. В случайном розыгрыше у каждого один шанс, в рейтинге учитывается число привлечений.",
+   "goal": "Привлечение клиентов на дебетовую карту по рекомендации",
+   "scope": "daily_banking_retail",
+   "scope_evidence": "Действующему клиенту нужно подтвердить участие в онлайн-банке и затем привлечь хотя бы одного клиента на дебетовую Ozon Карту. Друг выполняет целевое действие до 24 января 2027 г. В случайном розыгрыше у каждого один шанс, в рейтинге учитывается число привлечений.",
+   "source_url": "https://finance.ozon.ru/products",
+   "start_source_url": "https://finance.ozon.ru/products",
+   "start_evidence": "Правила «Розыгрыш 5 000 000 рублей», п. 1.5.1 — акцепт и начало привлечения 14.12.2026–17.01.2027. Пункты 3.1–3.6 и 4.1 описывают два способа распределения одного фонда.",
+   "date_basis": "confirmed_start",
+   "start": "2026-12-14",
+   "end": "2027-01-17",
+   "rules_pdf": "https://cdn1.ozone.ru/s3/ob-landing/static/docs/ecom/products/rules/2026.12.14%20-%20%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0%20%D0%B4%D0%BE%D0%BF%D0%BE%D0%BB%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D0%B9%20%D0%B0%D0%BA%D1%86%D0%B8%D0%B8%20%C2%AB%D0%A0%D0%BE%D0%B7%D1%8B%D0%B3%D1%80%D1%8B%D1%88%205%20000%20000%20%D1%80%D1%83%D0%B1%D0%BB%D0%B5%D0%B9%C2%BB%20(%D0%B4%D0%BB%D1%8F%20%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D0%B8).pdf"
+  },
+  {
+   "bank": "ПСБ",
+   "key": "202612_psb_orange",
+   "title": "Новые условия кешбэка Orange Premium Club",
+   "mechanics": [
+    "кешбэк",
+    "транзакционная активность"
+   ],
+   "reward": "До 30 000 ₽ в месяц, для Club+ — до 50 000 ₽.",
+   "conditions": "Ежемесячный выбор для премиальных клиентов ПСБ. При покупках от 10 000 ₽ — до 10% в двух категориях либо 1,5% на всё. При тратах от 100 000 ₽ во втором варианте — 2%.",
+   "goal": "Стимулирование покупок по карте",
+   "scope": "daily_banking_retail",
+   "scope_evidence": "Ежемесячный выбор для премиальных клиентов ПСБ. При покупках от 10 000 ₽ — до 10% в двух категориях либо 1,5% на всё. При тратах от 100 000 ₽ во втором варианте — 2%.",
+   "source_url": "https://t.me/psbbank/3820",
+   "start_source_url": "https://t.me/psbbank/3820",
+   "start_evidence": "15 декабря ПСБ сообщил об изменении доступных лимитов и выборе опций для двух премиальных пакетов.",
+   "date_basis": "launch_announcement",
+   "announcement_date": "2026-12-15",
+   "end": ""
+  },
+  {
+   "bank": "ПСБ",
+   "key": "202612_psb_mobile",
+   "title": "Скидка 50% на ПСБ Мобайл в Москве и области",
+   "mechanics": [
+    "скидка / промокод",
+    "другие механики"
+   ],
+   "reward": "350 ₽ в месяц вместо 700 ₽.",
+   "conditions": "SIM-карта в офисах ПСБ для граждан РФ старше 18 лет. Ежедневный остаток от 10 000 ₽ на счёте зарплатной или дебетовой карты «Твой кешбэк».",
+   "goal": "Подключение сервиса и поддержание остатка на карточном счёте",
+   "scope": "daily_banking_retail",
+   "scope_evidence": "SIM-карта в офисах ПСБ для граждан РФ старше 18 лет. Ежедневный остаток от 10 000 ₽ на счёте зарплатной или дебетовой карты «Твой кешбэк».",
+   "source_url": "https://t.me/psbbank/3823",
+   "start_source_url": "https://t.me/psbbank/3823",
+   "start_evidence": "16 декабря ПСБ объявил запуск продаж в московском регионе со скидкой для держателей карт.",
+   "date_basis": "launch_announcement",
+   "announcement_date": "2026-12-16",
+   "end": ""
+  }
+ ],
+ "coverage": [
+  {
+   "bank": "Газпромбанк",
+   "mechanic": "кешбэк",
+   "status": "limited",
+   "queries": [
+    "Газпромбанк кешбэк акции партнеры декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/gazprombank/4337",
+    "https://www.gazprombank.ru/personal/cards/7579039/",
+    "https://www.gazprombank.ru/personal/page/iledebeaute/",
+    "https://www.gazprombank.ru/personal/page/special-offers/"
+   ],
+   "note": "кешбэк — 27 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Онлайн-оплата в ИЛЬ ДЕ БОТЭ уже с 08.12."
+  },
+  {
+   "bank": "Газпромбанк",
+   "mechanic": "розыгрыш",
+   "status": "limited",
+   "queries": [
+    "Газпромбанк розыгрыш призов за покупки правила акция декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/gazprombank/4333",
+    "https://t.me/gazprombank/4317",
+    "https://www.gazprombank.ru/personal/page/iledebeaute/",
+    "https://www.gazprombank.ru/personal/page/special-offers/"
+   ],
+   "note": "розыгрыш — 2 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Онлайн-оплата в ИЛЬ ДЕ БОТЭ уже с 08.12."
+  },
+  {
+   "bank": "Газпромбанк",
+   "mechanic": "реферальная программа",
+   "status": "limited",
+   "queries": [
+    "Газпромбанк повысили бонус за рекомендацию карты декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://www.gazprombank.ru/personal/page/iledebeaute/",
+    "https://www.gazprombank.ru/personal/page/special-offers/"
+   ],
+   "note": "реферальная программа — 0 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Онлайн-оплата в ИЛЬ ДЕ БОТЭ уже с 08.12."
+  },
+  {
+   "bank": "Газпромбанк",
+   "mechanic": "привлечение",
+   "status": "limited",
+   "queries": [
+    "Газпромбанк оформление карты подарок акция декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/gazprombank/4337",
+    "https://www.gazprombank.ru/personal/cards/7579039/",
+    "https://www.gazprombank.ru/personal/page/iledebeaute/",
+    "https://www.gazprombank.ru/personal/page/special-offers/"
+   ],
+   "note": "привлечение — 23 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Онлайн-оплата в ИЛЬ ДЕ БОТЭ уже с 08.12."
+  },
+  {
+   "bank": "Газпромбанк",
+   "mechanic": "транзакционная активность",
+   "status": "limited",
+   "queries": [
+    "Газпромбанк плати картой бонус за покупки декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/gazprombank/4336",
+    "https://t.me/gazprombank/4337",
+    "https://www.gazprombank.ru/personal/page/iledebeaute/",
+    "https://www.gazprombank.ru/personal/page/special-offers/"
+   ],
+   "note": "транзакционная активность — 29 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Онлайн-оплата в ИЛЬ ДЕ БОТЭ уже с 08.12."
+  },
+  {
+   "bank": "Газпромбанк",
+   "mechanic": "скидка / промокод",
+   "status": "limited",
+   "queries": [
+    "Газпромбанк скидка промокод оплата картой декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/gazprombank/4333",
+    "https://www.gazprombank.ru/personal/cards/7579039/",
+    "https://www.gazprombank.ru/personal/page/iledebeaute/",
+    "https://www.gazprombank.ru/personal/page/special-offers/"
+   ],
+   "note": "скидка / промокод — 29 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Онлайн-оплата в ИЛЬ ДЕ БОТЭ уже с 08.12."
+  },
+  {
+   "bank": "Газпромбанк",
+   "mechanic": "другие механики",
+   "status": "limited",
+   "queries": [
+    "Газпромбанк спецпредложения подарки оплата сервисы site:max.ru OR site:t.me декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/gazprombank/4329",
+    "https://t.me/gazprombank/4333",
+    "https://www.gazprombank.ru/personal/page/iledebeaute/",
+    "https://www.gazprombank.ru/personal/page/special-offers/"
+   ],
+   "note": "другие механики — 32 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Онлайн-оплата в ИЛЬ ДЕ БОТЭ уже с 08.12."
+  },
+  {
+   "bank": "ВТБ",
+   "mechanic": "кешбэк",
+   "status": "limited",
+   "queries": [
+    "ВТБ кешбэк акции партнеры декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/vtbvygoda/2276",
+    "https://t.me/vtbvygoda/2277",
+    "https://t.me/bankvtb/3976",
+    "https://www.vtb.ru/personal/karty/debetovye/"
+   ],
+   "note": "кешбэк — 22 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Удвоение MGM объявлено 10.12."
+  },
+  {
+   "bank": "ВТБ",
+   "mechanic": "розыгрыш",
+   "status": "limited",
+   "queries": [
+    "ВТБ розыгрыш призов за покупки правила акция декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/vtbvygoda/2275",
+    "https://t.me/bankvtb/3976",
+    "https://www.vtb.ru/personal/karty/debetovye/"
+   ],
+   "note": "розыгрыш — 1 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Удвоение MGM объявлено 10.12."
+  },
+  {
+   "bank": "ВТБ",
+   "mechanic": "реферальная программа",
+   "status": "limited",
+   "queries": [
+    "ВТБ повысили бонус за рекомендацию карты декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://www.vtb.ru/promo/skazki/",
+    "https://www.vtb.ru/personal/karty/debetovye/s-keshbekom/",
+    "https://t.me/bankvtb/3976",
+    "https://www.vtb.ru/personal/karty/debetovye/"
+   ],
+   "note": "реферальная программа — 4 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Удвоение MGM объявлено 10.12."
+  },
+  {
+   "bank": "ВТБ",
+   "mechanic": "привлечение",
+   "status": "limited",
+   "queries": [
+    "ВТБ оформление карты подарок акция декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/bankvtb/4003",
+    "https://www.vtb.ru/promo/skazki/",
+    "https://t.me/bankvtb/3976",
+    "https://www.vtb.ru/personal/karty/debetovye/"
+   ],
+   "note": "привлечение — 16 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Удвоение MGM объявлено 10.12."
+  },
+  {
+   "bank": "ВТБ",
+   "mechanic": "транзакционная активность",
+   "status": "reviewed",
+   "queries": [
+    "ВТБ плати картой бонус за покупки декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/bankvtb/4003",
+    "https://t.me/bankvtb/3998",
+    "https://t.me/vtbvygoda/2276",
+    "https://t.me/bankvtb/3976",
+    "https://www.vtb.ru/personal/karty/debetovye/"
+   ],
+   "note": "транзакционная активность — 20 совпадений по ключевым словам в архиве. Подтверждено карточек: 2. Удвоение MGM объявлено 10.12."
+  },
+  {
+   "bank": "ВТБ",
+   "mechanic": "скидка / промокод",
+   "status": "reviewed",
+   "queries": [
+    "ВТБ скидка промокод оплата картой декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/bankvtb/4003",
+    "https://t.me/bankvtb/3999",
+    "https://t.me/bankvtb/3976",
+    "https://www.vtb.ru/personal/karty/debetovye/"
+   ],
+   "note": "скидка / промокод — 17 совпадений по ключевым словам в архиве. Подтверждено карточек: 2. Удвоение MGM объявлено 10.12."
+  },
+  {
+   "bank": "ВТБ",
+   "mechanic": "другие механики",
+   "status": "limited",
+   "queries": [
+    "ВТБ спецпредложения подарки оплата сервисы site:max.ru OR site:t.me декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/bankvtb/3999",
+    "https://t.me/vtbvygoda/2279",
+    "https://t.me/bankvtb/3976",
+    "https://www.vtb.ru/personal/karty/debetovye/"
+   ],
+   "note": "другие механики — 13 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Удвоение MGM объявлено 10.12."
+  },
+  {
+   "bank": "Альфа-Банк",
+   "mechanic": "кешбэк",
+   "status": "reviewed",
+   "queries": [
+    "Альфа-Банк кешбэк акции партнеры декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/alfa_vygodno/1963",
+    "https://t.me/alfa_vygodno/1988",
+    "https://t.me/AlfaBank/5133",
+    "https://t.me/alfa_vygodno/1969",
+    "https://alfabank.servicecdn.ru/site-upload/26/35/20418/avito_frk_dec26.pdf"
+   ],
+   "note": "кешбэк — 42 совпадений по ключевым словам в архиве. Подтверждено карточек: 2. Не все документы барабана доступны."
+  },
+  {
+   "bank": "Альфа-Банк",
+   "mechanic": "розыгрыш",
+   "status": "limited",
+   "queries": [
+    "Альфа-Банк розыгрыш призов за покупки правила акция декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/AlfaBank/5133",
+    "https://t.me/AlfaBank/5113",
+    "https://alfabank.servicecdn.ru/site-upload/26/35/20418/avito_frk_dec26.pdf",
+    "https://alfabank.ru/actions/rules/"
+   ],
+   "note": "розыгрыш — 10 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Не все документы барабана доступны."
+  },
+  {
+   "bank": "Альфа-Банк",
+   "mechanic": "реферальная программа",
+   "status": "limited",
+   "queries": [
+    "Альфа-Банк повысили бонус за рекомендацию карты декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://alfabank.servicecdn.ru/site-upload/26/35/20418/avito_frk_dec26.pdf",
+    "https://alfabank.ru/actions/rules/"
+   ],
+   "note": "реферальная программа — 0 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Не все документы барабана доступны."
+  },
+  {
+   "bank": "Альфа-Банк",
+   "mechanic": "привлечение",
+   "status": "limited",
+   "queries": [
+    "Альфа-Банк оформление карты подарок акция декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/AlfaBank/5131",
+    "https://alfabank.ru/actions/rules/",
+    "https://alfabank.servicecdn.ru/site-upload/26/35/20418/avito_frk_dec26.pdf"
+   ],
+   "note": "привлечение — 23 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Не все документы барабана доступны."
+  },
+  {
+   "bank": "Альфа-Банк",
+   "mechanic": "транзакционная активность",
+   "status": "reviewed",
+   "queries": [
+    "Альфа-Банк плати картой бонус за покупки декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/alfa_vygodno/1963",
+    "https://t.me/alfa_vygodno/1988",
+    "https://t.me/AlfaBank/5140",
+    "https://t.me/alfa_vygodno/1975",
+    "https://alfabank.servicecdn.ru/site-upload/26/35/20418/avito_frk_dec26.pdf"
+   ],
+   "note": "транзакционная активность — 52 совпадений по ключевым словам в архиве. Подтверждено карточек: 3. Не все документы барабана доступны."
+  },
+  {
+   "bank": "Альфа-Банк",
+   "mechanic": "скидка / промокод",
+   "status": "reviewed",
+   "queries": [
+    "Альфа-Банк скидка промокод оплата картой декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/alfa_vygodno/1963",
+    "https://alfabank.ru/actions/rules/",
+    "https://alfabank.servicecdn.ru/site-upload/26/35/20418/avito_frk_dec26.pdf"
+   ],
+   "note": "скидка / промокод — 21 совпадений по ключевым словам в архиве. Подтверждено карточек: 1. Не все документы барабана доступны."
+  },
+  {
+   "bank": "Альфа-Банк",
+   "mechanic": "другие механики",
+   "status": "limited",
+   "queries": [
+    "Альфа-Банк спецпредложения подарки оплата сервисы site:max.ru OR site:t.me декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/AlfaBank/5133",
+    "https://t.me/AlfaBank/5139",
+    "https://alfabank.servicecdn.ru/site-upload/26/35/20418/avito_frk_dec26.pdf",
+    "https://alfabank.ru/actions/rules/"
+   ],
+   "note": "другие механики — 51 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Не все документы барабана доступны."
+  },
+  {
+   "bank": "Сбер",
+   "mechanic": "кешбэк",
+   "status": "reviewed",
+   "queries": [
+    "Сбер кешбэк акции партнеры декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://www.sberbank.ru/common/img/spasibo/docs/rules/pa_advent_ny_all.pdf",
+    "https://t.me/sberbank/6793",
+    "https://t.me/sberbank/6788",
+    "https://www.sberbank.com/ru/person/bank_cards"
+   ],
+   "note": "кешбэк — 3 совпадений по ключевым словам в архиве. Подтверждено карточек: 5. Два раздела сайта недоступны сборщику, календарь проверен по PDF."
+  },
+  {
+   "bank": "Сбер",
+   "mechanic": "розыгрыш",
+   "status": "limited",
+   "queries": [
+    "Сбер розыгрыш призов за покупки правила акция декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/sberbank/6792",
+    "https://t.me/sberbank/6772",
+    "https://www.sberbank.ru/common/img/spasibo/docs/rules/pa_advent_ny_all.pdf",
+    "https://www.sberbank.com/ru/person/bank_cards"
+   ],
+   "note": "розыгрыш — 2 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Два раздела сайта недоступны сборщику, календарь проверен по PDF."
+  },
+  {
+   "bank": "Сбер",
+   "mechanic": "реферальная программа",
+   "status": "limited",
+   "queries": [
+    "Сбер повысили бонус за рекомендацию карты декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://www.sberbank.ru/common/img/spasibo/docs/rules/pa_advent_ny_all.pdf",
+    "https://www.sberbank.com/ru/person/bank_cards"
+   ],
+   "note": "реферальная программа — 0 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Два раздела сайта недоступны сборщику, календарь проверен по PDF."
+  },
+  {
+   "bank": "Сбер",
+   "mechanic": "привлечение",
+   "status": "limited",
+   "queries": [
+    "Сбер оформление карты подарок акция декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/sberbank/6771",
+    "https://www.sberbank.ru/common/img/spasibo/docs/rules/pa_advent_ny_all.pdf",
+    "https://www.sberbank.com/ru/person/bank_cards"
+   ],
+   "note": "привлечение — 1 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Два раздела сайта недоступны сборщику, календарь проверен по PDF."
+  },
+  {
+   "bank": "Сбер",
+   "mechanic": "транзакционная активность",
+   "status": "reviewed",
+   "queries": [
+    "Сбер плати картой бонус за покупки декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://www.sberbank.ru/common/img/spasibo/docs/rules/pa_advent_ny_all.pdf",
+    "https://t.me/sberbank/6788",
+    "https://t.me/sberbank/6790",
+    "https://www.sberbank.com/ru/person/bank_cards"
+   ],
+   "note": "транзакционная активность — 7 совпадений по ключевым словам в архиве. Подтверждено карточек: 4. Два раздела сайта недоступны сборщику, календарь проверен по PDF."
+  },
+  {
+   "bank": "Сбер",
+   "mechanic": "скидка / промокод",
+   "status": "limited",
+   "queries": [
+    "Сбер скидка промокод оплата картой декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://www.sberbank.ru/common/img/spasibo/docs/rules/pa_advent_ny_all.pdf",
+    "https://www.sberbank.com/ru/person/bank_cards"
+   ],
+   "note": "скидка / промокод — 0 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Два раздела сайта недоступны сборщику, календарь проверен по PDF."
+  },
+  {
+   "bank": "Сбер",
+   "mechanic": "другие механики",
+   "status": "reviewed",
+   "queries": [
+    "Сбер спецпредложения подарки оплата сервисы site:max.ru OR site:t.me декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/sberbank/6793",
+    "https://t.me/sberbank/6781",
+    "https://t.me/sberbank/6788",
+    "https://www.sberbank.ru/common/img/spasibo/docs/rules/pa_advent_ny_all.pdf",
+    "https://www.sberbank.com/ru/person/bank_cards"
+   ],
+   "note": "другие механики — 13 совпадений по ключевым словам в архиве. Подтверждено карточек: 1. Два раздела сайта недоступны сборщику, календарь проверен по PDF."
+  },
+  {
+   "bank": "Т-Банк",
+   "mechanic": "кешбэк",
+   "status": "limited",
+   "queries": [
+    "Т-Банк кешбэк акции партнеры декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/tbank/11400",
+    "https://t.me/tbank/11401",
+    "https://t.me/tbank/11410",
+    "https://www.tbank.ru/cards/debit-cards/"
+   ],
+   "note": "кешбэк — 14 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Не открылся PDF об оплате игр."
+  },
+  {
+   "bank": "Т-Банк",
+   "mechanic": "розыгрыш",
+   "status": "limited",
+   "queries": [
+    "Т-Банк розыгрыш призов за покупки правила акция декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/tbank/11404",
+    "https://t.me/tbank/11410",
+    "https://www.tbank.ru/cards/debit-cards/",
+    "https://cdn.tbank.ru/static/documents/promo-prize-drawing-for-paying-for-games.pdf"
+   ],
+   "note": "розыгрыш — 11 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Не открылся PDF об оплате игр."
+  },
+  {
+   "bank": "Т-Банк",
+   "mechanic": "реферальная программа",
+   "status": "limited",
+   "queries": [
+    "Т-Банк повысили бонус за рекомендацию карты декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/tbank/11410",
+    "https://www.tbank.ru/cards/debit-cards/"
+   ],
+   "note": "реферальная программа — 0 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Не открылся PDF об оплате игр."
+  },
+  {
+   "bank": "Т-Банк",
+   "mechanic": "привлечение",
+   "status": "limited",
+   "queries": [
+    "Т-Банк оформление карты подарок акция декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/tbank/11412",
+    "https://t.me/tbank/11393",
+    "https://t.me/tbank/11410",
+    "https://www.tbank.ru/cards/debit-cards/"
+   ],
+   "note": "привлечение — 9 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Не открылся PDF об оплате игр."
+  },
+  {
+   "bank": "Т-Банк",
+   "mechanic": "транзакционная активность",
+   "status": "limited",
+   "queries": [
+    "Т-Банк плати картой бонус за покупки декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/tbank/11401",
+    "https://t.me/tbank/11407",
+    "https://t.me/tbank/11410",
+    "https://www.tbank.ru/cards/debit-cards/"
+   ],
+   "note": "транзакционная активность — 20 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Не открылся PDF об оплате игр."
+  },
+  {
+   "bank": "Т-Банк",
+   "mechanic": "скидка / промокод",
+   "status": "limited",
+   "queries": [
+    "Т-Банк скидка промокод оплата картой декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/tbank/11401",
+    "https://t.me/tbank/11404",
+    "https://t.me/tbank/11410",
+    "https://www.tbank.ru/cards/debit-cards/"
+   ],
+   "note": "скидка / промокод — 13 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Не открылся PDF об оплате игр."
+  },
+  {
+   "bank": "Т-Банк",
+   "mechanic": "другие механики",
+   "status": "limited",
+   "queries": [
+    "Т-Банк спецпредложения подарки оплата сервисы site:max.ru OR site:t.me декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/tbank/11397",
+    "https://t.me/tbank/11406",
+    "https://t.me/tbank/11410",
+    "https://www.tbank.ru/cards/debit-cards/"
+   ],
+   "note": "другие механики — 22 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Не открылся PDF об оплате игр."
+  },
+  {
+   "bank": "Ozon Банк",
+   "mechanic": "кешбэк",
+   "status": "limited",
+   "queries": [
+    "Ozon Банк кешбэк акции партнеры декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://finance.ozon.ru/promo/app?attempt=1",
+    "https://finance.ozon.ru/promo/cards/debit/bankovskie-karty?attempt=1",
+    "https://finance.ozon.ru/products"
+   ],
+   "note": "кешбэк — 21 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Каталог извлечён частично, правила MGM найдены."
+  },
+  {
+   "bank": "Ozon Банк",
+   "mechanic": "розыгрыш",
+   "status": "reviewed",
+   "queries": [
+    "Ozon Банк розыгрыш призов за покупки правила акция декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://finance.ozon.ru/products",
+    "https://t.me/ozon_bank_official/1135"
+   ],
+   "note": "розыгрыш — 5 совпадений по ключевым словам в архиве. Подтверждено карточек: 1. Каталог извлечён частично, правила MGM найдены."
+  },
+  {
+   "bank": "Ozon Банк",
+   "mechanic": "реферальная программа",
+   "status": "reviewed",
+   "queries": [
+    "Ozon Банк повысили бонус за рекомендацию карты декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://finance.ozon.ru/products"
+   ],
+   "note": "реферальная программа — 4 совпадений по ключевым словам в архиве. Подтверждено карточек: 1. Каталог извлечён частично, правила MGM найдены."
+  },
+  {
+   "bank": "Ozon Банк",
+   "mechanic": "привлечение",
+   "status": "reviewed",
+   "queries": [
+    "Ozon Банк оформление карты подарок акция декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://finance.ozon.ru/products",
+    "https://t.me/ozon_bank_official/1132",
+    "https://finance.ozon.ru/promo/cards/debit/bankovskie-karty?attempt=1"
+   ],
+   "note": "привлечение — 15 совпадений по ключевым словам в архиве. Подтверждено карточек: 1. Каталог извлечён частично, правила MGM найдены."
+  },
+  {
+   "bank": "Ozon Банк",
+   "mechanic": "транзакционная активность",
+   "status": "limited",
+   "queries": [
+    "Ozon Банк плати картой бонус за покупки декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/ozon_bank_official/1132",
+    "https://t.me/ozon_bank_official/1133",
+    "https://finance.ozon.ru/products"
+   ],
+   "note": "транзакционная активность — 29 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Каталог извлечён частично, правила MGM найдены."
+  },
+  {
+   "bank": "Ozon Банк",
+   "mechanic": "скидка / промокод",
+   "status": "limited",
+   "queries": [
+    "Ozon Банк скидка промокод оплата картой декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://finance.ozon.ru/promo/cards/debit/bankovskie-karty?attempt=1",
+    "https://finance.ozon.ru/promo/cards/debit/virtualnye-karty?attempt=1",
+    "https://finance.ozon.ru/products"
+   ],
+   "note": "скидка / промокод — 22 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Каталог извлечён частично, правила MGM найдены."
+  },
+  {
+   "bank": "Ozon Банк",
+   "mechanic": "другие механики",
+   "status": "limited",
+   "queries": [
+    "Ozon Банк спецпредложения подарки оплата сервисы site:max.ru OR site:t.me декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/ozon_bank_official/1132",
+    "https://t.me/ozon_bank_official/1133",
+    "https://finance.ozon.ru/products"
+   ],
+   "note": "другие механики — 18 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Каталог извлечён частично, правила MGM найдены."
+  },
+  {
+   "bank": "Яндекс Банк",
+   "mechanic": "кешбэк",
+   "status": "limited",
+   "queries": [
+    "Яндекс Банк кешбэк акции партнеры декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/yandexfintech/446",
+    "https://yandex.ru/legal/card_and_pay_points_ofc_yandex/ru/",
+    "https://t.me/yandexfintech/445",
+    "https://yabank.yandex.ru/account"
+   ],
+   "note": "кешбэк — 8 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. В канале 4 материала, справка о кешбэке частичная."
+  },
+  {
+   "bank": "Яндекс Банк",
+   "mechanic": "розыгрыш",
+   "status": "limited",
+   "queries": [
+    "Яндекс Банк розыгрыш призов за покупки правила акция декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://yandex.ru/legal/card_and_pay_points_ofc_yandex/ru/",
+    "https://yandex.ru/legal/card_and_pay_points/ru/",
+    "https://t.me/yandexfintech/445",
+    "https://yabank.yandex.ru/account"
+   ],
+   "note": "розыгрыш — 3 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. В канале 4 материала, справка о кешбэке частичная."
+  },
+  {
+   "bank": "Яндекс Банк",
+   "mechanic": "реферальная программа",
+   "status": "limited",
+   "queries": [
+    "Яндекс Банк повысили бонус за рекомендацию карты декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/yandexfintech/445",
+    "https://yabank.yandex.ru/account"
+   ],
+   "note": "реферальная программа — 0 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. В канале 4 материала, справка о кешбэке частичная."
+  },
+  {
+   "bank": "Яндекс Банк",
+   "mechanic": "привлечение",
+   "status": "limited",
+   "queries": [
+    "Яндекс Банк оформление карты подарок акция декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://yandex.ru/legal/card_and_pay_points_ofc_yandex/ru/",
+    "https://yandex.ru/legal/card_and_pay_points/ru/",
+    "https://t.me/yandexfintech/445",
+    "https://yabank.yandex.ru/account"
+   ],
+   "note": "привлечение — 3 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. В канале 4 материала, справка о кешбэке частичная."
+  },
+  {
+   "bank": "Яндекс Банк",
+   "mechanic": "транзакционная активность",
+   "status": "limited",
+   "queries": [
+    "Яндекс Банк плати картой бонус за покупки декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://yandex.ru/legal/card_and_pay_points_ofc_yandex/ru/",
+    "https://yandex.ru/legal/card_and_pay_points/ru/",
+    "https://t.me/yandexfintech/445",
+    "https://yabank.yandex.ru/account"
+   ],
+   "note": "транзакционная активность — 6 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. В канале 4 материала, справка о кешбэке частичная."
+  },
+  {
+   "bank": "Яндекс Банк",
+   "mechanic": "скидка / промокод",
+   "status": "limited",
+   "queries": [
+    "Яндекс Банк скидка промокод оплата картой декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://yandex.ru/legal/card_and_pay_points_ofc_yandex/ru/",
+    "https://yandex.ru/legal/card_and_pay_points/ru/",
+    "https://t.me/yandexfintech/445",
+    "https://yabank.yandex.ru/account"
+   ],
+   "note": "скидка / промокод — 4 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. В канале 4 материала, справка о кешбэке частичная."
+  },
+  {
+   "bank": "Яндекс Банк",
+   "mechanic": "другие механики",
+   "status": "limited",
+   "queries": [
+    "Яндекс Банк спецпредложения подарки оплата сервисы site:max.ru OR site:t.me декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://yandex.ru/legal/card_and_pay_points_ofc_yandex/ru/",
+    "https://yandex.ru/legal/card_and_pay_points/ru/",
+    "https://t.me/yandexfintech/445",
+    "https://yabank.yandex.ru/account"
+   ],
+   "note": "другие механики — 3 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. В канале 4 материала, справка о кешбэке частичная."
+  },
+  {
+   "bank": "ПСБ",
+   "mechanic": "кешбэк",
+   "status": "reviewed",
+   "queries": [
+    "ПСБ кешбэк акции партнеры декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/psbbank/3820",
+    "https://t.me/psbbank/3823",
+    "https://t.me/psbbank/3827",
+    "https://www.psbank.ru/personal/cards/rules"
+   ],
+   "note": "кешбэк — 28 совпадений по ключевым словам в архиве. Подтверждено карточек: 1. Сверка с партнёром выявила более ранний старт обмена валюты."
+  },
+  {
+   "bank": "ПСБ",
+   "mechanic": "розыгрыш",
+   "status": "limited",
+   "queries": [
+    "ПСБ розыгрыш призов за покупки правила акция декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/psbbank/3825",
+    "https://t.me/psbbank/3827",
+    "https://www.psbank.ru/personal/cards/rules"
+   ],
+   "note": "розыгрыш — 1 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Сверка с партнёром выявила более ранний старт обмена валюты."
+  },
+  {
+   "bank": "ПСБ",
+   "mechanic": "реферальная программа",
+   "status": "limited",
+   "queries": [
+    "ПСБ повысили бонус за рекомендацию карты декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://www.psbank.ru/personal/drug-za-druga",
+    "https://t.me/psbbank/3827",
+    "https://www.psbank.ru/personal/cards/rules"
+   ],
+   "note": "реферальная программа — 1 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Сверка с партнёром выявила более ранний старт обмена валюты."
+  },
+  {
+   "bank": "ПСБ",
+   "mechanic": "привлечение",
+   "status": "limited",
+   "queries": [
+    "ПСБ оформление карты подарок акция декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/psbbank/3822",
+    "https://t.me/psbbank/3823",
+    "https://t.me/psbbank/3827",
+    "https://www.psbank.ru/personal/cards/rules"
+   ],
+   "note": "привлечение — 11 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Сверка с партнёром выявила более ранний старт обмена валюты."
+  },
+  {
+   "bank": "ПСБ",
+   "mechanic": "транзакционная активность",
+   "status": "reviewed",
+   "queries": [
+    "ПСБ плати картой бонус за покупки декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/psbbank/3820",
+    "https://t.me/psbbank/3819",
+    "https://t.me/psbbank/3827",
+    "https://www.psbank.ru/personal/cards/rules"
+   ],
+   "note": "транзакционная активность — 27 совпадений по ключевым словам в архиве. Подтверждено карточек: 1. Сверка с партнёром выявила более ранний старт обмена валюты."
+  },
+  {
+   "bank": "ПСБ",
+   "mechanic": "скидка / промокод",
+   "status": "reviewed",
+   "queries": [
+    "ПСБ скидка промокод оплата картой декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/psbbank/3823",
+    "https://www.psbank.ru/personal/bonus-k-pensii-4000",
+    "https://t.me/psbbank/3827",
+    "https://www.psbank.ru/personal/cards/rules"
+   ],
+   "note": "скидка / промокод — 2 совпадений по ключевым словам в архиве. Подтверждено карточек: 1. Сверка с партнёром выявила более ранний старт обмена валюты."
+  },
+  {
+   "bank": "ПСБ",
+   "mechanic": "другие механики",
+   "status": "reviewed",
+   "queries": [
+    "ПСБ спецпредложения подарки оплата сервисы site:max.ru OR site:t.me декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/psbbank/3823",
+    "https://t.me/psbbank/3822",
+    "https://t.me/psbbank/3825",
+    "https://t.me/psbbank/3827",
+    "https://www.psbank.ru/personal/cards/rules"
+   ],
+   "note": "другие механики — 22 совпадений по ключевым словам в архиве. Подтверждено карточек: 1. Сверка с партнёром выявила более ранний старт обмена валюты."
+  },
+  {
+   "bank": "Совкомбанк",
+   "mechanic": "кешбэк",
+   "status": "limited",
+   "queries": [
+    "Совкомбанк кешбэк акции партнеры декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/sovcombankofficial/1676",
+    "https://t.me/sovcombankofficial/1679",
+    "https://halvacard.ru/order/pkw/novyi-god-halva/",
+    "https://halvacard.ru/actions"
+   ],
+   "note": "кешбэк — 9 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Ошибки двух каталогов, часть условий проверена вручную."
+  },
+  {
+   "bank": "Совкомбанк",
+   "mechanic": "розыгрыш",
+   "status": "limited",
+   "queries": [
+    "Совкомбанк розыгрыш призов за покупки правила акция декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/sovcombankofficial/1676",
+    "https://t.me/sovcombankofficial/1677",
+    "https://halvacard.ru/order/pkw/novyi-god-halva/",
+    "https://halvacard.ru/actions"
+   ],
+   "note": "розыгрыш — 8 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Ошибки двух каталогов, часть условий проверена вручную."
+  },
+  {
+   "bank": "Совкомбанк",
+   "mechanic": "реферальная программа",
+   "status": "limited",
+   "queries": [
+    "Совкомбанк повысили бонус за рекомендацию карты декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://halvacard.ru/order/pkw/novyi-god-halva/",
+    "https://halvacard.ru/actions"
+   ],
+   "note": "реферальная программа — 0 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Ошибки двух каталогов, часть условий проверена вручную."
+  },
+  {
+   "bank": "Совкомбанк",
+   "mechanic": "привлечение",
+   "status": "limited",
+   "queries": [
+    "Совкомбанк оформление карты подарок акция декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/sovcombankofficial/1671",
+    "https://t.me/sovcombankofficial/1673",
+    "https://halvacard.ru/order/pkw/novyi-god-halva/",
+    "https://halvacard.ru/actions"
+   ],
+   "note": "привлечение — 4 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Ошибки двух каталогов, часть условий проверена вручную."
+  },
+  {
+   "bank": "Совкомбанк",
+   "mechanic": "транзакционная активность",
+   "status": "limited",
+   "queries": [
+    "Совкомбанк плати картой бонус за покупки декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/sovcombankofficial/1673",
+    "https://t.me/sovcombankofficial/1676",
+    "https://halvacard.ru/order/pkw/novyi-god-halva/",
+    "https://halvacard.ru/actions"
+   ],
+   "note": "транзакционная активность — 6 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Ошибки двух каталогов, часть условий проверена вручную."
+  },
+  {
+   "bank": "Совкомбанк",
+   "mechanic": "скидка / промокод",
+   "status": "limited",
+   "queries": [
+    "Совкомбанк скидка промокод оплата картой декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/sovcombankofficial/1676",
+    "https://t.me/sovcombankofficial/1670",
+    "https://halvacard.ru/order/pkw/novyi-god-halva/",
+    "https://halvacard.ru/actions"
+   ],
+   "note": "скидка / промокод — 4 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Ошибки двух каталогов, часть условий проверена вручную."
+  },
+  {
+   "bank": "Совкомбанк",
+   "mechanic": "другие механики",
+   "status": "limited",
+   "queries": [
+    "Совкомбанк спецпредложения подарки оплата сервисы site:max.ru OR site:t.me декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/sovcombankofficial/1674",
+    "https://t.me/sovcombankofficial/1679",
+    "https://halvacard.ru/order/pkw/novyi-god-halva/",
+    "https://halvacard.ru/actions"
+   ],
+   "note": "другие механики — 12 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Ошибки двух каталогов, часть условий проверена вручную."
+  },
+  {
+   "bank": "МТС Банк",
+   "mechanic": "кешбэк",
+   "status": "limited",
+   "queries": [
+    "МТС Банк кешбэк акции партнеры декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://www.mtsbank.ru/factory/bonus-for-friend/?utm_source=glavnaya_stranica&utm_medium=site_mts_bank&utm_campaign=nav_header&utm_content=desktop",
+    "https://www.mtsbank.ru/upload/static/news/tarrifs/documents/cards/creditcard/84_cashback.pdf",
+    "https://t.me/mts_bank_official/3277",
+    "https://www.mtsbank.ru/chastnim-licam/tarif/"
+   ],
+   "note": "кешбэк — 57 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Каталог тарифов частичный, 7 сообщений канала."
+  },
+  {
+   "bank": "МТС Банк",
+   "mechanic": "розыгрыш",
+   "status": "limited",
+   "queries": [
+    "МТС Банк розыгрыш призов за покупки правила акция декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://www.mtsbank.ru/upload/static/documents/pravila-akcii-schastlivyj-platezh.pdf",
+    "https://t.me/mts_bank_official/3277",
+    "https://www.mtsbank.ru/chastnim-licam/tarif/"
+   ],
+   "note": "розыгрыш — 2 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Каталог тарифов частичный, 7 сообщений канала."
+  },
+  {
+   "bank": "МТС Банк",
+   "mechanic": "реферальная программа",
+   "status": "limited",
+   "queries": [
+    "МТС Банк повысили бонус за рекомендацию карты декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://www.mtsbank.ru/factory/bonus-for-friend/?utm_source=glavnaya_stranica&utm_medium=site_mts_bank&utm_campaign=nav_header&utm_content=desktop",
+    "https://www.mtsbank.ru/o-banke/novosti/detail/1151376/",
+    "https://t.me/mts_bank_official/3277",
+    "https://www.mtsbank.ru/chastnim-licam/tarif/"
+   ],
+   "note": "реферальная программа — 14 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Каталог тарифов частичный, 7 сообщений канала."
+  },
+  {
+   "bank": "МТС Банк",
+   "mechanic": "привлечение",
+   "status": "limited",
+   "queries": [
+    "МТС Банк оформление карты подарок акция декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://www.mtsbank.ru/upload/static/news/tarrifs/documents/cards/creditcard/pravila-akcii-MTS-Premium-po-kreditnoj-karte-MTS-Dengi.pdf",
+    "https://www.mtsbank.ru/upload/static/news/tarrifs/documents/cards/creditcard/84_cashback.pdf",
+    "https://t.me/mts_bank_official/3277",
+    "https://www.mtsbank.ru/chastnim-licam/tarif/"
+   ],
+   "note": "привлечение — 49 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Каталог тарифов частичный, 7 сообщений канала."
+  },
+  {
+   "bank": "МТС Банк",
+   "mechanic": "транзакционная активность",
+   "status": "limited",
+   "queries": [
+    "МТС Банк плати картой бонус за покупки декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/mts_bank_official/3283",
+    "https://www.mtsbank.ru/factory/bonus-for-friend/?utm_source=glavnaya_stranica&utm_medium=site_mts_bank&utm_campaign=nav_header&utm_content=desktop",
+    "https://t.me/mts_bank_official/3277",
+    "https://www.mtsbank.ru/chastnim-licam/tarif/"
+   ],
+   "note": "транзакционная активность — 74 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Каталог тарифов частичный, 7 сообщений канала."
+  },
+  {
+   "bank": "МТС Банк",
+   "mechanic": "скидка / промокод",
+   "status": "limited",
+   "queries": [
+    "МТС Банк скидка промокод оплата картой декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://www.mtsbank.ru/factory/bonus-for-friend/?utm_source=glavnaya_stranica&utm_medium=site_mts_bank&utm_campaign=nav_header&utm_content=desktop",
+    "https://www.mtsbank.ru/upload/static/news/tarrifs/documents/cards/creditcard/pravila-akcii-MTS-Premium-po-kreditnoj-karte-MTS-Dengi.pdf",
+    "https://t.me/mts_bank_official/3277",
+    "https://www.mtsbank.ru/chastnim-licam/tarif/"
+   ],
+   "note": "скидка / промокод — 28 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Каталог тарифов частичный, 7 сообщений канала."
+  },
+  {
+   "bank": "МТС Банк",
+   "mechanic": "другие механики",
+   "status": "limited",
+   "queries": [
+    "МТС Банк спецпредложения подарки оплата сервисы site:max.ru OR site:t.me декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://www.mtsbank.ru/factory/bonus-for-friend/?utm_source=glavnaya_stranica&utm_medium=site_mts_bank&utm_campaign=nav_header&utm_content=desktop",
+    "https://www.mtsbank.ru/upload/static/news/tarrifs/documents/cards/creditcard/pravila-akcii-MTS-Premium-po-kreditnoj-karte-MTS-Dengi.pdf",
+    "https://t.me/mts_bank_official/3277",
+    "https://www.mtsbank.ru/chastnim-licam/tarif/"
+   ],
+   "note": "другие механики — 40 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Каталог тарифов частичный, 7 сообщений канала."
+  },
+  {
+   "bank": "ОТП Банк",
+   "mechanic": "кешбэк",
+   "status": "limited",
+   "queries": [
+    "ОТП Банк кешбэк акции партнеры декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://www.otpbank.ru/",
+    "https://t.me/otpbanknews/1957",
+    "https://t.me/otpbanknews/1958",
+    "https://www.otpbank.ru/retail/cards/debit/otpcard/"
+   ],
+   "note": "кешбэк — 3 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Две карточные страницы без подтверждённого результата."
+  },
+  {
+   "bank": "ОТП Банк",
+   "mechanic": "розыгрыш",
+   "status": "limited",
+   "queries": [
+    "ОТП Банк розыгрыш призов за покупки правила акция декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/otpbanknews/1969",
+    "https://t.me/otpbanknews/1958",
+    "https://www.otpbank.ru/retail/cards/debit/otpcard/"
+   ],
+   "note": "розыгрыш — 4 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Две карточные страницы без подтверждённого результата."
+  },
+  {
+   "bank": "ОТП Банк",
+   "mechanic": "реферальная программа",
+   "status": "limited",
+   "queries": [
+    "ОТП Банк повысили бонус за рекомендацию карты декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://www.otpbank.ru/",
+    "https://t.me/otpbanknews/1958",
+    "https://www.otpbank.ru/retail/cards/debit/otpcard/"
+   ],
+   "note": "реферальная программа — 1 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Две карточные страницы без подтверждённого результата."
+  },
+  {
+   "bank": "ОТП Банк",
+   "mechanic": "привлечение",
+   "status": "limited",
+   "queries": [
+    "ОТП Банк оформление карты подарок акция декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/otpbanknews/1971",
+    "https://t.me/otpbanknews/1972",
+    "https://t.me/otpbanknews/1958",
+    "https://www.otpbank.ru/retail/cards/debit/otpcard/"
+   ],
+   "note": "привлечение — 5 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Две карточные страницы без подтверждённого результата."
+  },
+  {
+   "bank": "ОТП Банк",
+   "mechanic": "транзакционная активность",
+   "status": "limited",
+   "queries": [
+    "ОТП Банк плати картой бонус за покупки декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/otpbanknews/1971",
+    "https://t.me/otpbanknews/1973",
+    "https://t.me/otpbanknews/1958",
+    "https://www.otpbank.ru/retail/cards/debit/otpcard/"
+   ],
+   "note": "транзакционная активность — 6 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Две карточные страницы без подтверждённого результата."
+  },
+  {
+   "bank": "ОТП Банк",
+   "mechanic": "скидка / промокод",
+   "status": "limited",
+   "queries": [
+    "ОТП Банк скидка промокод оплата картой декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/otpbanknews/1972",
+    "https://t.me/otpbanknews/1975",
+    "https://t.me/otpbanknews/1958",
+    "https://www.otpbank.ru/retail/cards/debit/otpcard/"
+   ],
+   "note": "скидка / промокод — 3 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Две карточные страницы без подтверждённого результата."
+  },
+  {
+   "bank": "ОТП Банк",
+   "mechanic": "другие механики",
+   "status": "limited",
+   "queries": [
+    "ОТП Банк спецпредложения подарки оплата сервисы site:max.ru OR site:t.me декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://www.otpbank.ru/",
+    "https://t.me/otpbanknews/1957",
+    "https://t.me/otpbanknews/1958",
+    "https://www.otpbank.ru/retail/cards/debit/otpcard/"
+   ],
+   "note": "другие механики — 4 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Две карточные страницы без подтверждённого результата."
+  },
+  {
+   "bank": "Wildberries Банк",
+   "mechanic": "кешбэк",
+   "status": "limited",
+   "queries": [
+    "Wildberries Банк кешбэк акции партнеры декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://wb-bank.ru/news/95",
+    "https://wb-bank.ru/zima",
+    "https://wb-bank.ru/documents",
+    "https://max.ru/wildberriesru_official/AaJ-gnAQfGY",
+    "https://wb-bank.ru/documents/pravila-provedeniya-akcii-zimnyaya-karta.pdf"
+   ],
+   "note": "кешбэк — 0 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. В архиве 0 материалов, проверены сайт, MAX и три PDF."
+  },
+  {
+   "bank": "Wildberries Банк",
+   "mechanic": "розыгрыш",
+   "status": "limited",
+   "queries": [
+    "Wildberries Банк розыгрыш призов за покупки правила акция декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://wb-bank.ru/news/95",
+    "https://wb-bank.ru/zima",
+    "https://wb-bank.ru/documents",
+    "https://max.ru/wildberriesru_official/AaJ-gnAQfGY",
+    "https://wb-bank.ru/documents/pravila-provedeniya-akcii-zimnyaya-karta.pdf"
+   ],
+   "note": "розыгрыш — 0 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. В архиве 0 материалов, проверены сайт, MAX и три PDF."
+  },
+  {
+   "bank": "Wildberries Банк",
+   "mechanic": "реферальная программа",
+   "status": "limited",
+   "queries": [
+    "Wildberries Банк повысили бонус за рекомендацию карты декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://wb-bank.ru/news/95",
+    "https://wb-bank.ru/zima",
+    "https://wb-bank.ru/documents",
+    "https://max.ru/wildberriesru_official/AaJ-gnAQfGY",
+    "https://wb-bank.ru/documents/pravila-provedeniya-akcii-zimnyaya-karta.pdf"
+   ],
+   "note": "реферальная программа — 0 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. В архиве 0 материалов, проверены сайт, MAX и три PDF."
+  },
+  {
+   "bank": "Wildberries Банк",
+   "mechanic": "привлечение",
+   "status": "limited",
+   "queries": [
+    "Wildberries Банк оформление карты подарок акция декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://wb-bank.ru/news/95",
+    "https://wb-bank.ru/zima",
+    "https://wb-bank.ru/documents",
+    "https://max.ru/wildberriesru_official/AaJ-gnAQfGY",
+    "https://wb-bank.ru/documents/pravila-provedeniya-akcii-zimnyaya-karta.pdf"
+   ],
+   "note": "привлечение — 0 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. В архиве 0 материалов, проверены сайт, MAX и три PDF."
+  },
+  {
+   "bank": "Wildberries Банк",
+   "mechanic": "транзакционная активность",
+   "status": "limited",
+   "queries": [
+    "Wildberries Банк плати картой бонус за покупки декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://wb-bank.ru/news/95",
+    "https://wb-bank.ru/zima",
+    "https://wb-bank.ru/documents",
+    "https://max.ru/wildberriesru_official/AaJ-gnAQfGY",
+    "https://wb-bank.ru/documents/pravila-provedeniya-akcii-zimnyaya-karta.pdf"
+   ],
+   "note": "транзакционная активность — 0 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. В архиве 0 материалов, проверены сайт, MAX и три PDF."
+  },
+  {
+   "bank": "Wildberries Банк",
+   "mechanic": "скидка / промокод",
+   "status": "limited",
+   "queries": [
+    "Wildberries Банк скидка промокод оплата картой декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://wb-bank.ru/news/95",
+    "https://wb-bank.ru/zima",
+    "https://wb-bank.ru/documents",
+    "https://max.ru/wildberriesru_official/AaJ-gnAQfGY",
+    "https://wb-bank.ru/documents/pravila-provedeniya-akcii-zimnyaya-karta.pdf"
+   ],
+   "note": "скидка / промокод — 0 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. В архиве 0 материалов, проверены сайт, MAX и три PDF."
+  },
+  {
+   "bank": "Wildberries Банк",
+   "mechanic": "другие механики",
+   "status": "limited",
+   "queries": [
+    "Wildberries Банк спецпредложения подарки оплата сервисы site:max.ru OR site:t.me декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://wb-bank.ru/news/95",
+    "https://wb-bank.ru/zima",
+    "https://wb-bank.ru/documents",
+    "https://max.ru/wildberriesru_official/AaJ-gnAQfGY",
+    "https://wb-bank.ru/documents/pravila-provedeniya-akcii-zimnyaya-karta.pdf"
+   ],
+   "note": "другие механики — 0 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. В архиве 0 материалов, проверены сайт, MAX и три PDF."
+  }
+ ],
+ "acquisition_coverage": [
+  {
+   "bank": "Газпромбанк",
+   "family": "mgm",
+   "status": "limited",
+   "queries": [
+    "Газпромбанк приведи друга OR рекомендуй карту повышение бонуса условия декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://www.gazprombank.ru/personal/page/iledebeaute/",
+    "https://www.gazprombank.ru/personal/page/mgm/",
+    "https://www.gazprombank.ru/personal/page/special-offers/"
+   ],
+   "note": "MGM — 0 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Онлайн-оплата в ИЛЬ ДЕ БОТЭ уже с 08.12."
+  },
+  {
+   "bank": "Газпромбанк",
+   "family": "product_opening",
+   "status": "limited",
+   "queries": [
+    "Газпромбанк оформи дебетовую или кредитную карту стикер счет акция декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/gazprombank/4337",
+    "https://www.gazprombank.ru/personal/cards/7579039/",
+    "https://www.gazprombank.ru/personal/page/iledebeaute/",
+    "https://www.gazprombank.ru/special/debit-mir/?utm_camp%3Futm_source=uti",
+    "https://www.gazprombank.ru/personal/page/special-offers/"
+   ],
+   "note": "Карты, счета и стикеры — 23 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Онлайн-оплата в ИЛЬ ДЕ БОТЭ уже с 08.12."
+  },
+  {
+   "bank": "Газпромбанк",
+   "family": "ntb",
+   "status": "limited",
+   "queries": [
+    "Газпромбанк новым клиентам приветственный бонус карта декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/gazprombank/4337",
+    "https://www.gazprombank.ru/personal/cards/7579039/",
+    "https://www.gazprombank.ru/personal/page/iledebeaute/",
+    "https://www.gazprombank.ru/special/debit-mir/?utm_camp%3Futm_source=uti",
+    "https://www.gazprombank.ru/personal/page/special-offers/"
+   ],
+   "note": "Новые клиенты — 17 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Онлайн-оплата в ИЛЬ ДЕ БОТЭ уже с 08.12."
+  },
+  {
+   "bank": "Газпромбанк",
+   "family": "nta",
+   "status": "limited",
+   "queries": [
+    "Газпромбанк первая покупка активация карты бонус декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://www.gazprombank.ru/premium/skorik-tennis/",
+    "https://www.gazprombank.ru/personal/cashback-debit-cards/",
+    "https://www.gazprombank.ru/personal/page/iledebeaute/",
+    "https://www.gazprombank.ru/special/debit-mir/?utm_camp%3Futm_source=uti",
+    "https://www.gazprombank.ru/personal/page/special-offers/"
+   ],
+   "note": "Активация — 4 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Онлайн-оплата в ИЛЬ ДЕ БОТЭ уже с 08.12."
+  },
+  {
+   "bank": "Газпромбанк",
+   "family": "income",
+   "status": "limited",
+   "queries": [
+    "Газпромбанк перевести зарплату пенсию соцвыплаты акция декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/gazprombank/4329",
+    "https://www.gazprombank.ru/personal/cards/7579039/",
+    "https://www.gazprombank.ru/personal/page/iledebeaute/",
+    "https://www.gazprombank.ru/special/debit-mir/?utm_camp%3Futm_source=uti",
+    "https://www.gazprombank.ru/personal/page/special-offers/"
+   ],
+   "note": "Зарплата и выплаты — 27 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Онлайн-оплата в ИЛЬ ДЕ БОТЭ уже с 08.12."
+  },
+  {
+   "bank": "Газпромбанк",
+   "family": "services",
+   "status": "limited",
+   "queries": [
+    "Газпромбанк подключи сервис подписку оплату акция декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/gazprombank/4333",
+    "https://www.gazprombank.ru/personal/cards/7579039/",
+    "https://www.gazprombank.ru/personal/page/iledebeaute/",
+    "https://www.gazprombank.ru/special/debit-mir/?utm_camp%3Futm_source=uti",
+    "https://www.gazprombank.ru/personal/page/special-offers/"
+   ],
+   "note": "Подключение сервисов — 14 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Онлайн-оплата в ИЛЬ ДЕ БОТЭ уже с 08.12."
+  },
+  {
+   "bank": "Газпромбанк",
+   "family": "raffle_acquisition",
+   "status": "limited",
+   "queries": [
+    "Газпромбанк розыгрыш за оформление карты или приглашение друга правила декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/gazprombank/4333",
+    "https://t.me/gazprombank/4317",
+    "https://www.gazprombank.ru/personal/page/iledebeaute/",
+    "https://www.gazprombank.ru/personal/page/mgm/",
+    "https://www.gazprombank.ru/personal/page/special-offers/"
+   ],
+   "note": "Розыгрыши за привлечение — 2 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Онлайн-оплата в ИЛЬ ДЕ БОТЭ уже с 08.12."
+  },
+  {
+   "bank": "Газпромбанк",
+   "family": "cpa",
+   "status": "limited",
+   "queries": [
+    "Газпромбанк сертификат за карту партнер правила акции pdf декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://www.gazprombank.ru/personal/credit-cards/6125247/",
+    "https://www.gazprombank.ru/personal/page/special-offers/",
+    "https://www.gazprombank.ru/personal/page/iledebeaute/",
+    "https://www.gazprombank.ru/special/debit-mir/?utm_camp%3Futm_source=uti"
+   ],
+   "note": "Партнёрское оформление — 14 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Онлайн-оплата в ИЛЬ ДЕ БОТЭ уже с 08.12."
+  },
+  {
+   "bank": "ВТБ",
+   "family": "mgm",
+   "status": "limited",
+   "queries": [
+    "ВТБ приведи друга OR рекомендуй карту повышение бонуса условия декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://www.vtb.ru/promo/skazki/",
+    "https://www.vtb.ru/personal/karty/debetovye/s-keshbekom/",
+    "https://t.me/bankvtb/3976",
+    "https://www.vtb.ru/promo/friendszp/",
+    "https://www.vtb.ru/personal/karty/debetovye/"
+   ],
+   "note": "MGM — 4 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Удвоение MGM объявлено 10.12."
+  },
+  {
+   "bank": "ВТБ",
+   "family": "product_opening",
+   "status": "limited",
+   "queries": [
+    "ВТБ оформи дебетовую или кредитную карту стикер счет акция декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://www.vtb.ru/promo/skazki/",
+    "https://www.vtb.ru/promo/dk-lukoil/",
+    "https://t.me/bankvtb/3976",
+    "https://www.vtb.ru/personal/friends/",
+    "https://www.vtb.ru/personal/karty/debetovye/"
+   ],
+   "note": "Карты, счета и стикеры — 13 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Удвоение MGM объявлено 10.12."
+  },
+  {
+   "bank": "ВТБ",
+   "family": "ntb",
+   "status": "limited",
+   "queries": [
+    "ВТБ новым клиентам приветственный бонус карта декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/bankvtb/4003",
+    "https://www.vtb.ru/promo/skazki/",
+    "https://t.me/bankvtb/3976",
+    "https://www.vtb.ru/personal/friends/",
+    "https://www.vtb.ru/personal/karty/debetovye/"
+   ],
+   "note": "Новые клиенты — 8 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Удвоение MGM объявлено 10.12."
+  },
+  {
+   "bank": "ВТБ",
+   "family": "nta",
+   "status": "limited",
+   "queries": [
+    "ВТБ первая покупка активация карты бонус декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/vtbvygoda/2271",
+    "https://t.me/bankvtb/3976",
+    "https://www.vtb.ru/personal/friends/",
+    "https://www.vtb.ru/personal/karty/debetovye/"
+   ],
+   "note": "Активация — 1 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Удвоение MGM объявлено 10.12."
+  },
+  {
+   "bank": "ВТБ",
+   "family": "income",
+   "status": "limited",
+   "queries": [
+    "ВТБ перевести зарплату пенсию соцвыплаты акция декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/bankvtb/3999",
+    "https://www.vtb.ru/promo/skazki/",
+    "https://t.me/bankvtb/3976",
+    "https://www.vtb.ru/personal/friends/",
+    "https://www.vtb.ru/personal/karty/debetovye/"
+   ],
+   "note": "Зарплата и выплаты — 10 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Удвоение MGM объявлено 10.12."
+  },
+  {
+   "bank": "ВТБ",
+   "family": "services",
+   "status": "limited",
+   "queries": [
+    "ВТБ подключи сервис подписку оплату акция декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/bankvtb/3988",
+    "https://t.me/bankvtb/3999",
+    "https://t.me/bankvtb/3976",
+    "https://www.vtb.ru/personal/friends/",
+    "https://www.vtb.ru/personal/karty/debetovye/"
+   ],
+   "note": "Подключение сервисов — 13 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Удвоение MGM объявлено 10.12."
+  },
+  {
+   "bank": "ВТБ",
+   "family": "raffle_acquisition",
+   "status": "limited",
+   "queries": [
+    "ВТБ розыгрыш за оформление карты или приглашение друга правила декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/vtbvygoda/2275",
+    "https://t.me/bankvtb/3976",
+    "https://www.vtb.ru/promo/friendszp/",
+    "https://www.vtb.ru/personal/karty/debetovye/"
+   ],
+   "note": "Розыгрыши за привлечение — 1 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Удвоение MGM объявлено 10.12."
+  },
+  {
+   "bank": "ВТБ",
+   "family": "cpa",
+   "status": "limited",
+   "queries": [
+    "ВТБ сертификат за карту партнер правила акции pdf декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://www.vtb.ru/promo/skazki/",
+    "https://www.vtb.ru/personal/karty/debetovye/s-keshbekom/",
+    "https://t.me/bankvtb/3976",
+    "https://www.vtb.ru/personal/friends/",
+    "https://www.vtb.ru/personal/karty/debetovye/"
+   ],
+   "note": "Партнёрское оформление — 3 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Удвоение MGM объявлено 10.12."
+  },
+  {
+   "bank": "Альфа-Банк",
+   "family": "mgm",
+   "status": "limited",
+   "queries": [
+    "Альфа-Банк приведи друга OR рекомендуй карту повышение бонуса условия декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://alfabank.servicecdn.ru/site-upload/26/35/20418/avito_frk_dec26.pdf",
+    "https://alfabank.ru/lp/retail/friends/",
+    "https://alfabank.ru/actions/rules/"
+   ],
+   "note": "MGM — 0 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Не все документы барабана доступны."
+  },
+  {
+   "bank": "Альфа-Банк",
+   "family": "product_opening",
+   "status": "limited",
+   "queries": [
+    "Альфа-Банк оформи дебетовую или кредитную карту стикер счет акция декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/AlfaBank/5131",
+    "https://alfabank.ru/actions/rules/",
+    "https://alfabank.servicecdn.ru/site-upload/26/35/20418/avito_frk_dec26.pdf",
+    "https://alfabank.ru/everyday/debit-cards/"
+   ],
+   "note": "Карты, счета и стикеры — 24 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Не все документы барабана доступны."
+  },
+  {
+   "bank": "Альфа-Банк",
+   "family": "ntb",
+   "status": "limited",
+   "queries": [
+    "Альфа-Банк новым клиентам приветственный бонус карта декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://alfabank.ru/actions/rules/",
+    "https://alfabank.ru/sme/tariffs/subscription/",
+    "https://alfabank.servicecdn.ru/site-upload/26/35/20418/avito_frk_dec26.pdf",
+    "https://alfabank.ru/everyday/debit-cards/"
+   ],
+   "note": "Новые клиенты — 6 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Не все документы барабана доступны."
+  },
+  {
+   "bank": "Альфа-Банк",
+   "family": "nta",
+   "status": "limited",
+   "queries": [
+    "Альфа-Банк первая покупка активация карты бонус декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://alfabank.servicecdn.ru/site-upload/26/35/20418/avito_frk_dec26.pdf",
+    "https://alfabank.ru/everyday/debit-cards/",
+    "https://alfabank.ru/actions/rules/"
+   ],
+   "note": "Активация — 0 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Не все документы барабана доступны."
+  },
+  {
+   "bank": "Альфа-Банк",
+   "family": "income",
+   "status": "limited",
+   "queries": [
+    "Альфа-Банк перевести зарплату пенсию соцвыплаты акция декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://alfabank.ru/actions/rules/",
+    "https://alfabank.ru/lp/retail/family/promo/sticker/bear/",
+    "https://alfabank.servicecdn.ru/site-upload/26/35/20418/avito_frk_dec26.pdf",
+    "https://alfabank.ru/everyday/debit-cards/"
+   ],
+   "note": "Зарплата и выплаты — 31 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Не все документы барабана доступны."
+  },
+  {
+   "bank": "Альфа-Банк",
+   "family": "services",
+   "status": "limited",
+   "queries": [
+    "Альфа-Банк подключи сервис подписку оплату акция декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://alfabank.ru/actions/rules/",
+    "https://alfabank.ru/make-money/investments/promo/alfa-tournament/",
+    "https://alfabank.servicecdn.ru/site-upload/26/35/20418/avito_frk_dec26.pdf",
+    "https://alfabank.ru/everyday/debit-cards/"
+   ],
+   "note": "Подключение сервисов — 22 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Не все документы барабана доступны."
+  },
+  {
+   "bank": "Альфа-Банк",
+   "family": "raffle_acquisition",
+   "status": "limited",
+   "queries": [
+    "Альфа-Банк розыгрыш за оформление карты или приглашение друга правила декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/AlfaBank/5133",
+    "https://t.me/AlfaBank/5113",
+    "https://alfabank.servicecdn.ru/site-upload/26/35/20418/avito_frk_dec26.pdf",
+    "https://alfabank.ru/lp/retail/friends/",
+    "https://alfabank.ru/actions/rules/"
+   ],
+   "note": "Розыгрыши за привлечение — 10 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Не все документы барабана доступны."
+  },
+  {
+   "bank": "Альфа-Банк",
+   "family": "cpa",
+   "status": "limited",
+   "queries": [
+    "Альфа-Банк сертификат за карту партнер правила акции pdf декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://alfabank.ru/sme/ved/#specialoffers",
+    "https://alfabank.servicecdn.ru/site-upload/26/35/20418/avito_frk_dec26.pdf",
+    "https://alfabank.ru/everyday/debit-cards/",
+    "https://alfabank.ru/actions/rules/"
+   ],
+   "note": "Партнёрское оформление — 2 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Не все документы барабана доступны."
+  },
+  {
+   "bank": "Сбер",
+   "family": "mgm",
+   "status": "limited",
+   "queries": [
+    "Сбер приведи друга OR рекомендуй карту повышение бонуса условия декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://www.sberbank.ru/common/img/spasibo/docs/rules/pa_advent_ny_all.pdf",
+    "https://www.sberbank.ru/ru/share/card",
+    "https://www.sberbank.com/ru/person/bank_cards"
+   ],
+   "note": "MGM — 0 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Два раздела сайта недоступны сборщику, календарь проверен по PDF."
+  },
+  {
+   "bank": "Сбер",
+   "family": "product_opening",
+   "status": "limited",
+   "queries": [
+    "Сбер оформи дебетовую или кредитную карту стикер счет акция декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/sberbank/6771",
+    "https://www.sberbank.ru/common/img/spasibo/docs/rules/pa_advent_ny_all.pdf",
+    "https://www.sberbank.ru/ru/person/bank_cards/debit",
+    "https://www.sberbank.com/ru/person/bank_cards"
+   ],
+   "note": "Карты, счета и стикеры — 1 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Два раздела сайта недоступны сборщику, календарь проверен по PDF."
+  },
+  {
+   "bank": "Сбер",
+   "family": "ntb",
+   "status": "limited",
+   "queries": [
+    "Сбер новым клиентам приветственный бонус карта декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://www.sberbank.ru/common/img/spasibo/docs/rules/pa_advent_ny_all.pdf",
+    "https://www.sberbank.ru/ru/person/bank_cards/debit",
+    "https://www.sberbank.com/ru/person/bank_cards"
+   ],
+   "note": "Новые клиенты — 0 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Два раздела сайта недоступны сборщику, календарь проверен по PDF."
+  },
+  {
+   "bank": "Сбер",
+   "family": "nta",
+   "status": "limited",
+   "queries": [
+    "Сбер первая покупка активация карты бонус декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://www.sberbank.ru/common/img/spasibo/docs/rules/pa_advent_ny_all.pdf",
+    "https://www.sberbank.ru/ru/person/bank_cards/debit",
+    "https://www.sberbank.com/ru/person/bank_cards"
+   ],
+   "note": "Активация — 0 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Два раздела сайта недоступны сборщику, календарь проверен по PDF."
+  },
+  {
+   "bank": "Сбер",
+   "family": "income",
+   "status": "limited",
+   "queries": [
+    "Сбер перевести зарплату пенсию соцвыплаты акция декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://www.sberbank.ru/common/img/spasibo/docs/rules/pa_advent_ny_all.pdf",
+    "https://www.sberbank.ru/ru/person/bank_cards/debit",
+    "https://www.sberbank.com/ru/person/bank_cards"
+   ],
+   "note": "Зарплата и выплаты — 0 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Два раздела сайта недоступны сборщику, календарь проверен по PDF."
+  },
+  {
+   "bank": "Сбер",
+   "family": "services",
+   "status": "reviewed",
+   "queries": [
+    "Сбер подключи сервис подписку оплату акция декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/sberbank/6793",
+    "https://t.me/sberbank/6788",
+    "https://www.sberbank.ru/common/img/spasibo/docs/rules/pa_advent_ny_all.pdf",
+    "https://www.sberbank.ru/ru/person/bank_cards/debit",
+    "https://www.sberbank.com/ru/person/bank_cards"
+   ],
+   "note": "Подключение сервисов — 3 совпадений по ключевым словам в архиве. Подтверждено карточек: 1. Два раздела сайта недоступны сборщику, календарь проверен по PDF."
+  },
+  {
+   "bank": "Сбер",
+   "family": "raffle_acquisition",
+   "status": "limited",
+   "queries": [
+    "Сбер розыгрыш за оформление карты или приглашение друга правила декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/sberbank/6792",
+    "https://t.me/sberbank/6772",
+    "https://www.sberbank.ru/common/img/spasibo/docs/rules/pa_advent_ny_all.pdf",
+    "https://www.sberbank.ru/ru/share/card",
+    "https://www.sberbank.com/ru/person/bank_cards"
+   ],
+   "note": "Розыгрыши за привлечение — 2 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Два раздела сайта недоступны сборщику, календарь проверен по PDF."
+  },
+  {
+   "bank": "Сбер",
+   "family": "cpa",
+   "status": "limited",
+   "queries": [
+    "Сбер сертификат за карту партнер правила акции pdf декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/sberbank/6791",
+    "https://www.sberbank.ru/common/img/spasibo/docs/rules/pa_advent_ny_all.pdf",
+    "https://www.sberbank.ru/ru/person/bank_cards/debit",
+    "https://www.sberbank.com/ru/person/bank_cards"
+   ],
+   "note": "Партнёрское оформление — 1 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Два раздела сайта недоступны сборщику, календарь проверен по PDF."
+  },
+  {
+   "bank": "Т-Банк",
+   "family": "mgm",
+   "status": "limited",
+   "queries": [
+    "Т-Банк приведи друга OR рекомендуй карту повышение бонуса условия декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/tbank/11410",
+    "https://www.tbank.ru/reviews/company/privedi-druga/351593/",
+    "https://www.tbank.ru/cards/debit-cards/"
+   ],
+   "note": "MGM — 0 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Не открылся PDF об оплате игр."
+  },
+  {
+   "bank": "Т-Банк",
+   "family": "product_opening",
+   "status": "limited",
+   "queries": [
+    "Т-Банк оформи дебетовую или кредитную карту стикер счет акция декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/tbank/11412",
+    "https://t.me/tbank/11393",
+    "https://t.me/tbank/11410",
+    "https://www.tbank.ru/finance/blog/friends-forever/",
+    "https://www.tbank.ru/cards/debit-cards/"
+   ],
+   "note": "Карты, счета и стикеры — 15 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Не открылся PDF об оплате игр."
+  },
+  {
+   "bank": "Т-Банк",
+   "family": "ntb",
+   "status": "limited",
+   "queries": [
+    "Т-Банк новым клиентам приветственный бонус карта декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://cdn.tbank.ru/static/documents/loyalty-program-target_rules.pdf",
+    "https://t.me/tbank/11410",
+    "https://www.tbank.ru/finance/blog/friends-forever/",
+    "https://www.tbank.ru/cards/debit-cards/"
+   ],
+   "note": "Новые клиенты — 1 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Не открылся PDF об оплате игр."
+  },
+  {
+   "bank": "Т-Банк",
+   "family": "nta",
+   "status": "limited",
+   "queries": [
+    "Т-Банк первая покупка активация карты бонус декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://cdn.tbank.ru/static/documents/promo-discount-on-Islamic-card-service.pdf",
+    "https://t.me/tbank/11410",
+    "https://www.tbank.ru/finance/blog/friends-forever/",
+    "https://www.tbank.ru/cards/debit-cards/"
+   ],
+   "note": "Активация — 1 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Не открылся PDF об оплате игр."
+  },
+  {
+   "bank": "Т-Банк",
+   "family": "income",
+   "status": "limited",
+   "queries": [
+    "Т-Банк перевести зарплату пенсию соцвыплаты акция декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/tbank/11404",
+    "https://www.tbank.ru/blog/tag/promo/",
+    "https://t.me/tbank/11410",
+    "https://www.tbank.ru/finance/blog/friends-forever/",
+    "https://www.tbank.ru/cards/debit-cards/"
+   ],
+   "note": "Зарплата и выплаты — 7 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Не открылся PDF об оплате игр."
+  },
+  {
+   "bank": "Т-Банк",
+   "family": "services",
+   "status": "limited",
+   "queries": [
+    "Т-Банк подключи сервис подписку оплату акция декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://www.tbank.ru/invest/promo/margin/",
+    "https://t.me/tbank/11410",
+    "https://www.tbank.ru/finance/blog/friends-forever/",
+    "https://www.tbank.ru/cards/debit-cards/"
+   ],
+   "note": "Подключение сервисов — 4 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Не открылся PDF об оплате игр."
+  },
+  {
+   "bank": "Т-Банк",
+   "family": "raffle_acquisition",
+   "status": "limited",
+   "queries": [
+    "Т-Банк розыгрыш за оформление карты или приглашение друга правила декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/tbank/11404",
+    "https://t.me/tbank/11410",
+    "https://www.tbank.ru/reviews/company/privedi-druga/351593/",
+    "https://www.tbank.ru/cards/debit-cards/"
+   ],
+   "note": "Розыгрыши за привлечение — 11 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Не открылся PDF об оплате игр."
+  },
+  {
+   "bank": "Т-Банк",
+   "family": "cpa",
+   "status": "limited",
+   "queries": [
+    "Т-Банк сертификат за карту партнер правила акции pdf декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://www.tbank.ru/invest/promo/gold/",
+    "https://t.me/tbank/11410",
+    "https://www.tbank.ru/finance/blog/friends-forever/",
+    "https://www.tbank.ru/cards/debit-cards/"
+   ],
+   "note": "Партнёрское оформление — 2 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Не открылся PDF об оплате игр."
+  },
+  {
+   "bank": "Ozon Банк",
+   "family": "mgm",
+   "status": "reviewed",
+   "queries": [
+    "Ozon Банк приведи друга OR рекомендуй карту повышение бонуса условия декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://finance.ozon.ru/products",
+    "https://finance.ozon.ru/promo/cards/s-individualnym-dizaynom"
+   ],
+   "note": "MGM — 4 совпадений по ключевым словам в архиве. Подтверждено карточек: 1. Каталог извлечён частично, правила MGM найдены."
+  },
+  {
+   "bank": "Ozon Банк",
+   "family": "product_opening",
+   "status": "reviewed",
+   "queries": [
+    "Ozon Банк оформи дебетовую или кредитную карту стикер счет акция декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://finance.ozon.ru/products",
+    "https://t.me/ozon_bank_official/1132",
+    "https://finance.ozon.ru/promo/cards/debit/bankovskie-karty?attempt=1",
+    "https://finance.ozon.ru/"
+   ],
+   "note": "Карты, счета и стикеры — 14 совпадений по ключевым словам в архиве. Подтверждено карточек: 1. Каталог извлечён частично, правила MGM найдены."
+  },
+  {
+   "bank": "Ozon Банк",
+   "family": "ntb",
+   "status": "limited",
+   "queries": [
+    "Ozon Банк новым клиентам приветственный бонус карта декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://finance.ozon.ru/promo/cards/debit/tsifrovaya-karta?attempt=1",
+    "https://finance.ozon.ru/promo/cards/debit/zarplatnaya?attempt=1",
+    "https://finance.ozon.ru/products",
+    "https://finance.ozon.ru/"
+   ],
+   "note": "Новые клиенты — 4 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Каталог извлечён частично, правила MGM найдены."
+  },
+  {
+   "bank": "Ozon Банк",
+   "family": "nta",
+   "status": "limited",
+   "queries": [
+    "Ozon Банк первая покупка активация карты бонус декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://finance.ozon.ru/promo/cards/debit/bankovskie-karty?attempt=1",
+    "https://finance.ozon.ru/promo/cards/debit/virtualnye-karty?attempt=1",
+    "https://finance.ozon.ru/products",
+    "https://finance.ozon.ru/"
+   ],
+   "note": "Активация — 8 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Каталог извлечён частично, правила MGM найдены."
+  },
+  {
+   "bank": "Ozon Банк",
+   "family": "income",
+   "status": "limited",
+   "queries": [
+    "Ozon Банк перевести зарплату пенсию соцвыплаты акция декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/ozon_bank_official/1132",
+    "https://finance.ozon.ru/promo/cards/debit/bankovskie-karty?attempt=1",
+    "https://finance.ozon.ru/products",
+    "https://finance.ozon.ru/"
+   ],
+   "note": "Зарплата и выплаты — 23 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Каталог извлечён частично, правила MGM найдены."
+  },
+  {
+   "bank": "Ozon Банк",
+   "family": "services",
+   "status": "limited",
+   "queries": [
+    "Ozon Банк подключи сервис подписку оплату акция декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/ozon_bank_official/1134",
+    "https://finance.ozon.ru/promo/cards/debit/bankovskie-karty?attempt=1",
+    "https://finance.ozon.ru/products",
+    "https://finance.ozon.ru/"
+   ],
+   "note": "Подключение сервисов — 27 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Каталог извлечён частично, правила MGM найдены."
+  },
+  {
+   "bank": "Ozon Банк",
+   "family": "raffle_acquisition",
+   "status": "reviewed",
+   "queries": [
+    "Ozon Банк розыгрыш за оформление карты или приглашение друга правила декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://finance.ozon.ru/products",
+    "https://t.me/ozon_bank_official/1135",
+    "https://finance.ozon.ru/promo/cards/s-individualnym-dizaynom"
+   ],
+   "note": "Розыгрыши за привлечение — 5 совпадений по ключевым словам в архиве. Подтверждено карточек: 1. Каталог извлечён частично, правила MGM найдены."
+  },
+  {
+   "bank": "Ozon Банк",
+   "family": "cpa",
+   "status": "limited",
+   "queries": [
+    "Ozon Банк сертификат за карту партнер правила акции pdf декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/ozon_bank_official/1133",
+    "https://finance.ozon.ru/products",
+    "https://finance.ozon.ru/"
+   ],
+   "note": "Партнёрское оформление — 2 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Каталог извлечён частично, правила MGM найдены."
+  },
+  {
+   "bank": "Яндекс Банк",
+   "family": "mgm",
+   "status": "limited",
+   "queries": [
+    "Яндекс Банк приведи друга OR рекомендуй карту повышение бонуса условия декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/yandexfintech/445",
+    "https://yabank.yandex.ru/account"
+   ],
+   "note": "MGM — 0 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. В канале 4 материала, справка о кешбэке частичная."
+  },
+  {
+   "bank": "Яндекс Банк",
+   "family": "product_opening",
+   "status": "limited",
+   "queries": [
+    "Яндекс Банк оформи дебетовую или кредитную карту стикер счет акция декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://yandex.ru/legal/card_and_pay_points_ofc_yandex/ru/",
+    "https://yandex.ru/legal/card_and_pay_points/ru/",
+    "https://t.me/yandexfintech/445",
+    "https://pay.yandex.ru/",
+    "https://yabank.yandex.ru/account"
+   ],
+   "note": "Карты, счета и стикеры — 3 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. В канале 4 материала, справка о кешбэке частичная."
+  },
+  {
+   "bank": "Яндекс Банк",
+   "family": "ntb",
+   "status": "limited",
+   "queries": [
+    "Яндекс Банк новым клиентам приветственный бонус карта декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/yandexfintech/445",
+    "https://pay.yandex.ru/",
+    "https://yabank.yandex.ru/account"
+   ],
+   "note": "Новые клиенты — 0 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. В канале 4 материала, справка о кешбэке частичная."
+  },
+  {
+   "bank": "Яндекс Банк",
+   "family": "nta",
+   "status": "limited",
+   "queries": [
+    "Яндекс Банк первая покупка активация карты бонус декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/yandexfintech/445",
+    "https://pay.yandex.ru/",
+    "https://yabank.yandex.ru/account"
+   ],
+   "note": "Активация — 0 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. В канале 4 материала, справка о кешбэке частичная."
+  },
+  {
+   "bank": "Яндекс Банк",
+   "family": "income",
+   "status": "limited",
+   "queries": [
+    "Яндекс Банк перевести зарплату пенсию соцвыплаты акция декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/yandexfintech/445",
+    "https://pay.yandex.ru/",
+    "https://yabank.yandex.ru/account"
+   ],
+   "note": "Зарплата и выплаты — 0 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. В канале 4 материала, справка о кешбэке частичная."
+  },
+  {
+   "bank": "Яндекс Банк",
+   "family": "services",
+   "status": "limited",
+   "queries": [
+    "Яндекс Банк подключи сервис подписку оплату акция декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://yandex.ru/legal/card_and_pay_points_ofc_yandex/ru/",
+    "https://yandex.ru/legal/card_and_pay_points/ru/",
+    "https://t.me/yandexfintech/445",
+    "https://pay.yandex.ru/",
+    "https://yabank.yandex.ru/account"
+   ],
+   "note": "Подключение сервисов — 4 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. В канале 4 материала, справка о кешбэке частичная."
+  },
+  {
+   "bank": "Яндекс Банк",
+   "family": "raffle_acquisition",
+   "status": "limited",
+   "queries": [
+    "Яндекс Банк розыгрыш за оформление карты или приглашение друга правила декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://yandex.ru/legal/card_and_pay_points_ofc_yandex/ru/",
+    "https://yandex.ru/legal/card_and_pay_points/ru/",
+    "https://t.me/yandexfintech/445",
+    "https://yabank.yandex.ru/account"
+   ],
+   "note": "Розыгрыши за привлечение — 3 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. В канале 4 материала, справка о кешбэке частичная."
+  },
+  {
+   "bank": "Яндекс Банк",
+   "family": "cpa",
+   "status": "limited",
+   "queries": [
+    "Яндекс Банк сертификат за карту партнер правила акции pdf декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/yandexfintech/445",
+    "https://pay.yandex.ru/",
+    "https://yabank.yandex.ru/account"
+   ],
+   "note": "Партнёрское оформление — 0 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. В канале 4 материала, справка о кешбэке частичная."
+  },
+  {
+   "bank": "ПСБ",
+   "family": "mgm",
+   "status": "limited",
+   "queries": [
+    "ПСБ приведи друга OR рекомендуй карту повышение бонуса условия декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://www.psbank.ru/personal/drug-za-druga",
+    "https://t.me/psbbank/3827",
+    "https://www.psbank.ru/personal/cards/rules"
+   ],
+   "note": "MGM — 1 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Сверка с партнёром выявила более ранний старт обмена валюты."
+  },
+  {
+   "bank": "ПСБ",
+   "family": "product_opening",
+   "status": "limited",
+   "queries": [
+    "ПСБ оформи дебетовую или кредитную карту стикер счет акция декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/psbbank/3823",
+    "https://www.psbank.ru/qpstorage/psb/images/rules_here_and_now_2.pdf",
+    "https://t.me/psbbank/3827",
+    "https://www.psbank.ru/personal/debetcards/online",
+    "https://www.psbank.ru/personal/cards/rules"
+   ],
+   "note": "Карты, счета и стикеры — 11 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Сверка с партнёром выявила более ранний старт обмена валюты."
+  },
+  {
+   "bank": "ПСБ",
+   "family": "ntb",
+   "status": "limited",
+   "queries": [
+    "ПСБ новым клиентам приветственный бонус карта декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/psbbank/3822",
+    "https://www.psbank.ru/personal/bonus-k-pensii-4000",
+    "https://t.me/psbbank/3827",
+    "https://www.psbank.ru/personal/debetcards/online",
+    "https://www.psbank.ru/personal/cards/rules"
+   ],
+   "note": "Новые клиенты — 2 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Сверка с партнёром выявила более ранний старт обмена валюты."
+  },
+  {
+   "bank": "ПСБ",
+   "family": "nta",
+   "status": "limited",
+   "queries": [
+    "ПСБ первая покупка активация карты бонус декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/psbbank/3827",
+    "https://www.psbank.ru/personal/debetcards/online",
+    "https://www.psbank.ru/personal/cards/rules"
+   ],
+   "note": "Активация — 0 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Сверка с партнёром выявила более ранний старт обмена валюты."
+  },
+  {
+   "bank": "ПСБ",
+   "family": "income",
+   "status": "limited",
+   "queries": [
+    "ПСБ перевести зарплату пенсию соцвыплаты акция декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/psbbank/3823",
+    "https://www.psbank.ru/qpstorage/psb/images/promo_13_zp.pdf",
+    "https://t.me/psbbank/3827",
+    "https://www.psbank.ru/personal/debetcards/online",
+    "https://www.psbank.ru/personal/cards/rules"
+   ],
+   "note": "Зарплата и выплаты — 8 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Сверка с партнёром выявила более ранний старт обмена валюты."
+  },
+  {
+   "bank": "ПСБ",
+   "family": "services",
+   "status": "reviewed",
+   "queries": [
+    "ПСБ подключи сервис подписку оплату акция декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/psbbank/3823",
+    "https://www.psbank.ru/qpstorage/psb/images/personal/cards/rules/rules_vpk_your_cashback_27_11_2026.pdf",
+    "https://www.psbank.ru/qpstorage/psb/images/personal/cards/rules/rules_vpk_your_cashback_22_08_2026.pdf",
+    "https://t.me/psbbank/3827",
+    "https://www.psbank.ru/personal/debetcards/online"
+   ],
+   "note": "Подключение сервисов — 5 совпадений по ключевым словам в архиве. Подтверждено карточек: 1. Сверка с партнёром выявила более ранний старт обмена валюты."
+  },
+  {
+   "bank": "ПСБ",
+   "family": "raffle_acquisition",
+   "status": "limited",
+   "queries": [
+    "ПСБ розыгрыш за оформление карты или приглашение друга правила декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/psbbank/3825",
+    "https://t.me/psbbank/3827",
+    "https://www.psbank.ru/personal/drug-za-druga",
+    "https://www.psbank.ru/personal/cards/rules"
+   ],
+   "note": "Розыгрыши за привлечение — 1 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Сверка с партнёром выявила более ранний старт обмена валюты."
+  },
+  {
+   "bank": "ПСБ",
+   "family": "cpa",
+   "status": "limited",
+   "queries": [
+    "ПСБ сертификат за карту партнер правила акции pdf декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/psbbank/3825",
+    "https://t.me/psbbank/3827",
+    "https://www.psbank.ru/personal/debetcards/online",
+    "https://www.psbank.ru/personal/cards/rules"
+   ],
+   "note": "Партнёрское оформление — 7 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Сверка с партнёром выявила более ранний старт обмена валюты."
+  },
+  {
+   "bank": "Совкомбанк",
+   "family": "mgm",
+   "status": "limited",
+   "queries": [
+    "Совкомбанк приведи друга OR рекомендуй карту повышение бонуса условия декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://halvacard.ru/order/pkw/novyi-god-halva/",
+    "https://sovcombank.ru/apply/cards/debit/invitefriend/",
+    "https://halvacard.ru/actions"
+   ],
+   "note": "MGM — 0 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Ошибки двух каталогов, часть условий проверена вручную."
+  },
+  {
+   "bank": "Совкомбанк",
+   "family": "product_opening",
+   "status": "limited",
+   "queries": [
+    "Совкомбанк оформи дебетовую или кредитную карту стикер счет акция декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/sovcombankofficial/1673",
+    "https://halvacard.ru/order/pkw/novyi-god-halva/",
+    "https://sovcombank.ru/cards/rassrochki/platezhnii-stiker-pay",
+    "https://halvacard.ru/actions"
+   ],
+   "note": "Карты, счета и стикеры — 1 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Ошибки двух каталогов, часть условий проверена вручную."
+  },
+  {
+   "bank": "Совкомбанк",
+   "family": "ntb",
+   "status": "limited",
+   "queries": [
+    "Совкомбанк новым клиентам приветственный бонус карта декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/sovcombankofficial/1671",
+    "https://t.me/sovcombankofficial/1675",
+    "https://halvacard.ru/order/pkw/novyi-god-halva/",
+    "https://sovcombank.ru/cards/rassrochki/platezhnii-stiker-pay",
+    "https://halvacard.ru/actions"
+   ],
+   "note": "Новые клиенты — 3 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Ошибки двух каталогов, часть условий проверена вручную."
+  },
+  {
+   "bank": "Совкомбанк",
+   "family": "nta",
+   "status": "limited",
+   "queries": [
+    "Совкомбанк первая покупка активация карты бонус декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://halvacard.ru/order/pkw/novyi-god-halva/",
+    "https://sovcombank.ru/cards/rassrochki/platezhnii-stiker-pay",
+    "https://halvacard.ru/actions"
+   ],
+   "note": "Активация — 0 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Ошибки двух каталогов, часть условий проверена вручную."
+  },
+  {
+   "bank": "Совкомбанк",
+   "family": "income",
+   "status": "limited",
+   "queries": [
+    "Совкомбанк перевести зарплату пенсию соцвыплаты акция декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/sovcombankofficial/1676",
+    "https://halvacard.ru/order/pkw/novyi-god-halva/",
+    "https://sovcombank.ru/cards/rassrochki/platezhnii-stiker-pay",
+    "https://halvacard.ru/actions"
+   ],
+   "note": "Зарплата и выплаты — 1 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Ошибки двух каталогов, часть условий проверена вручную."
+  },
+  {
+   "bank": "Совкомбанк",
+   "family": "services",
+   "status": "limited",
+   "queries": [
+    "Совкомбанк подключи сервис подписку оплату акция декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/sovcombankofficial/1671",
+    "https://halvacard.ru/order/pkw/novyi-god-halva/",
+    "https://sovcombank.ru/cards/rassrochki/platezhnii-stiker-pay",
+    "https://halvacard.ru/actions"
+   ],
+   "note": "Подключение сервисов — 1 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Ошибки двух каталогов, часть условий проверена вручную."
+  },
+  {
+   "bank": "Совкомбанк",
+   "family": "raffle_acquisition",
+   "status": "limited",
+   "queries": [
+    "Совкомбанк розыгрыш за оформление карты или приглашение друга правила декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/sovcombankofficial/1676",
+    "https://t.me/sovcombankofficial/1677",
+    "https://halvacard.ru/order/pkw/novyi-god-halva/",
+    "https://sovcombank.ru/apply/cards/debit/invitefriend/",
+    "https://halvacard.ru/actions"
+   ],
+   "note": "Розыгрыши за привлечение — 8 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Ошибки двух каталогов, часть условий проверена вручную."
+  },
+  {
+   "bank": "Совкомбанк",
+   "family": "cpa",
+   "status": "limited",
+   "queries": [
+    "Совкомбанк сертификат за карту партнер правила акции pdf декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/sovcombankofficial/1677",
+    "https://t.me/halvacard_official/3562",
+    "https://halvacard.ru/order/pkw/novyi-god-halva/",
+    "https://sovcombank.ru/cards/rassrochki/platezhnii-stiker-pay",
+    "https://halvacard.ru/actions"
+   ],
+   "note": "Партнёрское оформление — 3 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Ошибки двух каталогов, часть условий проверена вручную."
+  },
+  {
+   "bank": "МТС Банк",
+   "family": "mgm",
+   "status": "limited",
+   "queries": [
+    "МТС Банк приведи друга OR рекомендуй карту повышение бонуса условия декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://www.mtsbank.ru/factory/bonus-for-friend/?utm_source=glavnaya_stranica&utm_medium=site_mts_bank&utm_campaign=nav_header&utm_content=desktop",
+    "https://www.mtsbank.ru/o-banke/novosti/detail/1151376/",
+    "https://t.me/mts_bank_official/3277",
+    "https://www.mtsbank.ru/factory/friends/",
+    "https://www.mtsbank.ru/chastnim-licam/tarif/"
+   ],
+   "note": "MGM — 14 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Каталог тарифов частичный, 7 сообщений канала."
+  },
+  {
+   "bank": "МТС Банк",
+   "family": "product_opening",
+   "status": "limited",
+   "queries": [
+    "МТС Банк оформи дебетовую или кредитную карту стикер счет акция декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://www.mtsbank.ru/factory/bonus-for-friend/?utm_source=glavnaya_stranica&utm_medium=site_mts_bank&utm_campaign=nav_header&utm_content=desktop",
+    "https://www.mtsbank.ru/upload/static/news/tarrifs/documents/cards/creditcard/pravila-akcii-MTS-Premium-po-kreditnoj-karte-MTS-Dengi.pdf",
+    "https://t.me/mts_bank_official/3277",
+    "https://www.mtsbank.ru/chastnim-licam/karti/debet-mts-card/",
+    "https://www.mtsbank.ru/chastnim-licam/tarif/"
+   ],
+   "note": "Карты, счета и стикеры — 57 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Каталог тарифов частичный, 7 сообщений канала."
+  },
+  {
+   "bank": "МТС Банк",
+   "family": "ntb",
+   "status": "limited",
+   "queries": [
+    "МТС Банк новым клиентам приветственный бонус карта декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://www.mtsbank.ru/upload/static/news/tarrifs/documents/cards/creditcard/archive/poryadok_provedenia_akcii_10_perc.pdf",
+    "https://www.mtsbank.ru/factory/karti/karta-s-keshbekom-na-produkty/",
+    "https://t.me/mts_bank_official/3277",
+    "https://www.mtsbank.ru/chastnim-licam/karti/debet-mts-card/",
+    "https://www.mtsbank.ru/chastnim-licam/tarif/"
+   ],
+   "note": "Новые клиенты — 7 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Каталог тарифов частичный, 7 сообщений канала."
+  },
+  {
+   "bank": "МТС Банк",
+   "family": "nta",
+   "status": "limited",
+   "queries": [
+    "МТС Банк первая покупка активация карты бонус декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://www.mtsbank.ru/upload/static/news/tarrifs/documents/cards/creditcard/84_cashback.pdf",
+    "https://www.mtsbank.ru/upload/static/news/tarrifs/documents/cards/creditcard/83_cashback_virt.pdf",
+    "https://t.me/mts_bank_official/3277",
+    "https://www.mtsbank.ru/chastnim-licam/karti/debet-mts-card/",
+    "https://www.mtsbank.ru/chastnim-licam/tarif/"
+   ],
+   "note": "Активация — 5 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Каталог тарифов частичный, 7 сообщений канала."
+  },
+  {
+   "bank": "МТС Банк",
+   "family": "income",
+   "status": "limited",
+   "queries": [
+    "МТС Банк перевести зарплату пенсию соцвыплаты акция декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://www.mtsbank.ru/upload/static/news/tarrifs/documents/cards/debetcard/skidka-vezde-tarif-114-zarplatnyj.pdf",
+    "https://www.mtsbank.ru/upload/static/news/tarrifs/documents/cards/debetcard/zarplatnaya-cashback-tarif-8-3.pdf",
+    "https://t.me/mts_bank_official/3277",
+    "https://www.mtsbank.ru/chastnim-licam/karti/debet-mts-card/",
+    "https://www.mtsbank.ru/chastnim-licam/tarif/"
+   ],
+   "note": "Зарплата и выплаты — 22 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Каталог тарифов частичный, 7 сообщений канала."
+  },
+  {
+   "bank": "МТС Банк",
+   "family": "services",
+   "status": "limited",
+   "queries": [
+    "МТС Банк подключи сервис подписку оплату акция декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://www.mtsbank.ru/factory/bonus-for-friend/?utm_source=glavnaya_stranica&utm_medium=site_mts_bank&utm_campaign=nav_header&utm_content=desktop",
+    "https://www.mtsbank.ru/upload/static/news/tarrifs/documents/cards/creditcard/pravila-akcii-MTS-Premium-po-kreditnoj-karte-MTS-Dengi.pdf",
+    "https://t.me/mts_bank_official/3277",
+    "https://www.mtsbank.ru/chastnim-licam/karti/debet-mts-card/",
+    "https://www.mtsbank.ru/chastnim-licam/tarif/"
+   ],
+   "note": "Подключение сервисов — 28 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Каталог тарифов частичный, 7 сообщений канала."
+  },
+  {
+   "bank": "МТС Банк",
+   "family": "raffle_acquisition",
+   "status": "limited",
+   "queries": [
+    "МТС Банк розыгрыш за оформление карты или приглашение друга правила декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://www.mtsbank.ru/upload/static/documents/pravila-akcii-schastlivyj-platezh.pdf",
+    "https://t.me/mts_bank_official/3277",
+    "https://www.mtsbank.ru/factory/friends/",
+    "https://www.mtsbank.ru/chastnim-licam/tarif/"
+   ],
+   "note": "Розыгрыши за привлечение — 2 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Каталог тарифов частичный, 7 сообщений канала."
+  },
+  {
+   "bank": "МТС Банк",
+   "family": "cpa",
+   "status": "limited",
+   "queries": [
+    "МТС Банк сертификат за карту партнер правила акции pdf декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://www.mtsbank.ru/factory/certificates/ ",
+    "https://www.mtsbank.ru/upload/static/documents/pravila-programmy-loyalnosti-v-ramkah-premium-i-private-obsluzhivaniya-23-10-25.pdf",
+    "https://t.me/mts_bank_official/3277",
+    "https://www.mtsbank.ru/chastnim-licam/karti/debet-mts-card/",
+    "https://www.mtsbank.ru/chastnim-licam/tarif/"
+   ],
+   "note": "Партнёрское оформление — 5 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Каталог тарифов частичный, 7 сообщений канала."
+  },
+  {
+   "bank": "ОТП Банк",
+   "family": "mgm",
+   "status": "limited",
+   "queries": [
+    "ОТП Банк приведи друга OR рекомендуй карту повышение бонуса условия декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://www.otpbank.ru/",
+    "https://t.me/otpbanknews/1958",
+    "https://www.otpbank.ru/about/press-centr/news/0577161/",
+    "https://www.otpbank.ru/retail/cards/debit/otpcard/"
+   ],
+   "note": "MGM — 1 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Две карточные страницы без подтверждённого результата."
+  },
+  {
+   "bank": "ОТП Банк",
+   "family": "product_opening",
+   "status": "limited",
+   "queries": [
+    "ОТП Банк оформи дебетовую или кредитную карту стикер счет акция декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/otpbanknews/1971",
+    "https://t.me/otpbanknews/1972",
+    "https://t.me/otpbanknews/1958",
+    "https://www.otpbank.ru/about/press-centr/news/0574607/",
+    "https://www.otpbank.ru/retail/cards/debit/otpcard/"
+   ],
+   "note": "Карты, счета и стикеры — 6 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Две карточные страницы без подтверждённого результата."
+  },
+  {
+   "bank": "ОТП Банк",
+   "family": "ntb",
+   "status": "limited",
+   "queries": [
+    "ОТП Банк новым клиентам приветственный бонус карта декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://www.otpbank.ru/",
+    "https://t.me/otpbanknews/1958",
+    "https://www.otpbank.ru/about/press-centr/news/0574607/",
+    "https://www.otpbank.ru/retail/cards/debit/otpcard/"
+   ],
+   "note": "Новые клиенты — 1 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Две карточные страницы без подтверждённого результата."
+  },
+  {
+   "bank": "ОТП Банк",
+   "family": "nta",
+   "status": "limited",
+   "queries": [
+    "ОТП Банк первая покупка активация карты бонус декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/otpbanknews/1959",
+    "https://t.me/otpbanknews/1958",
+    "https://www.otpbank.ru/about/press-centr/news/0574607/",
+    "https://www.otpbank.ru/retail/cards/debit/otpcard/"
+   ],
+   "note": "Активация — 1 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Две карточные страницы без подтверждённого результата."
+  },
+  {
+   "bank": "ОТП Банк",
+   "family": "income",
+   "status": "limited",
+   "queries": [
+    "ОТП Банк перевести зарплату пенсию соцвыплаты акция декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://www.otpbank.ru/",
+    "https://t.me/otpbanknews/1958",
+    "https://www.otpbank.ru/about/press-centr/news/0574607/",
+    "https://www.otpbank.ru/retail/cards/debit/otpcard/"
+   ],
+   "note": "Зарплата и выплаты — 1 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Две карточные страницы без подтверждённого результата."
+  },
+  {
+   "bank": "ОТП Банк",
+   "family": "services",
+   "status": "limited",
+   "queries": [
+    "ОТП Банк подключи сервис подписку оплату акция декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/otpbanknews/1955",
+    "https://t.me/otpbanknews/1958",
+    "https://www.otpbank.ru/about/press-centr/news/0574607/",
+    "https://www.otpbank.ru/retail/cards/debit/otpcard/"
+   ],
+   "note": "Подключение сервисов — 1 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Две карточные страницы без подтверждённого результата."
+  },
+  {
+   "bank": "ОТП Банк",
+   "family": "raffle_acquisition",
+   "status": "limited",
+   "queries": [
+    "ОТП Банк розыгрыш за оформление карты или приглашение друга правила декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/otpbanknews/1969",
+    "https://t.me/otpbanknews/1958",
+    "https://www.otpbank.ru/about/press-centr/news/0577161/",
+    "https://www.otpbank.ru/retail/cards/debit/otpcard/"
+   ],
+   "note": "Розыгрыши за привлечение — 4 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Две карточные страницы без подтверждённого результата."
+  },
+  {
+   "bank": "ОТП Банк",
+   "family": "cpa",
+   "status": "limited",
+   "queries": [
+    "ОТП Банк сертификат за карту партнер правила акции pdf декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://t.me/otpbanknews/1958",
+    "https://www.otpbank.ru/about/press-centr/news/0574607/",
+    "https://www.otpbank.ru/retail/cards/debit/otpcard/"
+   ],
+   "note": "Партнёрское оформление — 0 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. Две карточные страницы без подтверждённого результата."
+  },
+  {
+   "bank": "Wildberries Банк",
+   "family": "mgm",
+   "status": "limited",
+   "queries": [
+    "Wildberries Банк приведи друга OR рекомендуй карту повышение бонуса условия декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://wb-bank.ru/news/95",
+    "https://wb-bank.ru/zima",
+    "https://wb-bank.ru/documents",
+    "https://max.ru/wildberriesru_official/AaJ-gnAQfGY",
+    "https://wb-bank.ru/documents/pravila-provedeniya-akcii-zimnyaya-karta.pdf"
+   ],
+   "note": "MGM — 0 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. В архиве 0 материалов, проверены сайт, MAX и три PDF."
+  },
+  {
+   "bank": "Wildberries Банк",
+   "family": "product_opening",
+   "status": "limited",
+   "queries": [
+    "Wildberries Банк оформи дебетовую или кредитную карту стикер счет акция декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://wb-bank.ru/news/95",
+    "https://wb-bank.ru/zima",
+    "https://wb-bank.ru/documents",
+    "https://max.ru/wildberriesru_official/AaJ-gnAQfGY",
+    "https://wb-bank.ru/documents/pravila-provedeniya-akcii-zimnyaya-karta.pdf"
+   ],
+   "note": "Карты, счета и стикеры — 0 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. В архиве 0 материалов, проверены сайт, MAX и три PDF."
+  },
+  {
+   "bank": "Wildberries Банк",
+   "family": "ntb",
+   "status": "limited",
+   "queries": [
+    "Wildberries Банк новым клиентам приветственный бонус карта декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://wb-bank.ru/news/95",
+    "https://wb-bank.ru/zima",
+    "https://wb-bank.ru/documents",
+    "https://max.ru/wildberriesru_official/AaJ-gnAQfGY",
+    "https://wb-bank.ru/documents/pravila-provedeniya-akcii-zimnyaya-karta.pdf"
+   ],
+   "note": "Новые клиенты — 0 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. В архиве 0 материалов, проверены сайт, MAX и три PDF."
+  },
+  {
+   "bank": "Wildberries Банк",
+   "family": "nta",
+   "status": "limited",
+   "queries": [
+    "Wildberries Банк первая покупка активация карты бонус декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://wb-bank.ru/news/95",
+    "https://wb-bank.ru/zima",
+    "https://wb-bank.ru/documents",
+    "https://max.ru/wildberriesru_official/AaJ-gnAQfGY",
+    "https://wb-bank.ru/documents/pravila-provedeniya-akcii-zimnyaya-karta.pdf"
+   ],
+   "note": "Активация — 0 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. В архиве 0 материалов, проверены сайт, MAX и три PDF."
+  },
+  {
+   "bank": "Wildberries Банк",
+   "family": "income",
+   "status": "limited",
+   "queries": [
+    "Wildberries Банк перевести зарплату пенсию соцвыплаты акция декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://wb-bank.ru/news/95",
+    "https://wb-bank.ru/zima",
+    "https://wb-bank.ru/documents",
+    "https://max.ru/wildberriesru_official/AaJ-gnAQfGY",
+    "https://wb-bank.ru/documents/pravila-provedeniya-akcii-zimnyaya-karta.pdf"
+   ],
+   "note": "Зарплата и выплаты — 0 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. В архиве 0 материалов, проверены сайт, MAX и три PDF."
+  },
+  {
+   "bank": "Wildberries Банк",
+   "family": "services",
+   "status": "limited",
+   "queries": [
+    "Wildberries Банк подключи сервис подписку оплату акция декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://wb-bank.ru/news/95",
+    "https://wb-bank.ru/zima",
+    "https://wb-bank.ru/documents",
+    "https://max.ru/wildberriesru_official/AaJ-gnAQfGY",
+    "https://wb-bank.ru/documents/pravila-provedeniya-akcii-zimnyaya-karta.pdf"
+   ],
+   "note": "Подключение сервисов — 0 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. В архиве 0 материалов, проверены сайт, MAX и три PDF."
+  },
+  {
+   "bank": "Wildberries Банк",
+   "family": "raffle_acquisition",
+   "status": "limited",
+   "queries": [
+    "Wildberries Банк розыгрыш за оформление карты или приглашение друга правила декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://wb-bank.ru/news/95",
+    "https://wb-bank.ru/zima",
+    "https://wb-bank.ru/documents",
+    "https://max.ru/wildberriesru_official/AaJ-gnAQfGY",
+    "https://wb-bank.ru/documents/pravila-provedeniya-akcii-zimnyaya-karta.pdf"
+   ],
+   "note": "Розыгрыши за привлечение — 0 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. В архиве 0 материалов, проверены сайт, MAX и три PDF."
+  },
+  {
+   "bank": "Wildberries Банк",
+   "family": "cpa",
+   "status": "limited",
+   "queries": [
+    "Wildberries Банк сертификат за карту партнер правила акции pdf декабрь 2026 after:2026-12-13 before:2026-12-21"
+   ],
+   "sources": [
+    "https://wb-bank.ru/news/95",
+    "https://wb-bank.ru/zima",
+    "https://wb-bank.ru/documents",
+    "https://max.ru/wildberriesru_official/AaJ-gnAQfGY",
+    "https://wb-bank.ru/documents/pravila-provedeniya-akcii-zimnyaya-karta.pdf"
+   ],
+   "note": "Партнёрское оформление — 0 совпадений по ключевым словам в архиве. Старт или новый анонс отдельно не подтверждён. В архиве 0 материалов, проверены сайт, MAX и три PDF."
+  }
+ ],
+ "unresolved": [
+  {
+   "bank": "ВТБ",
+   "source_url": "https://t.me/vtbvygoda/2278",
+   "title": "Кофе в ВТБ Шопинге",
+   "reason": "Нет начала отдельного предложения"
+  },
+  {
+   "bank": "Альфа-Банк",
+   "source_url": "https://t.me/alfa_vygodno/1969",
+   "title": "Befree",
+   "reason": "18 декабря — оплата. Первый день вращения не установлен"
+  },
+  {
+   "bank": "Альфа-Банк",
+   "source_url": "https://t.me/alfa_vygodno/1981",
+   "title": "Золотое Яблоко",
+   "reason": "Повтор пятницы, дата активации не установлена"
+  },
+  {
+   "bank": "Альфа-Банк",
+   "source_url": "https://t.me/alfa_vygodno/1987",
+   "title": "Tasty Coffee",
+   "reason": "Только окончание"
+  },
+  {
+   "bank": "Альфа-Банк",
+   "source_url": "https://t.me/alfa_vygodno/1989",
+   "title": "Азбука вкуса — кешбэк",
+   "reason": "Не установлен старт"
+  },
+  {
+   "bank": "Альфа-Банк",
+   "source_url": "https://t.me/alfa_vygodno/1989",
+   "title": "Азбука вкуса — розыгрыш",
+   "reason": "Не подтверждены начало и банковское действие для розыгрыша"
+  },
+  {
+   "bank": "Альфа-Банк",
+   "source_url": "https://t.me/alfa_vygodno/1967",
+   "title": "SOKOLOV",
+   "reason": "В выдаче 14.12, открытие страницы не удалось. В Telegram только срок окончания"
+  },
+  {
+   "bank": "Т-Банк",
+   "source_url": "https://t.me/tbank/11400",
+   "title": "Город — первый заказ",
+   "reason": "Предложение доступно 16 декабря, первый день не установлен"
+  },
+  {
+   "bank": "Т-Банк",
+   "source_url": "https://t.me/tbank/11405",
+   "title": "СКЛОН",
+   "reason": "Нет начала скидки"
+  },
+  {
+   "bank": "Т-Банк",
+   "source_url": "https://t.me/tbank/11410",
+   "title": "Оплата игр",
+   "reason": "Не прочитан PDF, дата 17.12 только во вторичном источнике"
+  },
+  {
+   "bank": "Ozon Банк",
+   "source_url": "https://t.me/ozon_bank_official/1132",
+   "title": "2000 баллов за пособие",
+   "reason": "Есть срок окончания, старт не установлен"
+  },
+  {
+   "bank": "Совкомбанк",
+   "source_url": "https://t.me/sovcombankofficial/1676",
+   "title": "Зарплатный розыгрыш",
+   "reason": "Не установлена дата регистрации, есть признаки более раннего участия"
+  }
+ ],
+ "exclusions": [
+  [
+   "ПСБ",
+   "Обмен валюты",
+   "2026-12-10",
+   "https://www.banki.ru/specials/currency/bonus_za_obmen_valyuty_na_banki_ru/"
+  ],
+  [
+   "Совкомбанк",
+   "Новогодний бум",
+   "2026-12-01",
+   "https://halvacard.ru/order/pkw/novyi-god-halva/"
+  ],
+  [
+   "Совкомбанк",
+   "М.Косметик",
+   "2026-11-27",
+   "https://cdn.s3torage.ru/halvacard-cdn-back-prod/1bd8d5a1-784d-4b22-a8e5-d6b4137a7726.pdf"
+  ],
+  [
+   "Wildberries Банк",
+   "Зимняя карта — кешбэк",
+   "2026-12-01",
+   "https://wb-bank.ru/documents/pravila-provedeniya-akcii-zimnyaya-karta.pdf"
+  ],
+  [
+   "Wildberries Банк",
+   "Страхование",
+   "2026-12-01",
+   "https://wb-bank.ru/documents/pravila-provedeniya-akcii-strahovanie-k-zimnej-karte.pdf"
+  ],
+  [
+   "Wildberries Банк",
+   "Шарф",
+   "2026-12-01",
+   "https://wb-bank.ru/documents/pravila-akcii-zimnyaya-karta.pdf"
+  ]
+ ],
+ "followup": [
+  {
+   "bank": "Альфа-Банк",
+   "title": "Промокод Золотое Яблоко за рекомендацию продукта",
+   "source_url": "https://alfabank.servicecdn.ru/site-upload/f4/b8/6326/faq-golden-apple-promocode.pdf",
+   "reported_start": "2026-12-11",
+   "status": "verify eligibility and participation dates",
+   "recheck": "11.12, учтено дополнением"
+  },
+  {
+   "bank": "МТС Банк",
+   "title": "Сертификат 3500 ₽ за кредитную карту",
+   "source_url": "https://storage.yandexcloud.net/gbplus/pdf/mtsd_kk_podarok_flash_rules.pdf",
+   "reported_start": "2026-12-07",
+   "status": "verify organizer authority, scope and official bank source",
+   "recheck": "По тому же URL теперь приём заявок 21–23.12, не переносить в текущий выпуск"
+  },
+  {
+   "bank": "ОТП Банк",
+   "title": "Розыгрыш 100000 ₽ за рекомендацию кредитной карты",
+   "source_url": "https://t.me/otpbanknews/1958",
+   "status": "verify explicit launch wording and date",
+   "recheck": "08.12, дополнение"
+  },
+  {
+   "bank": "ОТП Банк",
+   "title": "До 4000 ₽ за рекомендацию кредитной карты",
+   "source_url": "https://t.me/otpbanknews/1957",
+   "status": "verify start of changed terms",
+   "recheck": "08.12, нет нового повышения"
+  },
+  {
+   "bank": "ОТП Банк",
+   "title": "Новогодье: промокод за оформление карты",
+   "source_url": "https://t.me/otpbanknews/1959",
+   "status": "verify launch date",
+   "recheck": "09.12, дополнение"
+  },
+  {
+   "bank": "ПСБ",
+   "title": "5000 баллов за оформление карты в МЕГА",
+   "source_url": "https://t.me/psbbank/3808",
+   "status": "verify launch date",
+   "recheck": "07.12, нет нового запуска"
+  },
+  {
+   "bank": "Т-Банк",
+   "title": "Розыгрыш за подключение социального счёта",
+   "source_url": "https://t.me/tbank/11351",
+   "status": "verify launch and scope",
+   "recheck": "07.12, нет нового запуска"
+  },
+  {
+   "bank": "Т-Банк",
+   "title": "5000 ₽ за рекомендацию кредитной карты",
+   "source_url": "https://t.me/tbank/11373",
+   "status": "verify start of changed terms",
+   "recheck": "09.12, нет нового повышения"
+  },
+  {
+   "bank": "ВТБ",
+   "title": "По 2000 ₽ за рекомендацию карты или стикера",
+   "source_url": "https://t.me/bankvtb/3976",
+   "status": "verify start of changed terms",
+   "recheck": "10.12, дополнение"
+  },
+  {
+   "bank": "Ozon Банк",
+   "title": "Розыгрыш 5 млн рублей в Приведи друга",
+   "source_url": "https://finance.ozon.ru/products",
+   "reported_start": "2026-12-14",
+   "reported_end": "2027-01-17",
+   "status": "priority for 14–20 December: retrieve concrete rules and confirm dates, scope and action",
+   "recheck": "Проверены пункты 1.5.1 и 3–4, включено"
+  }
+ ],
+ "additional_queries": [
+  {
+   "bank": "Газпромбанк",
+   "queries": [
+    "site:gazprombank.ru Газпромбанк акции правила \"декабря 2026\" за оформление карты приведи друга",
+    "site:max.ru/gazprombank Газпромбанк акция карта декабрь 2026 розыгрыш бонус",
+    "site:gazprombank.ru Газпромбанк \"с 14 декабря\" OR \"с 15 декабря\" OR \"с 16 декабря\" OR \"с 17 декабря\" OR \"с 18 декабря\" акция 2026 кешбэк"
+   ],
+   "web_attempts": [
+    "https://www.gazprombank.ru/personal/page/mgm/",
+    "https://www.gazprombank.ru/special/debit-mir/?utm_camp%3Futm_source=uti",
+    "https://www.gazprombank.ru/personal/main-cards/"
+   ]
+  },
+  {
+   "bank": "ВТБ",
+   "queries": [
+    "site:vtb.ru ВТБ акции правила \"декабря 2026\" за оформление карты приведи друга",
+    "site:max.ru/bankvtb ВТБ акция карта декабрь 2026 розыгрыш бонус",
+    "site:vtb.ru ВТБ \"с 14 декабря\" OR \"с 15 декабря\" OR \"с 16 декабря\" OR \"с 17 декабря\" OR \"с 18 декабря\" акция 2026 кешбэк"
+   ],
+   "web_attempts": [
+    "https://www.vtb.ru/promo/friendszp/",
+    "https://www.vtb.ru/personal/friends/",
+    "https://www.vtb.ru/personal/karty/kreditnye/vtbstickers/"
+   ]
+  },
+  {
+   "bank": "Альфа-Банк",
+   "queries": [
+    "site:alfabank.ru Альфа-Банк акции правила \"декабря 2026\" за оформление карты приведи друга",
+    "site:max.ru/alfabank Альфа-Банк акция карта декабрь 2026 розыгрыш бонус",
+    "site:alfabank.ru Альфа-Банк \"с 14 декабря\" OR \"с 15 декабря\" OR \"с 16 декабря\" OR \"с 17 декабря\" OR \"с 18 декабря\" акция 2026 кешбэк"
+   ],
+   "web_attempts": [
+    "https://alfabank.ru/lp/retail/friends/",
+    "https://alfabank.ru/everyday/debit-cards/",
+    "https://alfabank.ru/everyday/debit-cards/alfacard/"
+   ]
+  },
+  {
+   "bank": "Сбер",
+   "queries": [
+    "site:sberbank.ru Сбер акции правила \"декабря 2026\" за оформление карты приведи друга",
+    "site:max.ru/sberbank Сбер акция карта декабрь 2026 розыгрыш бонус",
+    "site:sberbank.ru Сбер \"с 14 декабря\" OR \"с 15 декабря\" OR \"с 16 декабря\" OR \"с 17 декабря\" OR \"с 18 декабря\" акция 2026 кешбэк"
+   ],
+   "web_attempts": [
+    "https://www.sberbank.ru/ru/share/card",
+    "https://www.sberbank.ru/ru/person/bank_cards/debit",
+    "https://www.sberbank.ru/ru/person/bank_cards/debit?chips=delivery"
+   ]
+  },
+  {
+   "bank": "Т-Банк",
+   "queries": [
+    "site:tbank.ru Т-Банк акции правила \"декабря 2026\" за оформление карты приведи друга",
+    "site:max.ru/tbank Т-Банк акция карта декабрь 2026 розыгрыш бонус",
+    "site:tbank.ru Т-Банк \"с 14 декабря\" OR \"с 15 декабря\" OR \"с 16 декабря\" OR \"с 17 декабря\" OR \"с 18 декабря\" акция 2026 кешбэк"
+   ],
+   "web_attempts": [
+    "https://www.tbank.ru/reviews/company/privedi-druga/351593/",
+    "https://www.tbank.ru/finance/blog/friends-forever/",
+    "https://www.tbank.ru/bank/help/general/bring-friend/about/solve-problem/"
+   ]
+  },
+  {
+   "bank": "Ozon Банк",
+   "queries": [
+    "site:finance.ozon.ru Ozon Банк акции правила \"декабря 2026\" за оформление карты приведи друга",
+    "site:max.ru/ozonbank Ozon Банк акция карта декабрь 2026 розыгрыш бонус",
+    "site:finance.ozon.ru Ozon Банк \"с 14 декабря\" OR \"с 15 декабря\" OR \"с 16 декабря\" OR \"с 17 декабря\" OR \"с 18 декабря\" акция 2026 кешбэк"
+   ],
+   "web_attempts": [
+    "https://finance.ozon.ru/promo/cards/s-individualnym-dizaynom",
+    "https://finance.ozon.ru/"
+   ]
+  },
+  {
+   "bank": "Яндекс Банк",
+   "queries": [
+    "site:pay.yandex.ru Яндекс Банк акции правила \"декабря 2026\" за оформление карты приведи друга",
+    "site:max.ru/yandexfintech Яндекс Банк акция карта декабрь 2026 розыгрыш бонус",
+    "site:pay.yandex.ru Яндекс Банк \"с 14 декабря\" OR \"с 15 декабря\" OR \"с 16 декабря\" OR \"с 17 декабря\" OR \"с 18 декабря\" акция 2026 кешбэк"
+   ],
+   "web_attempts": [
+    "https://yabank.yandex.ru/account",
+    "https://pay.yandex.ru/"
+   ]
+  },
+  {
+   "bank": "ПСБ",
+   "queries": [
+    "site:psbank.ru ПСБ акции правила \"декабря 2026\" за оформление карты приведи друга",
+    "site:max.ru/psbbank ПСБ акция карта декабрь 2026 розыгрыш бонус",
+    "site:psbank.ru ПСБ \"с 14 декабря\" OR \"с 15 декабря\" OR \"с 16 декабря\" OR \"с 17 декабря\" OR \"с 18 декабря\" акция 2026 кешбэк"
+   ],
+   "web_attempts": [
+    "https://www.psbank.ru/personal/drug-za-druga",
+    "https://www.psbank.ru/personal/debetcards/online",
+    "https://www.psbank.ru/personal/pensioncards"
+   ]
+  },
+  {
+   "bank": "Совкомбанк",
+   "queries": [
+    "site:sovcombank.ru Совкомбанк акции правила \"декабря 2026\" за оформление карты приведи друга",
+    "site:max.ru/sovcombankofficial Совкомбанк акция карта декабрь 2026 розыгрыш бонус",
+    "site:sovcombank.ru Совкомбанк \"с 14 декабря\" OR \"с 15 декабря\" OR \"с 16 декабря\" OR \"с 17 декабря\" OR \"с 18 декабря\" акция 2026 кешбэк"
+   ],
+   "web_attempts": [
+    "https://sovcombank.ru/apply/cards/debit/invitefriend/",
+    "https://sovcombank.ru/cards/rassrochki/platezhnii-stiker-pay",
+    "https://sovcombank.ru/cards"
+   ]
+  },
+  {
+   "bank": "МТС Банк",
+   "queries": [
+    "site:mtsbank.ru МТС Банк акции правила \"декабря 2026\" за оформление карты приведи друга",
+    "site:max.ru/mts_bank_official МТС Банк акция карта декабрь 2026 розыгрыш бонус",
+    "site:mtsbank.ru МТС Банк \"с 14 декабря\" OR \"с 15 декабря\" OR \"с 16 декабря\" OR \"с 17 декабря\" OR \"с 18 декабря\" акция 2026 кешбэк"
+   ],
+   "web_attempts": [
+    "https://www.mtsbank.ru/factory/friends/",
+    "https://www.mtsbank.ru/chastnim-licam/karti/debet-mts-card/",
+    "https://www.mtsbank.ru/factory/beskontaktnaya-karta/"
+   ]
+  },
+  {
+   "bank": "ОТП Банк",
+   "queries": [
+    "site:otpbank.ru ОТП Банк акции правила \"декабря 2026\" за оформление карты приведи друга",
+    "site:max.ru/otpbanknews ОТП Банк акция карта декабрь 2026 розыгрыш бонус",
+    "site:otpbank.ru ОТП Банк \"с 14 декабря\" OR \"с 15 декабря\" OR \"с 16 декабря\" OR \"с 17 декабря\" OR \"с 18 декабря\" акция 2026 кешбэк"
+   ],
+   "web_attempts": [
+    "https://www.otpbank.ru/about/press-centr/news/0577161/",
+    "https://www.otpbank.ru/about/press-centr/news/0574607/",
+    "https://www.otpbank.ru/retail/cards/debit/cards/"
+   ]
+  },
+  {
+   "bank": "Wildberries Банк",
+   "queries": [
+    "site:wb-bank.ru Wildberries Банк акции правила \"декабря 2026\" за оформление карты приведи друга",
+    "site:max.ru/wildberriesru_official Wildberries Банк акция карта декабрь 2026 розыгрыш бонус",
+    "site:wb-bank.ru Wildberries Банк \"с 14 декабря\" OR \"с 15 декабря\" OR \"с 16 декабря\" OR \"с 17 декабря\" OR \"с 18 декабря\" акция 2026 кешбэк"
+   ],
+   "web_attempts": [
+    "https://wb-bank.ru/documents"
+   ]
+  }
+ ]
+}
