@@ -7,6 +7,7 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/weekly-auto-publish.yml'
+      - 'data/research_recovery/*.json'
 permissions:
   contents: write
   actions: read
@@ -21,15 +22,18 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: python -m unittest discover -s tests -p test_research_handoff.py -v
       - name: Check existing delivery and archive for the exact reporting week
         id: gate
-        if: github.event_name != 'push'
         env:
           GH_TOKEN: ${{ github.token }}
+          EVENT_NAME: ${{ github.event_name }}
+          BEFORE: ${{ github.event.before }}
+          AFTER: ${{ github.sha }}
         run: |
           python - <<'PY'
           import json, os, subprocess
@@ -37,6 +41,20 @@ jobs:
           from research_handoff import previous_week
           s,e=previous_week()
           key=f"{s}_{e}"
+          # A regular workflow-file push still runs tests only. A recovery push
+          # must add an explicit request for the current Moscow reporting week.
+          if os.environ["EVENT_NAME"]=="push":
+              request=Path("data/research_recovery")/(key+".json")
+              changed=subprocess.check_output(["git","diff","--name-only","--diff-filter=A",os.environ["BEFORE"],os.environ["AFTER"],"--",str(request)],text=True).splitlines()
+              if str(request) not in changed:
+                  with open(os.environ["GITHUB_OUTPUT"],"a") as f:
+                      f.write("skip=true\n")
+                  print("Tests only: no new recovery request for",key)
+                  raise SystemExit(0)
+              d=json.loads(subprocess.check_output(["git","show",f"{os.environ['AFTER']}:{request}"],text=True))
+              if d.get("action")!="collect" or d.get("period_start")!=str(s) or d.get("period_end")!=str(e):
+                  raise SystemExit("Invalid recovery request for exact reporting week")
+              print("RECOVERY REQUEST",key)
           delivered=Path("data/research_deliveries")/(key+".json")
           ready=Path("data/research_ready")/(key+".json")
           skip=False
@@ -58,15 +76,15 @@ jobs:
           print("SKIP existing delivery or ready archive:",skip)
           PY
       - uses: actions/checkout@v4
-        if: github.event_name != 'push' && steps.gate.outputs.skip != 'true'
+        if: steps.gate.outputs.skip == 'false'
         with:
           ref: ff2f0e3f153dea96f5e69358248f6bdd6c990df7
           path: engine
           persist-credentials: false
       - run: pip install -r engine/requirements.txt
-        if: github.event_name != 'push' && steps.gate.outputs.skip != 'true'
+        if: steps.gate.outputs.skip == 'false'
       - name: Collect unfiltered raw materials
-        if: github.event_name != 'push' && steps.gate.outputs.skip != 'true'
+        if: steps.gate.outputs.skip == 'false'
         working-directory: engine
         run: |
           python - <<'PY'
@@ -81,14 +99,14 @@ jobs:
           PY
       - uses: actions/upload-artifact@v4
         id: archive
-        if: github.event_name != 'push' && steps.gate.outputs.skip != 'true'
+        if: steps.gate.outputs.skip == 'false'
         with:
           name: research-raw-materials
           path: artifacts/raw_materials.json
           retention-days: 90
           if-no-files-found: error
       - name: Save readiness marker only after archive upload succeeds
-        if: github.event_name != 'push' && steps.gate.outputs.skip != 'true'
+        if: steps.gate.outputs.skip == 'false'
         env:
           ARTIFACT_ID: ${{ steps.archive.outputs.artifact-id }}
         run: |
